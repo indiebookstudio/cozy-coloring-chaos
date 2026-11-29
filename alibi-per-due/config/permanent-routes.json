@@ -1,0 +1,76 @@
+{
+  "_warning": "IMMUTABLE PRODUCTION CONTRACT. NEVER regenerate existing edition codes after book publication.",
+  "domain": "https://cozycoloringchaos.com",
+  "basePath": "/alibi-per-due",
+  "entropyBits": 144,
+  "editions": {
+    "it": {
+      "locale": "it",
+      "code": "A9W006aw-WsNR0Gyx_IDUXgk",
+      "createdAt": "2026-11-29T20:28:34.588Z",
+      "immutable": true,
+      "cases": {
+        "10": {
+          "caseId": "10",
+          "printedQrPage": 105,
+          "path": "/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/10",
+          "url": "https://cozycoloringchaos.com/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/10"
+        },
+        "01": {
+          "caseId": "01",
+          "printedQrPage": 15,
+          "path": "/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/01",
+          "url": "https://cozycoloringchaos.com/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/01"
+        },
+        "02": {
+          "caseId": "02",
+          "printedQrPage": 25,
+          "path": "/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/02",
+          "url": "https://cozycoloringchaos.com/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/02"
+        },
+        "03": {
+          "caseId": "03",
+          "printedQrPage": 35,
+          "path": "/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/03",
+          "url": "https://cozycoloringchaos.com/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/03"
+        },
+        "04": {
+          "caseId": "04",
+          "printedQrPage": 45,
+          "path": "/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/04",
+          "url": "https://cozycoloringchaos.com/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/04"
+        },
+        "05": {
+          "caseId": "05",
+          "printedQrPage": 55,
+          "path": "/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/05",
+          "url": "https://cozycoloringchaos.com/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/05"
+        },
+        "06": {
+          "caseId": "06",
+          "printedQrPage": 65,
+          "path": "/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/06",
+          "url": "https://cozycoloringchaos.com/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/06"
+        },
+        "07": {
+          "caseId": "07",
+          "printedQrPage": 75,
+          "path": "/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/07",
+          "url": "https://cozycoloringchaos.com/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/07"
+        },
+        "08": {
+          "caseId": "08",
+          "printedQrPage": 85,
+          "path": "/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/08",
+          "url": "https://cozycoloringchaos.com/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/08"
+        },
+        "09": {
+          "caseId": "09",
+          "printedQrPage": 95,
+          "path": "/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/09",
+          "url": "https://cozycoloringchaos.com/alibi-per-due/it/A9W006aw-WsNR0Gyx_IDUXgk/09"
+        }
+      }
+    }
+  }
+}
