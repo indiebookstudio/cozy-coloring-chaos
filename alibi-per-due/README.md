@@ -9,7 +9,7 @@ Modulo autonomo integrato nel sito **Cozy Coloring Chaos** (`https://cozycolorin
 > **ATTENZIONE CRITICA:** I dieci URL dell'edizione italiana sono stampati nei QR code fisici del libro cartaceo.  
 > **NON rigenerare MAI il codice segreto presente in `config/permanent-routes.json` durante build, deploy o refactoring futuri.**
 
-- Il codice dell'edizione italiana (`it`) è stato generato una sola volta con entropia crittografica a **144 bit** (`crypto.randomBytes(18).toString('base64url')`).
+- Il codice dell'edizione italiana (`it`) è stato generato una sola volta con `crypto.randomInt` su alfabeto alfanumerico minuscolo ad alta leggibilità da 8 caratteri (~40 bit di entropia, privo di caratteri ambigui `0/o`, `1/i/l` per facilitare la digitazione dal libro stampato).
 - Le pagine sono servite come route statiche pulite su GitHub Pages al percorso:
   `https://cozycoloringchaos.com/alibi-per-due/it/<CODICE>/01` ... `/10`
 - Gli indirizzi sono intenzionalmente esclusi dalla navigazione pubblica, da `index.html`, `authors.html`, `fan-videos.html`, dalle sitemap e da qualsiasi script di analytics (`gtag.js` assente).

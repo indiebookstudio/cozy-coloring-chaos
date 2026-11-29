@@ -118,7 +118,7 @@ export function validateAllLocales() {
     validateAgainstReference(refCommon, common, `${locale}/common.json`, errors);
 
     const editionRoute = routes?.editions?.[locale];
-    if (!editionRoute || !editionRoute.code || editionRoute.code.length < 20) {
+    if (!editionRoute || !editionRoute.code || editionRoute.code.length < 8) {
       errors.push(`[${locale}] Missing or insecure permanent route code in permanent-routes.json`);
     }
 

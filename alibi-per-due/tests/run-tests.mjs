@@ -61,9 +61,9 @@ test('All JavaScript modules pass Node syntax check', () => {
 const routes = JSON.parse(fs.readFileSync(path.join(BASE_DIR, 'config', 'permanent-routes.json'), 'utf8'));
 const itEdition = routes.editions.it;
 
-test('Permanent IT code has >= 128 bits of entropy and 10 padded case routes (01..10)', () => {
-  assert(routes.entropyBits >= 128, 'Entropy must be >= 128 bits');
-  assert(/^[A-Za-z0-9_-]{22,}$/.test(itEdition.code), 'Code must be >= 22 URL-safe chars');
+test('Permanent IT code is 8-char cryptographic readable code and has 10 padded case routes (01..10)', () => {
+  assert(routes.entropyBits >= 39, 'Entropy must be >= 39 bits');
+  assert(/^[2-9a-hj-np-z]{8}$/.test(itEdition.code), 'Code must be 8 unambiguous lowercase alphanumeric chars');
   const keys = Object.keys(itEdition.cases).sort();
   assert.deepStrictEqual(keys, ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10']);
   for (const id of keys) {

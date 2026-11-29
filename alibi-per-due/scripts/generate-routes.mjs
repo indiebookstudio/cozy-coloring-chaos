@@ -36,15 +36,22 @@ const PRINTED_QR_PAGES = {
 };
 
 const ASSET_VERSION = '1.0';
+const READABLE_ALPHABET = '23456789abcdefghjkmnpqrstuvwxyz';
+const CODE_LENGTH = 8;
+const ROTATE_PREPRINT = process.argv.includes('--rotate-preprint');
 
 function generateSecureCode() {
-  // 18 random bytes = 144 bits of entropy (> 128-bit minimum requirement).
-  // base64url produces 24 URL-safe characters [A-Za-z0-9_-].
-  return crypto.randomBytes(18).toString('base64url');
+  // 8 unambiguous lowercase alphanumeric characters (~40 bits of entropy via crypto.randomInt)
+  // Easy to read and type manually from printed book pages (omits 0/o, 1/i/l).
+  let code = '';
+  for (let i = 0; i < CODE_LENGTH; i++) {
+    code += READABLE_ALPHABET[crypto.randomInt(0, READABLE_ALPHABET.length)];
+  }
+  return code;
 }
 
 function loadOrCreateRoutes() {
-  if (fs.existsSync(ROUTES_FILE)) {
+  if (!ROTATE_PREPRINT && fs.existsSync(ROUTES_FILE)) {
     const existing = JSON.parse(fs.readFileSync(ROUTES_FILE, 'utf8'));
     if (existing?.editions?.it?.code) {
       console.log(`🔒 Preserving existing permanent code for [it]: ${existing.editions.it.code}`);
@@ -57,7 +64,8 @@ function loadOrCreateRoutes() {
     _warning: 'IMMUTABLE PRODUCTION CONTRACT. NEVER regenerate existing edition codes after book publication.',
     domain: DOMAIN,
     basePath: '/alibi-per-due',
-    entropyBits: 144,
+    entropyBits: Math.round(Math.log2(Math.pow(READABLE_ALPHABET.length, CODE_LENGTH))),
+    codeLength: CODE_LENGTH,
     editions: {
       it: {
         locale: 'it',
@@ -81,7 +89,7 @@ function loadOrCreateRoutes() {
 
   fs.mkdirSync(path.dirname(ROUTES_FILE), { recursive: true });
   fs.writeFileSync(ROUTES_FILE, JSON.stringify(routes, null, 2) + '\n', 'utf8');
-  console.log(`🔐 Generated NEW immutable permanent code for [it] (144-bit entropy): ${itCode}`);
+  console.log(`🔐 Generated NEW immutable permanent code for [it] (${routes.entropyBits}-bit readable 8-char): ${itCode}`);
   return routes;
 }
 
