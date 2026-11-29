@@ -1,0 +1,69 @@
+{
+  "caseId": "04",
+  "title": "Sotto la vernice",
+  "setting": "Atelier Lindner",
+  "sceneAssetId": "case_04_scene",
+  "printedQrPage": 45,
+  "introParagraphs": [
+    "Da trent'anni Henrik Lindner era il restauratore a cui musei e collezionisti affidavano le tele più delicate. Due mesi prima gli era arrivato un modesto paesaggio annerito dal fumo, «Mulino nella nebbia»; ieri sera, passando la tela ai raggi X, aveva scoperto un segreto capace di far tremare il mondo dell'arte.",
+    "Convocate quattro persone nel suo atelier per le 21:00, alle 20:55 l'assistente Milo ha trovato Lindner morto sulla scrivania, davanti al bicchiere di amaro quasi vuoto e al flacone delle gocce cardiache rimasto senza tappo."
+  ],
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_p1",
+          "printedPage": 40,
+          "topic": "I quattro tavoli",
+          "clues": "M1–M4",
+          "levels": [
+            "Confronta le dichiarazioni di M2: due ospiti indicano lo stesso tavolo. Sapendo da M1 che una sola persona mente, deduci subito chi dice certamente la verità.",
+            "Sia Clara sia Sonia dichiarano il Tavolo C. Quindi Lukas (Tavolo B) e Bruno (Tavolo D) dicono per forza la verità. Usa M3 (Sonia aveva Polvere di Pomice, presente solo sui tavoli B e C) per smascherare chi mente.",
+            "Lukas = Tavolo B, Sonia = Tavolo C (dice il vero), Bruno = Tavolo D, Clara = Tavolo A (è l'unica a mentire)."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_p2",
+          "printedPage": 42,
+          "topic": "Sei anni di assenze",
+          "clues": "M5–M7",
+          "levels": [
+            "Leggi la nota M5 per stabilire da quale mese e anno può essere stato dipinto il falso paesaggio sopra il ritratto rubato. Quando Elias ti comunicherà gli anni ricavati dalla radiografia, usa M5 per scartare quello impossibile.",
+            "Compila la tabella delle presenze (1944–1949) con M7. Per M5 il quadro originale «La Donna al Balcone» è sparito nell'incendio del marzo 1946: il falso superiore non può precedere il furto. Verifica chi si trovava in città nell'anno compatibile comunicato da Elias.",
+            "Eliminati gli anni anteriori al marzo 1946 (M5), scarta l'anno precedente al furto tra i due trovati da Elias e controlla nella tua griglia l'unico anno successivo: in quell'anno Clara era a Vienna e Sonia a Ginevra, quindi in città c'erano solo Bruno Falk e Lukas Adler."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_p1",
+          "printedPage": 41,
+          "topic": "La polvere sul flacone",
+          "clues": "E1–E2",
+          "levels": [
+            "Applica uno alla volta i tre test di E1 alla tabella E2, eliminando le righe che non soddisfano ciascuna proprietà.",
+            "Agli UV restano «Opaco» solo Polvere di Pomice, Terra d'Ombra e Cera d'Api. In acqua calda non si sciolgono solo Polvere di Pomice e Terra d'Ombra. Controlla l'aspetto alla lente (scaglie piatte).",
+            "L'unica sostanza compatibile con tutti e tre i test è la Terra d'Ombra."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_p2",
+          "printedPage": 43,
+          "topic": "La data sotto la vernice",
+          "clues": "E3–E4",
+          "levels": [
+            "Parti dall'intervallo 1940–1951 ed elimina gli anni esclusi dai primi due reperti di E3 (entrata in produzione del Bianco di Titanio Tipo II e uscita di produzione della Vernice rapida K).",
+            "Il Bianco di Titanio Tipo II esclude 1940–1943; la Vernice rapida K esclude 1949–1951. Restano gli anni 1944–1948. Applica ora il terzo vincolo: il punzone biennale veniva stampato solo negli anni DISPARI.",
+            "Escludendo gli anni pari (1944, 1946, 1948) restano esattamente due anni compatibili con la radiografia: 1945 e 1947. Comunica entrambi gli anni a Mara."
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "caseId": "09",
+  "title": "L'ultimo rintocco",
+  "setting": "Orologeria Krenn",
+  "sceneAssetId": "case_09_scene",
+  "printedQrPage": 95,
+  "introParagraphs": [
+    "Sulla piazza del campanile, il Laboratorio Krenn scandiva il tempo della città da quarant'anni. Stasera Anselm Krenn aveva convocato nel suo studio quattro persone legate al futuro dell'officina, annunciando che dopo cena avrebbe chiuso i conti con un tradimento appena scoperto.",
+    "Alle 21:15 il giovane apprendista Filippo ha trovato Krenn morto alla scrivania, strangolato alle spalle con la sottile catenella d'ottone di una pendola, mentre sul banco l'arresto magnetico aveva fermato di colpo tutti e quattro gli orologi sperimentali."
+  ],
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_p1",
+          "printedPage": 90,
+          "topic": "I tre rintocchi",
+          "clues": "M1–M4",
+          "levels": [
+            "Usa M1–M4 per compilare tutte e tre le colonne degli alibi (20:00, 20:30 e 21:00) prima di confrontarti con Elias.",
+            "Segna in quali rintocchi ciascun sospettato dispone di un testimone esterno confermato (Davide alle 20:00; Irene alle 20:30 e 21:00; Hugo alle 20:00 e 21:00; Marta alle 20:30). Quando Elias ti comunicherà l'ora reale del delitto, individua i due sospettati privi di alibi in quella colonna.",
+            "Alle 20:00 hanno un alibi Davide e Hugo (restano Irene e Marta). Alle 20:30 hanno un alibi Irene e Marta (restano Davide e Hugo). Alle 21:00 hanno un alibi Irene e Hugo (restano Davide Orsi e Marta Zeller)."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_p2",
+          "printedPage": 92,
+          "topic": "Le quattro cassette del caveau",
+          "clues": "M5–M7",
+          "levels": [
+            "Confronta la prima e l'ultima nota di ciascuna melodia (α, β, γ, δ) utilizzando i vincoli 1–4 di M7.",
+            "Le cassette di Hugo (I e IV) iniziano con LA (α o δ). Le cassette di Davide (I e III) terminano con DO o MI (α o γ). La Cassetta I è firmata da entrambi: individua l'unica melodia che soddisfa entrambe le condizioni.",
+            "Cassetta I = α (LA–FA–RE–MI–SOL–DO); Cassetta II = β (MI–SOL–DO–LA–FA–RE); Cassetta III = γ (DO–RE–FA–LA–SOL–MI); Cassetta IV = δ (LA–SOL–MI–DO–FA–RE)."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_p1",
+          "printedPage": 91,
+          "topic": "I quattro orologi sfasati",
+          "clues": "E1–E2",
+          "levels": [
+            "Partendo dalle 18:00, calcola per ciascun orologio (A, B, C, D) l'ora teorica alle 20:00 (+2 h), alle 20:30 (+2,5 h) e alle 21:00 (+3 h) usando il relativo scarto orario.",
+            "Confronta i risultati con l'ORA FERMA (A 21:12, B 20:42, C 20:04, D 20:48). Verifica quale rintocco è confermato esattamente da tre orologi su quattro e quale orologio segna invece l'orario di un rintocco diverso.",
+            "Alle 21:00 (3 ore): A (+12 min) = 21:12, B (−18 min) = 20:42, D (−12 min) = 20:48: tre orologi confermano le 21:00 reali. L'orologio C (+2 min/h) dovrebbe segnare 21:06 ma è fermo sulle 20:04: è stato spostato per simulare le 20:00."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_p2",
+          "printedPage": 93,
+          "topic": "Il rullo del carillon",
+          "clues": "E3–E4",
+          "levels": [
+            "Non iniziare a leggere dalla Posizione 1: cerca prima la tacca ★ indicata dalle istruzioni di E4.",
+            "La tacca ★ si trova alla Posizione 4 (LA). Poiché il cilindro è circolare, dopo la Posizione 6 si prosegue dalla Posizione 1 nell'ordine 4 → 5 → 6 → 1 → 2 → 3.",
+            "Pos. 4 = LA, Pos. 5 = FA, Pos. 6 = RE, Pos. 1 = MI, Pos. 2 = SOL, Pos. 3 = DO → Melodia LA–FA–RE–MI–SOL–DO."
+          ]
+        }
+      ]
+    }
+  }
+}

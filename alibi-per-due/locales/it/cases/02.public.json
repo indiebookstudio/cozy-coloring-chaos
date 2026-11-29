@@ -1,0 +1,69 @@
+{
+  "caseId": "02",
+  "title": "Il peso del vapore",
+  "setting": "Bagni di Pietra",
+  "sceneAssetId": "case_02_scene",
+  "printedQrPage": 25,
+  "introParagraphs": [
+    "Ogni martedì sera, quando i vecchi Bagni di Pietra chiudevano al pubblico, il creditore Victor Radek riceveva i suoi debitori nella Sala del Vapore per incassare le rate, conservando i loro pegni di valore affettivo chiusi in sacchetti di velluto nero.",
+    "Alle 21:55 il guardiano notturno Nils ha sentito una lite dal tubo acustico e ha trovato Radek morto sulla panca, colpito alla nuca con il pesante volantino d'ottone svitato dal tubo, mentre i quattro sacchetti di velluto giacevano sparsi sulle piastrelle bagnate."
+  ],
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_p1",
+          "printedPage": 20,
+          "topic": "Le quattro stanze",
+          "clues": "M1–M4",
+          "levels": [
+            "Parti dal dato diretto di M1 sullo Spogliatoio. Poi incrocia M3 e M4 per capire chi non è entrato nella Vasca Fredda.",
+            "Hanna era nello Spogliatoio (M1). Né Rolf (M3) né Alma (M4) sono entrati nella Vasca Fredda, quindi lì si trovava Dante. Per M2 nella Sala Riposo è stata udita una voce maschile: escluso Dante, resta un solo uomo.",
+            "Spogliatoio = Hanna Berg; Sala Riposo = Rolf Stern; Vasca Fredda = Dante Koster; Stanza del Sale = Alma Dorner."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_p2",
+          "printedPage": 22,
+          "topic": "Il registro dei pegni",
+          "clues": "M5–M7",
+          "levels": [
+            "Usa i vincoli su genere, metallo, peso e tema sportivo in M7 per abbinare ciascun pegno al proprietario, ricordando le parole udite da Nils in M5.",
+            "Hanna ha un gioiello d'oro diverso da un orologio (Anello da 25 g); Dante ha l'Orologio da 85 g. I due oggetti d'argento pesano entrambi 45 g: uno è sportivo (Rolf), l'altro è il medaglione con foto (Alma). M5 collega l'aggressione alla scoperta del proprio pegno venduto.",
+            "Orologio da tasca (85 g) = Dante Koster; Medaglione con foto (45 g) = Alma Dorner; Anello con sigillo (25 g) = Hanna Berg; Medaglia sportiva (45 g) = Rolf Stern."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_p1",
+          "printedPage": 21,
+          "topic": "La pianta dei Bagni di Pietra",
+          "clues": "E1–E2",
+          "levels": [
+            "Identifica prima i nomi delle quattro stanze (I–IV) usando le pareti confinanti e la presenza di porte e lucchetti indicati in E1.",
+            "La stanza che confina con la Guardiola di Nils ed è senza porta a sud è I (Spogliatoio). La stanza confinante con la Sala del Vapore è IV (Stanza del Sale). La porta a sud con lucchetto esterno chiuso appartiene alla II (Sala Riposo). Verifica in E2 quali stanze hanno porte aperte sul Passaggio Sud.",
+            "I = Spogliatoio, II = Sala Riposo (lucchetto chiuso), III = Vasca Fredda (aperta), IV = Stanza del Sale (aperta). Solo III e IV danno accesso cieco alla Sala del Vapore."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_p2",
+          "printedPage": 23,
+          "topic": "La bilancia d'ottone",
+          "clues": "E3–E4",
+          "levels": [
+            "Risolvi le quattro pesate in equilibrio partendo dalla Pesata 1 (S1 + 5 g = 20 g + 10 g). La tara è già compensata su entrambi i piatti.",
+            "Dalla prima pesata trovi S1 = 25 g. Sostituiscilo nella Pesata 2 per ricavare S2, poi usa S2 nella Pesata 3 per ottenere la somma S3 + S4, ricordando che dalla Pesata 4 i due sacchetti pesano uguale.",
+            "S1 = 25 g, S2 = 85 g, S3 + S4 = 90 g, quindi S3 = S4 = 45 g. Solo S3 ha il sigillo spezzato e sangue fresco: il piombo al suo interno pesa 45 g."
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "caseId": "03",
+  "diagrams": {
+    "railway": {
+      "speedKmh": 60,
+      "stopMinutes": 5,
+      "incidentKm": 52,
+      "incidentTime": "23:02",
+      "incidentLeg": 3,
+      "stations": [
+        { "name": "Porto Nord", "km": 0, "arrival": "—", "departure": "22:00", "legToNext": 1 },
+        { "name": "Valverde", "km": 20, "arrival": "22:20", "departure": "22:25", "legToNext": 2 },
+        { "name": "Ponte Grigio", "km": 40, "arrival": "22:45", "departure": "22:50", "legToNext": 3 },
+        { "name": "San Vito", "km": 65, "arrival": "23:15", "departure": "23:20", "legToNext": 4 },
+        { "name": "Passo Corvo", "km": 85, "arrival": "23:40", "departure": "—", "legToNext": null }
+      ],
+      "alibis": [
+        { "name": "Nora Halden", "leg2": true, "leg3": false, "leg4": false },
+        { "name": "Julian Weber", "leg2": false, "leg3": false, "leg4": true },
+        { "name": "Tessa Varga", "leg2": false, "leg3": true, "leg4": false },
+        { "name": "Otto Reiner", "leg2": true, "leg3": true, "leg4": false }
+      ]
+    },
+    "cipherGrid": {
+      "rows": 5,
+      "cols": 5,
+      "matrix": [
+        ["A", "B", "C", "D", "E"],
+        ["F", "G", "H", "I", "L"],
+        ["M", "N", "O", "P", "Q"],
+        ["R", "S", "T", "U", "V"],
+        ["Z", "1", "2", "3", "4"]
+      ],
+      "word1Codes": ["21", "11", "25", "42", "11"],
+      "word1Letters": ["F", "A", "L", "S", "A"],
+      "word2Codes": ["34", "24", "25", "33", "32", "15", "55"],
+      "word2Letters": ["P", "I", "L", "O", "N", "E", "4"]
+    }
+  }
+}

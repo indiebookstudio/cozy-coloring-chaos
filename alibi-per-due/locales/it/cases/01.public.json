@@ -1,0 +1,69 @@
+{
+  "caseId": "01",
+  "title": "Sette secondi di applausi",
+  "setting": "Teatro del Porto",
+  "sceneAssetId": "case_01_scene",
+  "printedQrPage": 15,
+  "introParagraphs": [
+    "Al Teatro del Porto c'era un nastro d'archivio che in città conoscevano tutti: sette secondi di applausi registrati ventitré anni prima dal conduttore radiofonico Leonard Voss. In mezzo al battimani si distinguevano sempre gli stessi rumori di fondo: una tosse, un fischio acuto, una risata in ritardo.",
+    "Questa sera, a teatro chiuso al pubblico, quel nastro è partito due volte per una prova riservata sul naufragio del traghetto Alba. Alla fine del secondo applauso, una voce dal palco ha gridato di chiamare un medico: dietro il telo semitrasparente, Leonard Voss giaceva morto alla scrivania."
+  ],
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_p1",
+          "printedPage": 10,
+          "topic": "Le quattro poltrone",
+          "clues": "M1–M3",
+          "levels": [
+            "Disegna quattro poltrone numerate da 1 (Pianoforte) a 4 (Orologio). Da M1 e M2 ricavi l'ordine relativo tra June, Iris e Gideon.",
+            "L'ordine relativo da sinistra a destra è June → Iris → Gideon. Applica ora M3: tra June e Silas c'è esattamente una poltrona occupata. Verifica in quale posizione può sedere June senza tagliar fuori Gideon.",
+            "June è al Posto 1, Iris al Posto 2, Silas al Posto 3 e Gideon al Posto 4."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_p2",
+          "printedPage": 12,
+          "topic": "La scaletta della prova",
+          "clues": "M7",
+          "levels": [
+            "Parti dall'unica striscia che inizia con FARO. Osserva le ultime due caselle di quella striscia e cerca la striscia che inizia con gli stessi due elementi.",
+            "La striscia con FARO termina con CAMPANA e «nessuno». La striscia successiva comincia con questi due elementi e termina con «ha paura» e LEGNO. Prosegui concatenando sempre le ultime due caselle con le prime due del pezzo seguente.",
+            "L'ordine delle cinque strisce dall'alto verso il basso è 3 → 5 → 1 → 4 → 2. Al FARO corrispondono CAMPANA poi LEGNO («Qui nessuno ha paura»); alla NAVE corrispondono LEGNO poi CAMPANA («Iris, al saggio tienimi il posto vicino alla porta»)."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_p1",
+          "printedPage": 11,
+          "topic": "Due visite dietro il telo",
+          "clues": "E1–E2",
+          "levels": [
+            "Fai attenzione al verso di lettura: la telecamera fissa inquadra le poltrone partendo dall'Orologio (Posto 4) verso il Pianoforte (Posto 1).",
+            "Leggendo da destra (4 → 3 → 2 → 1), nella Scena 1 (FARO) i primi due posti (4 e 3) sono occupati e quello successivo è vuoto. Nella Scena 2 (NAVE), tra il posto del secondo visitatore e quello vuoto del FARO c'è esattamente una poltrona occupata.",
+            "Nella scena del FARO è vuoto il Posto 2; nella scena della NAVE è vuoto il Posto 4."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_p2",
+          "printedPage": 13,
+          "topic": "Dentro i sette secondi di applausi",
+          "clues": "E3–E4",
+          "levels": [
+            "Confronta le due colonne cercando un suono caratteristico che compare una sola volta in entrambe, come il Fischio, per individuare lo sfasamento fra il nastro d'archivio e la clip del filmato.",
+            "Il Fischio cade al secondo 4 dell'archivio e al secondo 5 del filmato. Allinea i 7 secondi dell'archivio (1–7) con i secondi 2–8 del filmato, ignorando i secondi esterni 1 e 9. Cancella dal filmato i suoni già incisi nell'archivio.",
+            "Al secondo 3 del filmato il legno coincide e avanza CAMPANA; al secondo 6 nell'archivio ci sono solo applausi e avanza LEGNO. I due suoni live del delitto, in ordine, sono CAMPANA → LEGNO."
+          ]
+        }
+      ]
+    }
+  }
+}

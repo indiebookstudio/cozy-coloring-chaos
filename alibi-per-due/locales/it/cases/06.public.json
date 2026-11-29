@@ -1,0 +1,69 @@
+{
+  "caseId": "06",
+  "title": "Il cielo di vetro",
+  "setting": "Osservatorio di Monte Alto",
+  "sceneAssetId": "case_06_scene",
+  "printedQrPage": 65,
+  "introParagraphs": [
+    "L'Osservatorio di Monte Alto rischiava la chiusura ministeriale per mancanza di risultati, ma il 14 ottobre la scoperta della «Cometa Solis-4» sulla Lastra #407 lo aveva rilanciato assicurando un finanziamento decennale. Questa sera la direttrice Vera Solis aveva trattenuto quattro persone per l'ultima verifica tecnica.",
+    "Alle 00:38 la sirena d'emergenza della Cupola Principale ha squarciato la notte: salito dal generatore, il guardiano Pietro ha trovato Vera Solis morta ai piedi della scala a chiocciola di ferro e la Lastra originale #407 ridotta in frantumi sulla scrivania."
+  ],
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_p1",
+          "printedPage": 60,
+          "topic": "Le quattro stanze di lavoro",
+          "clues": "M1–M4",
+          "levels": [
+            "Parti dal dato diretto di M1 su Camilla. Poi utilizza M2 per dividere le due stanze fotografiche assegnate ai due uomini.",
+            "Camilla era assegnata alla Biblioteca (M1). Dario e Oskar erano assegnati a Camera Oscura e Archivio Ottico (M2): per M3 Dario soffre d'asma ed evita i vapori acidi della Camera Oscura, lasciando un'unica stanza libera per Miriam (M4).",
+            "Biblioteca = Camilla Dori; Ufficio Calcoli = Miriam Lantz; Camera Oscura = Oskar Holm; Archivio Ottico = Dario Ferri."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_p2",
+          "printedPage": 62,
+          "topic": "Le quattro lastre d'archivio",
+          "clues": "M5–M7",
+          "levels": [
+            "Incrocia i vincoli delle colonne (punti 1 e 2 di M7) con quelli delle righe (punti 3 e 4) per trovare la coordinata di ciascuna lastra.",
+            "V-11 e V-13 (firmate da Miriam) appartengono alla Colonna B; V-12 e V-14 (firmate da Camilla) appartengono alla Colonna E. V-11 e V-12 sono alla Riga 2, mentre V-13 e V-14 sono alla Riga 5.",
+            "V-11 = B2 (Oskar + Miriam); V-12 = E2 (Dario + Camilla); V-13 = B5 (Dario + Miriam); V-14 = E5 (Oskar + Camilla)."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_p1",
+          "printedPage": 61,
+          "topic": "Il carico del generatore",
+          "clues": "E1–E2",
+          "levels": [
+            "Dal consumo totale registrato alle 00:38 (1.170 W), sottrai prima i 500 W fissi della Cupola Principale (400 W) e della sirena (100 W).",
+            "Restano 670 W per le stanze del piano inferiore. Cerca fra le potenze disponibili (550 W, 250 W, 120 W, 50 W) l'unica somma uguale a 670 W e verifica quali apparecchi richiedono pressione manuale continua.",
+            "550 W (Biblioteca, pedale) + 120 W (Ufficio Calcoli, tasto) = 670 W. Le due stanze SPENTE (senza alibi elettrico) sono Camera Oscura e Archivio Ottico."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_p2",
+          "printedPage": 63,
+          "topic": "Il comparatore a lastre",
+          "clues": "E3–E4",
+          "levels": [
+            "Cancella nella griglia 6×6 gli otto punti del catalogo indicati in E3 (A1, A5, B6, C3, D1, D5, E6, F3) per individuare il nono punto rimasto sulla Lastra #407.",
+            "Il punto rimasto sulla #407 è in E2. Ricorda però E4: la stampa a contatto faccia a faccia specchia le colonne (A ↔ F, B ↔ E, C ↔ D) lasciando invariata la riga.",
+            "Sulla Lastra #407 la presunta cometa è in E2; specchiando la colonna (E ↔ B), la stella sulla vecchia lastra donatrice si trova in B2 (non E2!)."
+          ]
+        }
+      ]
+    }
+  }
+}

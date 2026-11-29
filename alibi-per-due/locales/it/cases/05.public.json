@@ -1,0 +1,69 @@
+{
+  "caseId": "05",
+  "title": "La linea occupata",
+  "setting": "Grand Hotel Aurora",
+  "sceneAssetId": "case_05_scene",
+  "printedQrPage": 55,
+  "introParagraphs": [
+    "In pieno gennaio l'editrice Beatrice Morel aveva affittato l'intero Grand Hotel Aurora, chiuso al pubblico, per riunire quattro persone legate al successo di «Lettere dall'inverno», il romanzo pubblicato dieci anni prima sotto lo pseudonimo di «A. Verner».",
+    "Alle 23:00 precise il portiere Carlo, seduto al centralino proprio sotto la Suite 304, ha udito una colluttazione e un tonfo sul soffitto. Salito al terzo piano, ha trovato Beatrice morta sul tappeto, colpita alla testa con la lampada di bronzo, mentre nel caminetto fumava ancora la cenere di una lettera."
+  ],
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_p1",
+          "printedPage": 50,
+          "topic": "Le quattro camere",
+          "clues": "M1–M4",
+          "levels": [
+            "Separa subito gli ospiti dei piani inferiori (102 al 1° piano, 204 al 2° piano) da quelli del terzo piano (301 e 305) usando M1, poi assegna ciascuna stanza con M2 e M3.",
+            "Da M1 Greta ed Elena alloggiano sotto il terzo piano; per M2 Elena riceve il vassoio del tè al secondo piano (204), quindi Greta è alla 102. Al terzo piano, Felix rifiuta la 301 davanti alle scale rumorose (M3).",
+            "Camera 102 = Greta Soren; Camera 204 = Elena Vance; Camera 301 = Martin Krell (confermato da M4); Camera 305 = Felix Bauer."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_p2",
+          "printedPage": 52,
+          "topic": "Le quattro lingue",
+          "clues": "M5–M7",
+          "levels": [
+            "Applica la regola di simmetria di M7: ogni ospite conosce esattamente DUE lingue e ogni lingua è conosciuta esattamente da DUE ospiti. Inserisci prima i dati diretti di Greta (1) e di Felix (2).",
+            "Greta conosce Francese e Svedese. Felix non conosce Francese né Polacco, quindi conosce per forza Tedesco e Svedese. Con Greta e Felix, lo Svedese ha già raggiunto 2 persone: né Martin né Elena possono conoscerlo.",
+            "Martin non conosce il Tedesco (3) né lo Svedese → Francese e Polacco. Elena non conosce il Francese (4) né lo Svedese → Tedesco e Polacco."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_p1",
+          "printedPage": 51,
+          "topic": "Il centralino a spine",
+          "clues": "E1–E2",
+          "levels": [
+            "Segui cronologicamente l'inserimento e la chiusura di ciascuno dei quattro cavi (A, B, C, D) dalle 22:45 fino alle 23:00 esatte.",
+            "Il Cavo A (301 ↔ 304) chiude alle 22:52; il Cavo C (204 ↔ 305) chiude alle 22:57. Verifica quali cavi restano collegati alle 23:00 e su quali Carlo conferma voci vive.",
+            "Alle 23:00 sono attivi con voce confermata solo il Cavo B (Camera 102) e il Cavo D (Camera 301). Le camere SENZA alibi alle 23:00 sono 204 e 305."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_p2",
+          "printedPage": 53,
+          "topic": "Il cifrario del romanzo",
+          "clues": "E3–E4",
+          "levels": [
+            "In ogni coppia «riga-parola», il primo numero indica la riga dell'esergo (1–5) e il secondo indica la posizione della parola in quella riga da sinistra a destra; prendi la prima lettera di quella parola.",
+            "Per la Parola 1: 1-4 = dorme (D), 1-5 = il (I), 1-7 = antico (A), 2-6 = rive (R), 5-3 = il (I), 2-4 = oggi (O). Per la Parola 2 inizia da 4-2 = parola (P) e 4-1 = Ogni (O).",
+            "Parola 1 = DIARIO; Parola 2 = POLACCO («DIARIO POLACCO»)."
+          ]
+        }
+      ]
+    }
+  }
+}

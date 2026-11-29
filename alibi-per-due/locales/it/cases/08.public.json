@@ -1,0 +1,69 @@
+{
+  "caseId": "08",
+  "title": "La settima cassa",
+  "setting": "Magazzino Doganale 4",
+  "sceneAssetId": "case_08_scene",
+  "printedQrPage": 85,
+  "introParagraphs": [
+    "Sul bordo della diga foranea, il Magazzino 4 della Dogana custodiva quattro spedizioni da sei casse ciascuna bloccate dall'ispettore capo Arturo Bardi. Alle 00:30, non vedendolo arrivare in Capitaneria, il guardiano Gino ha aperto il magazzino con le chiavi di riserva.",
+    "Accanto a una pila di casse di legno, Bardi giaceva morto sulle assi bagnate, colpito alla nuca con un piede di porco, mentre il suo orologio da tasca si era fermato esattamente alle 23:30. Ai suoi piedi c'era una settima cassa fuori manifesto forzata a metà, piena di fiale di vetro."
+  ],
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_p1",
+          "printedPage": 80,
+          "topic": "Le quattro barche del molo",
+          "clues": "M1–M4",
+          "levels": [
+            "Assegna subito la barca di servizio della Dogana (M1) e utilizza il requisito della patente costiera (M2) per determinare chi guida la Stella.",
+            "Claudio ha il Maestrale (M1). Né Silvia né Agnese hanno mai guidato la Stella, quindi è di Renzo (M2). Per M3 Agnese è salpata su una barca con nome di vento: essendo il Maestrale già di Claudio, resta un solo vento.",
+            "Maestrale = Claudio Righi; Stella = Renzo Baldi; Libeccio = Agnese Lodi; Cormorano = Silvia Corvi."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_p2",
+          "printedPage": 82,
+          "topic": "Le quattro bolle di carico",
+          "clues": "M5–M7",
+          "levels": [
+            "Ricorda che su ogni bolla (M6) compare esattamente una firma di trasporto (Renzo o Silvia) e una firma di controllo/assicurazione (Claudio o Agnese). Incrocia i punti 1–4 di M7.",
+            "Renzo firma Bolla I (Ricambi) e Bolla IV (Caffè); Silvia firma Bolla II (Tessuti) e Bolla III (Porcellane). Claudio controlla i carichi del mattino (I e II), Agnese i carichi serali (III e IV).",
+            "Bolla I = Renzo + Claudio; Bolla II = Silvia + Claudio; Bolla III = Silvia + Agnese; Bolla IV = Renzo + Agnese."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_p1",
+          "printedPage": 81,
+          "topic": "La marea e il ponte",
+          "clues": "E1–E2",
+          "levels": [
+            "Conta quante mezz'ore passano tra le 21:00 e le 23:30, somma +0,20 m per ogni mezz'ora alla profondità di partenza (1,10 m) e sottrai la nuova profondità dai 4,30 m del ponte.",
+            "Passano 5 mezze ore (+1,00 m): alle 23:30 la profondità è 2,10 m e lo spazio sopra l'acqua sotto il ponte è 4,30 − 2,10 = 2,20 m. Controlla che ciascuna barca abbia sia pescaggio inferiore a 2,10 m sia altezza inferiore a 2,20 m.",
+            "Il Libeccio si incaglia (pescaggio 2,50 m) e il Maestrale urta il ponte (altezza 2,60 m). Passano soltanto Cormorano e Stella."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_p2",
+          "printedPage": 83,
+          "topic": "I sigilli di piombo",
+          "clues": "E3–E4",
+          "levels": [
+            "Per ciascuno degli otto sigilli selezionati per l'ispezione (A e B sono riferimenti provvisori), somma le prime tre cifre (A + B + C) e controlla se l'ultima cifra del risultato coincide con D.",
+            "Verifica in ordine: 247-3 → 13 (3), 518-4 → 14 (4), 369-8 → 18 (8), 194-4 → 14 (4), 625-3 → 13 (3). Controlla ora la Cassa 3B sulla Bolla III e le due successive.",
+            "Su Bolla III (Cassa 3B), il codice 485-9 dà 4 + 8 + 5 = 17: l'ultima cifra attesa è 7, non 9! Tutti gli altri sette sigilli sono autentici."
+          ]
+        }
+      ]
+    }
+  }
+}
