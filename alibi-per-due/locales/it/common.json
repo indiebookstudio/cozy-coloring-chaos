@@ -1,0 +1,120 @@
+{
+  "locale": "it",
+  "bookTitle": "ALIBI PER DUE",
+  "bookTitleLeft": "ALIBI PER",
+  "bookTitleRight": "DUE",
+  "bookSubtitle": "Il libro-gioco investigativo per coppie",
+  "authorBy": "Un libro di",
+  "authorName": "Lucas C. Morica",
+  "caseLabel": "Caso",
+  "ui": {
+    "loading": "Apertura del fascicolo riservato…",
+    "loadingSolution": "Decifrazione della soluzione in corso…",
+    "noscript": "Attiva JavaScript nel browser per consultare gli aiuti, la soluzione e l'epilogo di questo caso.",
+    "errorTitle": "Fascicolo non disponibile",
+    "errorLoad": "Impossibile caricare i documenti del caso. Verifica la connessione e riprova.",
+    "retryBtn": "Riprova",
+    "footerNote": "ALIBI PER DUE · Fascicolo digitale riservato ai lettori del libro",
+    "backToCaseMenu": "Torna al menu del caso",
+    "backToTop": "Torna all'inizio"
+  },
+  "menu": {
+    "dossierTag": "Fascicolo investigativo",
+    "introHeading": "Il caso",
+    "actionsHeading": "Scegli cosa aprire",
+    "mara": {
+      "badge": "Pagine pari",
+      "title": "Aiuti per Mara",
+      "subtitle": "Testimonianze, persone e contraddizioni."
+    },
+    "elias": {
+      "badge": "Pagine dispari",
+      "title": "Aiuti per Elias",
+      "subtitle": "Tracce, tempi e prove."
+    },
+    "solution": {
+      "badge": "Fascicolo riservato",
+      "title": "Soluzione ed epilogo",
+      "subtitle": "Da aprire dopo aver completato il verbale di accusa."
+    }
+  },
+  "hints": {
+    "maraSectionTitle": "Aiuti per Mara",
+    "maraSectionSubtitle": "Testimonianze, persone e contraddizioni",
+    "maraInstructions": "Apri un livello alla volta solo se siete bloccati. Gli aiuti di Mara non rivelano ciò che deve ricavare Elias.",
+    "eliasSectionTitle": "Aiuti per Elias",
+    "eliasSectionSubtitle": "Tracce, tempi e prove",
+    "eliasInstructions": "Apri un livello alla volta solo se siete bloccati. Gli aiuti di Elias non rivelano ciò che deve ricavare Mara.",
+    "phase1Title": "Prima fase · Riduzione dei sospettati",
+    "phase2Title": "Seconda fase · Prova decisiva",
+    "showHint": "Mostra aiuto",
+    "hideHint": "Nascondi aiuto",
+    "cluesLabel": "Indizi:",
+    "pageLabel": "Pag.",
+    "levelNames": {
+      "1": "Livello 1 · Orientamento iniziale",
+      "2": "Livello 2 · Suggerimento sul procedimento",
+      "3": "Livello 3 · Risultato dell'enigma"
+    }
+  },
+  "spoiler": {
+    "badge": "Protezione anti-spoiler",
+    "title": "Attenzione: stai per scoprire il colpevole.",
+    "body": "«Avete completato il verbale di accusa? Proseguendo scoprirete la soluzione completa del caso.»",
+    "backBtn": "Torna all'indagine",
+    "revealBtn": "Rivela la soluzione"
+  },
+  "solution": {
+    "sectionALabel": "Sezione A · Il colpevole",
+    "sectionBLabel": "Sezione B · La prima fase",
+    "sectionCLabel": "Sezione C · La seconda fase",
+    "sectionDLabel": "Sezione D · L'incrocio decisivo",
+    "sectionELabel": "Sezione E · Il movente e la ricostruzione",
+    "sectionFLabel": "Sezione F · Epilogo",
+    "culpritTag": "Colpevole",
+    "summaryLabel": "Ricostruzione del delitto",
+    "motiveLabel": "Movente",
+    "cluesUsedLabel": "Indizi collegati:",
+    "keyResultLabel": "Esito:",
+    "epiloguePrompt": "La soluzione è completa. Quando siete pronti, aprite il racconto conclusivo illustrato.",
+    "readEpilogueBtn": "Leggi l'epilogo",
+    "convergence": {
+      "title": "Schema conclusivo · Convergenza Mara + Elias",
+      "maraHeader": "Indagine di Mara",
+      "eliasHeader": "Indagine di Elias",
+      "intersectionHeader": "Incrocio decisivo",
+      "excludedHeader": "Sospettati esclusi"
+    }
+  },
+  "epilogue": {
+    "badge": "Epilogo narrativo",
+    "backToSolutionBtn": "Torna alla soluzione",
+    "backToMenuBtn": "Torna al menu del caso"
+  },
+  "alt": {
+    "sceneTemplate": "Ambientazione del {caseLabel} {caseNumber}: {setting}",
+    "maraPortrait": "Ritratto di Mara Vale",
+    "eliasPortrait": "Ritratto di Elias Ward",
+    "culpritPortraitTemplate": "Ritratto di {name}",
+    "epilogueImageTemplate": "Illustrazione dell'epilogo: {title}"
+  },
+  "diagrams": {
+    "yes": "Sì",
+    "no": "No",
+    "compatible": "Compatibile",
+    "excluded": "Escluso",
+    "authentic": "Autentico",
+    "forged": "Falso",
+    "active": "Attiva",
+    "closed": "Chiusa",
+    "empty": "Vuota",
+    "occupied": "Occupata",
+    "alibi": "Alibi",
+    "noAlibi": "Senza alibi",
+    "tampered": "Manomesso",
+    "confirmed": "Confermato",
+    "start": "Partenza",
+    "end": "Arrivo",
+    "step": "Passo"
+  }
+}

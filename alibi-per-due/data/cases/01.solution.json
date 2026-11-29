@@ -1,0 +1,34 @@
+{
+  "caseId": "01",
+  "diagrams": {
+    "seating": {
+      "seats": [
+        { "num": 1, "person": "June Lark", "emptyInFaro": false, "emptyInNave": false },
+        { "num": 2, "person": "Iris Bell", "emptyInFaro": true, "emptyInNave": false },
+        { "num": 3, "person": "Silas Moss", "emptyInFaro": false, "emptyInNave": false },
+        { "num": 4, "person": "Gideon Pike", "emptyInFaro": false, "emptyInNave": true }
+      ],
+      "strips": [
+        { "id": 3, "cells": ["FARO", "«Qui»", "CAMPANA", "«nessuno»"] },
+        { "id": 5, "cells": ["CAMPANA", "«nessuno»", "«ha paura»", "LEGNO"] },
+        { "id": 1, "cells": ["«ha paura»", "LEGNO", "NAVE", "«Iris, al saggio»"] },
+        { "id": 4, "cells": ["NAVE", "«Iris, al saggio»", "LEGNO", "«tienimi il posto»"] },
+        { "id": 2, "cells": ["LEGNO", "«tienimi il posto»", "CAMPANA", "«vicino alla porta»"] }
+      ],
+      "stripOrder": [3, 5, 1, 4, 2]
+    },
+    "audioTimeline": {
+      "rows": [
+        { "clipSec": 1, "archiveSec": null, "archiveSound": null, "clipSound": "Legno", "residual": null, "ignored": true },
+        { "clipSec": 2, "archiveSec": 1, "archiveSound": "Tosse", "clipSound": "Tosse", "residual": null, "ignored": false },
+        { "clipSec": 3, "archiveSec": 2, "archiveSound": "Legno", "clipSound": "Legno + Campana", "residual": "CAMPANA", "ignored": false },
+        { "clipSec": 4, "archiveSec": 3, "archiveSound": "Solo applausi", "clipSound": "Solo applausi", "residual": null, "ignored": false },
+        { "clipSec": 5, "archiveSec": 4, "archiveSound": "Fischio", "clipSound": "Fischio", "residual": null, "ignored": false, "anchor": true },
+        { "clipSec": 6, "archiveSec": 5, "archiveSound": "Solo applausi", "clipSound": "Legno", "residual": "LEGNO", "ignored": false },
+        { "clipSec": 7, "archiveSec": 6, "archiveSound": "Campana", "clipSound": "Campana", "residual": null, "ignored": false },
+        { "clipSec": 8, "archiveSec": 7, "archiveSound": "Risata", "clipSound": "Risata", "residual": null, "ignored": false },
+        { "clipSec": 9, "archiveSec": null, "archiveSound": null, "clipSound": "Campana", "residual": null, "ignored": true }
+      ]
+    }
+  }
+}

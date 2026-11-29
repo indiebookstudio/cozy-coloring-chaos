@@ -1,0 +1,69 @@
+{
+  "caseId": "10",
+  "title": "Il fascicolo chiuso",
+  "setting": "Palazzo di Giustizia",
+  "sceneAssetId": "case_10_scene",
+  "printedQrPage": 105,
+  "introParagraphs": [
+    "Sette anni prima, Mara Vale ed Elias Ward si erano incontrati per la prima volta sul Fascicolo 108, il fallimento pilotato della Cassa Marittima chiuso senza colpevoli dopo la sparizione dell'allegato decisivo. Stasera l'archivista capo Corrado Salvi aveva chiamato Mara: «Riordinando gli scaffali del seminterrato ho ritrovato ciò che mancava al Fascicolo 108».",
+    "Alle 22:00 in punto Mara ed Elias sono scesi nella Sala dei Sigilli con il guardiano Luigi e hanno trovato Corrado Salvi morto davanti alla scrivania, colpito alla testa con il timbro a secco in ottone del tribunale, accanto alla cartella vuota del Fascicolo 108."
+  ],
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_p1",
+          "printedPage": 100,
+          "topic": "I quattro piani del Palazzo",
+          "clues": "M1–M4",
+          "levels": [
+            "Parti dal piano fisso indicato in M2 per Paola Greco, poi ricostruisci la sequenza verticale degli altri tre uffici usando M1 e M3.",
+            "Paola è al Piano 1 (M2). Da M1 e M3 ottieni l'ordine verso l'alto Alberto → Livia → Sandro, pienamente compatibile con M4 (Alberto non occupa né il primo né l'ultimo piano).",
+            "Piano 1 = Paola Greco; Piano 2 = Alberto Melli; Piano 3 = Livia Valenti; Piano 4 = Sandro Neri."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_p2",
+          "printedPage": 102,
+          "topic": "Gli allegati del Fascicolo 108",
+          "clues": "M5–M7",
+          "levels": [
+            "Incrocia i quattro vincoli di M7 per associare ciascuna coppia di firme a uno dei quattro atti (MANDATO, VERBALE, PERIZIA, DECRETO).",
+            "Per i punti 1 e 3, Sandro firma solo MANDATO e DECRETO, mentre Livia firma solo MANDATO e PERIZIA: l'unico atto che entrambi firmano (Allegato 1) deve essere il MANDATO. Ricava gli altri per esclusione con i punti 2 e 4.",
+            "Allegato 1 (Livia + Sandro) = MANDATO; Allegato 2 (Paola + Alberto) = VERBALE; Allegato 3 (Livia + Alberto) = PERIZIA; Allegato 4 (Paola + Sandro) = DECRETO."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_p1",
+          "printedPage": 101,
+          "topic": "Il nastro del montacarichi",
+          "clues": "E1–E2",
+          "levels": [
+            "Parti dal Piano 0 alle 21:00 e somma o sottrai in sequenza tutti i nove spostamenti (+2, +2, −3, −2, +2, +2, −4, +4, −3) annotando il piano dopo ogni mossa.",
+            "Le prime tre mosse portano a 0 → 2 → 4 → 1. Prosegui con le mosse successive per individuare le due discese al Piano −1 e annota da quale piano è partita ciascuna visita.",
+            "Sequenza delle fermate: 0 → 2 → 4 → 1 → −1 → 1 → 3 → −1 → 3 → 0. La prima visita al Piano −1 parte dal Piano 1 (e vi ritorna); la seconda parte dal Piano 3 (e vi ritorna)."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_p2",
+          "printedPage": 103,
+          "topic": "La griglia del custode",
+          "clues": "E3–E4",
+          "levels": [
+            "Parti dalla casella con la stella M★ (Riga 1, Colonna 2) e spostati di una casella alla volta secondo i punti cardinali: N = Su, S = Giù, E = Destra, O = Sinistra.",
+            "Per la Parola 1 parti da M★ e segui E (A), S (N), E (D), S (A), O (T), O (O), arrivando alla O di Riga 3, Colonna 2. Da lì continua per la Parola 2 seguendo S, S, E, E, N.",
+            "Parola 1 = MANDATO; Parola 2 = FALSO. Il messaggio finale di Corrado è MANDATO FALSO."
+          ]
+        }
+      ]
+    }
+  }
+}

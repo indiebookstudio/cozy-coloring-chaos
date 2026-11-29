@@ -1,0 +1,69 @@
+{
+  "caseId": "03",
+  "title": "Quattro fermate nel buio",
+  "setting": "Notturno 412",
+  "sceneAssetId": "case_03_scene",
+  "printedQrPage": 35,
+  "introParagraphs": [
+    "Il Notturno 412 attraversava le montagne avvolto nella nebbia verso Valchiara, dove l'indomani il tribunale avrebbe riaperto l'inchiesta sul crollo del Viadotto San Marco. Nella Carrozza 4 viaggiavano l'ingegnere Emil Brandt e le uniche altre quattro persone legate a quel processo.",
+    "Alle 23:40 il convoglio ha frenato di colpo alla stazione deserta di Passo Corvo: nello Scompartimento 3, Brandt giaceva morto sul pavimento tra i vetri della lampada infranta, colpito al petto con il suo tagliacarte d'ottone e con la valigetta aperta e vuota."
+  ],
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_p1",
+          "printedPage": 30,
+          "topic": "Gli alibi sul treno",
+          "clues": "M1–M4",
+          "levels": [
+            "Compila prima tutta la tabella degli alibi (Tratta 2, Tratta 3 e Tratta 4) usando M1–M4, prima di confrontarti con Elias.",
+            "Per ciascuna tratta verifica sia gli alibi confermati al Vagone Ristorante sia l'orario di salita a bordo di ogni passeggero (M2). Quando Elias ti comunicherà la tratta del delitto, controlla esclusivamente quella colonna.",
+            "Tratta 2 (22:25–22:45): Nora al Ristorante, Otto non a bordo → restano Julian e Tessa. Tratta 3 (22:50–23:15): Tessa gioca a carte col cuoco (M1) e Otto non è ancora salito (M2) → restano Nora e Julian. Tratta 4 (23:20–23:40): Julian al Ristorante (M4) → restano Nora, Tessa e Otto."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_p2",
+          "printedPage": 32,
+          "topic": "I settori del viadotto",
+          "clues": "M5–M7",
+          "levels": [
+            "Abbina ogni persona descritta in M7 alla colonna centrale della tabella (Funzione nel cantiere).",
+            "Nora = Arcata 1 (calcoli strutturali della volta); Tessa = Deposito 3 (fatture e consegne dei materiali); Campata 2 = nessuno (collaudo binari archiviato prima del crollo). Resta un solo settore per la squadra delle fondamenta.",
+            "Al Pilone 4 (squadra di fondamenta) corrispondono Otto Reiner (capocantiere) e Tomas Weber (meccanico, fratello defunto di Julian). M5–M6 collegano il delitto alla falsa perizia che scaricava la colpa sulla squadra di cantiere."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_p1",
+          "printedPage": 31,
+          "topic": "Il nastro del tachigrafo",
+          "clues": "E1–E2",
+          "levels": [
+            "Il treno viaggia a 60 km/h (1 km al minuto) con soste fisse di 5 minuti nelle stazioni intermedie. Ricostruisci arrivo e partenza di ogni stazione a partire da Porto Nord (km 0, 22:00).",
+            "Valverde (km 20): arrivo 22:20, partenza 22:25. Ponte Grigio (km 40): arrivo 22:45, partenza 22:50. Il guasto registrato dal tachigrafo cade al km 52, ossia 12 km dopo Ponte Grigio.",
+            "12 km a 1 km/min corrispondono a 12 minuti dopo le 22:50: il delitto è avvenuto alle 23:02 esatte, dentro la Tratta 3 (Ponte Grigio → San Vito)."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_p2",
+          "printedPage": 33,
+          "topic": "Il telegramma nel sangue",
+          "clues": "E3–E4",
+          "levels": [
+            "In ogni coppia di cifre del telegramma (E3), la prima cifra indica la RIGA (1–5) e la seconda indica la COLONNA (1–5) nella griglia di E4.",
+            "Decifra la Parola 1: 21 = F, 11 = A, 25 = L, 42 = S, 11 = A. La seconda parola inizia con 34 = P, 24 = I, 25 = L e termina con 55 = 4.",
+            "Il telegramma decodificato dice FALSA PILONE4 («PERIZIA FALSA SU PILONE4»)."
+          ]
+        }
+      ]
+    }
+  }
+}

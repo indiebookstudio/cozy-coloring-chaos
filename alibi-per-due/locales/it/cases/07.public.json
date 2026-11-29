@@ -1,0 +1,69 @@
+{
+  "caseId": "07",
+  "title": "Vendemmia nera",
+  "setting": "Tenuta Valbruna",
+  "sceneAssetId": "case_07_scene",
+  "printedQrPage": 75,
+  "introParagraphs": [
+    "Sotto le colline della Tenuta Valbruna, la Cantina delle Riserve custodiva le quattro grandi botti delle annate storiche (1948–1951). Questa sera Lorenzo Valbruna aveva convocato quattro persone per una degustazione riservata, annunciando un controllo pubblico sulle botti prima di mezzanotte.",
+    "Alle 22:45 il vecchio cantiniere Ettore ha trovato Lorenzo morto sul selciato umido, colpito alla tempia con una pesante mazzuola da bottaio. Cadendo, la vittima aveva urtato la spina della botte di servizio del vino nuovo, che colava ancora nel mastello graduato sul pavimento."
+  ],
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_p1",
+          "printedPage": 70,
+          "topic": "Il giro delle due chiavi",
+          "clues": "M1–M4",
+          "levels": [
+            "Segui separatamente i passaggi della Chiave in Ottone (M1–M2) e della Chiave in Ferro (M3–M4) attraverso le tre fasce orarie (A, B, C).",
+            "Per la Chiave in Ottone si parte da Lidia nella Fascia A e si passa la chiave ad ogni cambio fascia; per la Chiave in Ferro si parte da Matteo nella Fascia A. Completa l'intera tabella.",
+            "Fascia A (21:30–21:55): Ottone = Lidia, Ferro = Matteo. Fascia B (21:55–22:20): Ottone = Cesare, Ferro = Nadia. Fascia C (22:20–22:45): Ottone = Matteo, Ferro = Lidia."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_p2",
+          "printedPage": 72,
+          "topic": "Le firme delle quattro annate",
+          "clues": "M5–M7",
+          "levels": [
+            "Separa prima le due coppie di annate (1948–1949 contro 1950–1951) sfruttando le firme di Cesare e Matteo (punti 1 e 3 di M7).",
+            "Cesare firma solo 1950 e 1951 (Fascicoli III e IV); Matteo firma 1948 e 1949 (Fascicoli I e II). Applica i punti 2 e 4: Lidia firma solo le annate PARI, Nadia solo le DISPARI.",
+            "Fascicolo I = 1948 (Lidia + Matteo); Fascicolo II = 1949 (Nadia + Matteo); Fascicolo III = 1950 (Cesare + Lidia); Fascicolo IV = 1951 (Cesare + Nadia)."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_p1",
+          "printedPage": 71,
+          "topic": "Il vino sul pavimento",
+          "clues": "E1–E2",
+          "levels": [
+            "Sottrai i 3 litri di acqua di risciacquo presenti alle 21:30 dai 19 litri totali rilevati alle 22:45 per sapere quanti litri di vino sono fuoriusciti.",
+            "Sono usciti 16 litri di vino. Poiché il flusso è costante (2 litri ogni 5 minuti), calcola quanti minuti sono trascorsi per raccogliere 16 litri e risali indietro dalle 22:45.",
+            "16 ÷ 2 × 5 = 40 minuti prima delle 22:45 → ore 22:05 esatte, dentro la Fascia B (21:55–22:20)."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_p2",
+          "printedPage": 73,
+          "topic": "I conti delle quattro botti",
+          "clues": "E3–E4",
+          "levels": [
+            "Calcola i Litri Teorici di ogni botte con la formula: Raccolto iniziale − Litri spediti − Calo naturale, poi confrontali con i Litri Reali misurati con l'asta.",
+            "Verifica i tre valori che tornano: 1948 = 420 − 210 − 30 = 180 L; 1949 = 380 − 190 − 25 = 165 L; 1951 = 450 − 240 − 35 = 175 L. Controlla ora la Botte 3 (1950).",
+            "Nel 1950 i litri teorici sono 310 − 170 − 20 = 120 L, mentre l'asta ne misura 180 L: un'eccedenza di +60 litri nell'annata 1950."
+          ]
+        }
+      ]
+    }
+  }
+}
