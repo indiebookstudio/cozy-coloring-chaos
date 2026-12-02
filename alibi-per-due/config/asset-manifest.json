@@ -24,29 +24,38 @@
     "case_01_scene": {
       "caseId": "01",
       "role": "scene",
-      "sourceFile": "Caso_01_01.jpg",
+      "sourceFile": "case-01-scene.webp",
       "path": "/alibi-per-due/assets/shared/case-01-scene.webp",
-      "width": 1400,
-      "height": 932,
-      "bytes": 202532
+      "width": 1376,
+      "height": 768,
+      "bytes": 84190
     },
-    "case_01_culprit": {
+    "case_01_recorder": {
       "caseId": "01",
-      "role": "culprit",
-      "sourceFile": "Caso_01_04.jpg",
-      "path": "/alibi-per-due/assets/shared/case-01-culprit.webp",
-      "width": 508,
-      "height": 508,
-      "bytes": 35804
+      "role": "evidence",
+      "sourceFile": "case-01-recorder.webp",
+      "path": "/alibi-per-due/assets/shared/case-01-recorder.webp",
+      "width": 900,
+      "height": 672,
+      "bytes": 54616
     },
-    "case_01_epilogue": {
+    "case_01_folders": {
       "caseId": "01",
-      "role": "epilogue",
-      "sourceFile": "Caso_01_10.jpg",
-      "path": "/alibi-per-due/assets/shared/case-01-epilogue.webp",
-      "width": 764,
-      "height": 508,
-      "bytes": 26924
+      "role": "evidence",
+      "sourceFile": "case-01-folders.webp",
+      "path": "/alibi-per-due/assets/shared/case-01-folders.webp",
+      "width": 900,
+      "height": 672,
+      "bytes": 54344
+    },
+    "case_01_paperweight": {
+      "caseId": "01",
+      "role": "evidence",
+      "sourceFile": "case-01-paperweight.webp",
+      "path": "/alibi-per-due/assets/shared/case-01-paperweight.webp",
+      "width": 900,
+      "height": 672,
+      "bytes": 34804
     },
     "case_02_scene": {
       "caseId": "02",

@@ -1,34 +1,128 @@
 {
   "caseId": "01",
-  "diagrams": {
-    "seating": {
-      "seats": [
-        { "num": 1, "person": "June Lark", "emptyInFaro": false, "emptyInNave": false },
-        { "num": 2, "person": "Iris Bell", "emptyInFaro": true, "emptyInNave": false },
-        { "num": 3, "person": "Silas Moss", "emptyInFaro": false, "emptyInNave": false },
-        { "num": 4, "person": "Gideon Pike", "emptyInFaro": false, "emptyInNave": true }
-      ],
-      "strips": [
-        { "id": 3, "cells": ["FARO", "«Qui»", "CAMPANA", "«nessuno»"] },
-        { "id": 5, "cells": ["CAMPANA", "«nessuno»", "«ha paura»", "LEGNO"] },
-        { "id": 1, "cells": ["«ha paura»", "LEGNO", "NAVE", "«Iris, al saggio»"] },
-        { "id": 4, "cells": ["NAVE", "«Iris, al saggio»", "LEGNO", "«tienimi il posto»"] },
-        { "id": 2, "cells": ["LEGNO", "«tienimi il posto»", "CAMPANA", "«vicino alla porta»"] }
-      ],
-      "stripOrder": [3, 5, 1, 4, 2]
+  "timeline": {
+    "tapeStartReal": "20:57:20",
+    "foyerOffsetMinutes": 4,
+    "externalCallsReal": ["21:03", "21:13"],
+    "rings": [
+      { "tape": "05:40", "type": "Esterna", "selected": true, "pair": 1 },
+      { "tape": "09:10", "type": "Interna", "selected": false, "pair": 2 },
+      { "tape": "15:40", "type": "Esterna", "selected": true, "pair": 1 },
+      { "tape": "19:10", "type": "Interna", "selected": false, "pair": 2 }
+    ],
+    "events": [
+      { "event": "Visita 1", "tape": "04:40 – 07:40", "real": "21:02 – 21:05", "highlight": false },
+      { "event": "Visita 2", "tape": "09:40 – 12:40", "real": "21:07 – 21:10", "highlight": false },
+      { "event": "Visita 3", "tape": "16:00 – 19:40", "real": "21:13:20 – 21:17", "highlight": true },
+      { "event": "Visita 4", "tape": "21:40 – 22:40", "real": "21:19 – 21:20", "highlight": false },
+      { "event": "Colpo fatale", "tape": "18:40", "real": "21:16", "highlight": true },
+      { "event": "Campanello", "tape": "22:45", "real": "21:20:05", "highlight": false }
+    ]
+  },
+  "visitSequences": [
+    {
+      "id": "A",
+      "visits": ["Gideon", "Silas", "June", "Iris"],
+      "status": "Scartata",
+      "reason": "Gideon firma alle 21:04 reali (21:08 foyer) durante la Visita 1 (21:02–21:05)",
+      "killerAtThird": "June"
     },
-    "audioTimeline": {
-      "rows": [
-        { "clipSec": 1, "archiveSec": null, "archiveSound": null, "clipSound": "Legno", "residual": null, "ignored": true },
-        { "clipSec": 2, "archiveSec": 1, "archiveSound": "Tosse", "clipSound": "Tosse", "residual": null, "ignored": false },
-        { "clipSec": 3, "archiveSec": 2, "archiveSound": "Legno", "clipSound": "Legno + Campana", "residual": "CAMPANA", "ignored": false },
-        { "clipSec": 4, "archiveSec": 3, "archiveSound": "Solo applausi", "clipSound": "Solo applausi", "residual": null, "ignored": false },
-        { "clipSec": 5, "archiveSec": 4, "archiveSound": "Fischio", "clipSound": "Fischio", "residual": null, "ignored": false, "anchor": true },
-        { "clipSec": 6, "archiveSec": 5, "archiveSound": "Solo applausi", "clipSound": "Legno", "residual": "LEGNO", "ignored": false },
-        { "clipSec": 7, "archiveSec": 6, "archiveSound": "Campana", "clipSound": "Campana", "residual": null, "ignored": false },
-        { "clipSec": 8, "archiveSec": 7, "archiveSound": "Risata", "clipSound": "Risata", "residual": null, "ignored": false },
-        { "clipSec": 9, "archiveSec": null, "archiveSound": null, "clipSound": "Campana", "residual": null, "ignored": true }
-      ]
+    {
+      "id": "B",
+      "visits": ["June", "Gideon", "Silas", "Iris"],
+      "status": "Possibile",
+      "reason": "Compatibile con M1–M3; Silas è alla terza visita (21:16)",
+      "killerAtThird": "Silas",
+      "finalValid": true
+    },
+    {
+      "id": "C",
+      "visits": ["June", "Iris", "Gideon", "Silas"],
+      "status": "Possibile",
+      "reason": "Compatibile con M1–M3; Gideon è alla terza visita (21:16)",
+      "killerAtThird": "Gideon",
+      "finalValid": false
     }
-  }
+  ],
+  "accounting": {
+    "initialFund": 24000,
+    "finalResidual": 13100,
+    "dueToFamilies": 15500,
+    "admittedTotal": 8500,
+    "netPaidTotal": 10900,
+    "excessTotal": 2400,
+    "checkPairTotal": 3200,
+    "practices": [
+      { "code": "P17", "advance": 1000, "balance": 800, "balanceMethod": "Assegno", "refund": 0, "net": 1800 },
+      { "code": "P18", "advance": 2400, "balance": 0, "balanceMethod": "—", "refund": 400, "net": 2000 },
+      { "code": "P19", "advance": 1200, "balance": 1800, "balanceMethod": "Contanti", "refund": 300, "net": 2700 },
+      { "code": "P20", "advance": 2000, "balance": 2400, "balanceMethod": "Assegno", "refund": 0, "net": 4400 }
+    ],
+    "assignments": [
+      { "id": "A", "iris": "P18: 2.000", "silas": "P19: 2.700", "gideon": "P20: 4.400", "diffText": "1.700 L (valida)", "valid": true },
+      { "id": "B", "iris": "P19: 2.700", "silas": "P18: 2.000", "gideon": "P20: 4.400", "diffText": "2.400 L (scartata)", "valid": false }
+    ],
+    "frauds": [
+      { "person": "June · P17", "formula": "1.500 + 300 = 1.800", "admitted": 1800, "net": 1800, "excess": 0 },
+      { "person": "Iris · P18", "formula": "1.600 + 400 = 2.000", "admitted": 2000, "net": 2000, "excess": 0 },
+      { "person": "Silas · P19", "formula": "3.000 − 300 − 600 = 2.100", "admitted": 2100, "net": 2700, "excess": 600 },
+      { "person": "Gideon · P20", "formula": "4.400 − 1.800 = 2.600", "admitted": 2600, "net": 4400, "excess": 1800 }
+    ]
+  },
+  "folders": {
+    "brokenExhibit": "R2",
+    "brokenFolderNumber": 14,
+    "swapTimesReal": ["21:11", "21:18"],
+    "swapTimesFoyer": ["21:15", "21:22"],
+    "custody": [
+      { "person": "June", "initial": 12, "seized": "12 (R3)", "seizedNum": 12, "exhibit": "R3" },
+      { "person": "Iris", "initial": 14, "seized": "19 (R1)", "seizedNum": 19, "exhibit": "R1" },
+      { "person": "Gideon", "initial": 17, "seized": "14 (R2)", "seizedNum": 14, "exhibit": "R2" },
+      { "person": "Silas", "initial": 19, "seized": "17 (R4)", "seizedNum": 17, "exhibit": "R4" }
+    ],
+    "hypotheses": [
+      {
+        "id": "A",
+        "swap1": "Iris – Gideon",
+        "between": "12 / 17 / 14 / 19",
+        "betweenMap": { "J": 12, "I": 17, "G": 14, "S": 19 },
+        "swap2": "Iris – Silas",
+        "holderAtStrike": "Gideon",
+        "status": "Eliminata (E8)",
+        "reason": "Gideon (saldo 2.400 L) non partecipa al secondo scambio delle 21:18.",
+        "valid": false
+      },
+      {
+        "id": "B",
+        "swap1": "Iris – Silas",
+        "between": "12 / 19 / 17 / 14",
+        "betweenMap": { "J": 12, "I": 19, "G": 17, "S": 14 },
+        "swap2": "Gideon – Silas",
+        "holderAtStrike": "Silas",
+        "status": "Unica valida",
+        "reason": "Gideon è al 2° scambio (E8) e Silas è compatibile con il 3° visitatore alle 21:16.",
+        "valid": true
+      },
+      {
+        "id": "C",
+        "swap1": "Gideon – Silas",
+        "between": "12 / 14 / 19 / 17",
+        "betweenMap": { "J": 12, "I": 14, "G": 19, "S": 17 },
+        "swap2": "Iris – Gideon",
+        "holderAtStrike": "Iris",
+        "status": "Eliminata (Indagine 1)",
+        "reason": "Iris avrebbe la 14 al colpo (21:16), ma non può essere la terza visitatrice.",
+        "valid": false
+      }
+    ]
+  },
+  "depotDocuments": [
+    { "date": "30 settembre", "order": "L-6", "kind": "consegna", "text": "E9: la sirena dell’ordine L-6 è consegnata." },
+    { "date": "1° ottobre", "order": "L-6", "kind": "verbale-ok", "text": "M12: Gideon firma la consegna della L-6. Il verbale è compatibile con E9." },
+    { "date": "2 ottobre", "order": "L-8", "kind": "annullamento", "text": "E9: L-8 annullato. La centralina non è mai consegnata." },
+    { "date": "3 ottobre", "order": "L-8", "kind": "falso-collaudo", "text": "M12: Silas firma il collaudo e l’installazione proprio della L-8. Il verbale è falso." },
+    { "date": "8 ottobre", "order": "deposito", "kind": "incendio", "text": "Incendio del deposito. Il guardiano afferma che l’allarme non funzionava." },
+    { "date": "28 ottobre", "order": "L-8", "kind": "penale", "text": "La penale di annullamento è pagata e impropriamente caricata sul conto dello spettacolo (M6, E9)." },
+    { "date": "12 novembre", "order": "L-8", "kind": "delitto", "text": "Voss minaccia di consegnare i documenti agli investigatori. L’originale L-8 scompare, ma la copia resta nella busta." }
+  ]
 }

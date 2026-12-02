@@ -1,38 +1,68 @@
 {
   "caseId": "01",
-  "title": "Sette secondi di applausi",
-  "setting": "Teatro del Porto",
+  "title": "Il conto in sospeso",
+  "setting": "Teatro del Porto · 12 novembre",
   "sceneAssetId": "case_01_scene",
-  "printedQrPage": 15,
+  "printedQrPage": 17,
   "introParagraphs": [
-    "Al Teatro del Porto c'era un nastro d'archivio che in città conoscevano tutti: sette secondi di applausi registrati ventitré anni prima dal conduttore radiofonico Leonard Voss. In mezzo al battimani si distinguevano sempre gli stessi rumori di fondo: una tosse, un fischio acuto, una risata in ritardo.",
-    "Questa sera, a teatro chiuso al pubblico, quel nastro è partito due volte per una prova riservata sul naufragio del traghetto Alba. Alla fine del secondo applauso, una voce dal palco ha gridato di chiamare un medico: dietro il telo semitrasparente, Leonard Voss giaceva morto alla scrivania."
+    "Scegli il tuo investigatore per aprire i tre aiuti progressivi di ciascuna indagine, uno alla volta, senza svelare le pagine del partner. Soluzione completa ed epilogo restano protetti da conferma esplicita."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "roleTitle": "Mara",
+      "subtitle": "Indagini 1, 2 e 3 · Pagine 10, 12 e 14"
+    },
+    "elias": {
+      "roleTitle": "Elias",
+      "subtitle": "Indagini 1, 2 e 3 · Pagine 11, 13 e 15"
+    }
+  },
+  "levelLabels": [
+    "AIUTO 1 · Orientamento",
+    "AIUTO 2 · Procedimento",
+    "AIUTO 3 · Risultato locale"
   ],
   "hints": {
     "mara": {
       "phase1": [
         {
-          "id": "m_p1",
+          "id": "m_i1",
+          "investigation": 1,
           "printedPage": 10,
-          "topic": "Le quattro poltrone",
-          "clues": "M1–M3",
+          "topic": "L’ordine dei colloqui",
+          "clues": "M1–M4",
           "levels": [
-            "Disegna quattro poltrone numerate da 1 (Pianoforte) a 4 (Orologio). Da M1 e M2 ricavi l'ordine relativo tra June, Iris e Gideon.",
-            "L'ordine relativo da sinistra a destra è June → Iris → Gideon. Applica ora M3: tra June e Silas c'è esattamente una poltrona occupata. Verifica in quale posizione può sedere June senza tagliar fuori Gideon.",
-            "June è al Posto 1, Iris al Posto 2, Silas al Posto 3 e Gideon al Posto 4."
+            "Tratta G–S come un blocco inseparabile: Silas entra immediatamente dopo Gideon. June deve precedere Iris, ma non per forza di una sola posizione. Prova a collocare il blocco all’inizio, al centro e alla fine.",
+            "Con M1–M2 sono compatibili G–S–J–I, J–G–S–I e J–I–G–S. Chiedi a Elias l’ora reale della firma di Gideon e gli intervalli delle visite. La firma dimostra che Gideon non era nello studio in quell’istante.",
+            "M1–M2 non danno una sequenza unica. Se hai ricevuto da Elias la correzione dell’orologio, le 21:08 del foyer diventano 21:04. La prima visita era in corso: scarta G–S–J–I. Restano J–G–S–I e J–I–G–S. Per identificare i possibili assassini, incrocia il numero della visita fatale comunicato da Elias."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "m_p2",
+          "id": "m_i2",
+          "investigation": 2,
           "printedPage": 12,
-          "topic": "La scaletta della prova",
-          "clues": "M7",
+          "topic": "Le carte dei fornitori",
+          "clues": "M5–M7",
           "levels": [
-            "Parti dall'unica striscia che inizia con FARO. Osserva le ultime due caselle di quella striscia e cerca la striscia che inizia con gli stessi due elementi.",
-            "La striscia con FARO termina con CAMPANA e «nessuno». La striscia successiva comincia con questi due elementi e termina con «ha paura» e LEGNO. Prosegui concatenando sempre le ultime due caselle con le prime due del pezzo seguente.",
-            "L'ordine delle cinque strisce dall'alto verso il basso è 3 → 5 → 1 → 4 → 2. Al FARO corrispondono CAMPANA poi LEGNO («Qui nessuno ha paura»); alla NAVE corrispondono LEGNO poi CAMPANA («Iris, al saggio tienimi il posto vicino alla porta»)."
+            "Non usare il preventivo come se fosse sempre la somma pagata. Per ogni documento chiediti: quale prestazione è stata eseguita per lo spettacolo, quale è stata annullata, quale somma è stata restituita o riguarda un altro contratto?",
+            "Per la stampa resta la prima tiratura più l’impaginazione. Per il rinfresco considera il cibo e solo metà delle bevande. Dalle 3.000 L dell’audio elimina sia la cauzione restituita sia la penale estranea. Per il trasporto l’andata e ritorno costituiscono un solo servizio; il ritiro sud non è avvenuto. Usa poi i quattro vincoli di M7 con i netti di Elias: la persona che ha ricevuto un assegno non è necessariamente quella che ha ricevuto il più alto dei due.",
+            "Spese ammesse: June 1.800 L; Iris 2.000 L; Silas 2.100 L; Gideon 2.600 L. Chiedi a Elias i netti per codice. June deve essere il codice con assegno e netto minore di Iris; Iris è uno dei due codici con restituzione. Fra le ultime due assegnazioni, scegli quella in cui Gideon supera Silas di meno di 2.000 L."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "printedPage": 14,
+          "topic": "Le cartelline scambiate",
+          "clues": "M8–M12",
+          "levels": [
+            "Disegna quattro caselle, una per volontario. Inserisci i numeri iniziali, poi quelli finali che ricavi incrociando M11 con i reperti di Elias. Un singolo scambio inverte due numeri; uno dei quattro volontari conserva il proprio numero.",
+            "Se la persona che conserva il proprio numero avesse partecipato a entrambi gli scambi, per riottenerlo dovrebbe scambiare di nuovo con la stessa persona: tutte le assegnazioni tornerebbero iniziali. Non è così. Prova quindi soltanto le tre coppie possibili fra le altre persone, come primo scambio, e determina quale secondo scambio produce la situazione finale.",
+            "Con i numeri interni comunicati da Elias, June conserva 12; Iris finisce con 19, Gideon con 14, Silas con 17. Le sequenze possibili sono: Iris–Gideon poi Iris–Silas; Iris–Silas poi Gideon–Silas; Gideon–Silas poi Iris–Gideon. Correggi le ore del foyer: 21:11 e 21:18 reali. Usa la quietanza di Elias e le sequenze delle visite per scegliere fra le tre ipotesi; non basta riconoscere il possessore finale."
           ]
         }
       ]
@@ -40,27 +70,43 @@
     "elias": {
       "phase1": [
         {
-          "id": "e_p1",
+          "id": "e_i1",
+          "investigation": 1,
           "printedPage": 11,
-          "topic": "Due visite dietro il telo",
-          "clues": "E1–E2",
+          "topic": "Il nastro e le chiamate",
+          "clues": "E1–E3",
           "levels": [
-            "Fai attenzione al verso di lettura: la telecamera fissa inquadra le poltrone partendo dall'Orologio (Posto 4) verso il Pianoforte (Posto 1).",
-            "Leggendo da destra (4 → 3 → 2 → 1), nella Scena 1 (FARO) i primi due posti (4 e 3) sono occupati e quello successivo è vuoto. Nella Scena 2 (NAVE), tra il posto del secondo visitatore e quello vuoto del FARO c'è esattamente una poltrona occupata.",
-            "Nella scena del FARO è vuoto il Posto 2; nella scena della NAVE è vuoto il Posto 4."
+            "Le due chiamate del porto distano dieci minuti. Cerca due coppie di squilli che abbiano questa stessa distanza. Non usare ancora gli altri squilli per fissare l’ora reale.",
+            "Le coppie sono 05:40–15:40 e 09:10–19:10. Solo una ha il primo squillo all’interno della prima visita, secondo il fatto che deve comunicarti Mara. Dopo aver scelto, usa la corrispondenza fra quel tempo e le 21:03 per trasformare ogni punto del nastro in ora del giorno.",
+            "La coppia giusta è 05:40–15:40. Il nastro iniziò alle 20:57:20. Visite: 21:02–21:05; 21:07–21:10; 21:13:20–21:17; 21:19–21:20. Il colpo delle 18:40 corrisponde alle 21:16, terza visita. La seconda chiamata esterna è alle 21:13 reali; il quadrante segnava 21:17, quindi anticipa di quattro minuti. Comunica questi dati a Mara."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "e_p2",
+          "id": "e_i2",
+          "investigation": 2,
           "printedPage": 13,
-          "topic": "Dentro i sette secondi di applausi",
-          "clues": "E3–E4",
+          "topic": "Il rendiconto incompleto",
+          "clues": "E4–E5",
           "levels": [
-            "Confronta le due colonne cercando un suono caratteristico che compare una sola volta in entrambe, come il Fischio, per individuare lo sfasamento fra il nastro d'archivio e la clip del filmato.",
-            "Il Fischio cade al secondo 4 dell'archivio e al secondo 5 del filmato. Allinea i 7 secondi dell'archivio (1–7) con i secondi 2–8 del filmato, ignorando i secondi esterni 1 e 9. Cancella dal filmato i suoni già incisi nell'archivio.",
-            "Al secondo 3 del filmato il legno coincide e avanza CAMPANA; al secondo 6 nell'archivio ci sono solo applausi e avanza LEGNO. I due suoni live del delitto, in ordine, sono CAMPANA → LEGNO."
+            "Cerca un tratto del registro con un solo importo mancante e due fondi residui noti. Puoi cominciare dalla fine anziché dall’inizio. Le restituzioni aumentano il fondo; anticipi e saldi lo diminuiscono.",
+            "Dal fondo di 14.800 L fino al fondo di 13.100 L ci sono due entrate note e una sola uscita ignota: P20. Poi usa la distinta dei due assegni per trovare P17. Infine il tratto da 17.400 a 14.800 L contiene solo P17 e P19. Calcola i quattro netti prima di abbinare i nomi.",
+            "Saldi: P20 = 2.400 L; P17 = 800 L; P19 = 1.800 L. Netti: P17 = 1.800 L; P18 = 2.000 L; P19 = 2.700 L; P20 = 4.400 L. La firma di June su un assegno e il confronto con Iris restringono le possibilità; usa i vincoli di Mara per identificare definitivamente i quattro titolari e confrontare le spese ammesse."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "printedPage": 15,
+          "topic": "Il fermaglio spezzato",
+          "clues": "E6–E10",
+          "levels": [
+            "Il frammento identifica un numero interno, non un nome. Determina se il delitto avviene prima, fra o dopo gli scambi. Ricorda che durante una visita il visitatore conserva la propria cartellina.",
+            "Cerca nel registro dell’indagine 2 il solo pagamento a saldo di 2.400 L. Non confonderlo con l’anticipo dello stesso importo. Il titolare, identificato insieme a Mara, è uno dei due partecipanti al secondo scambio. Scarta le ricostruzioni in cui non compare in quel secondo scambio.",
+            "R2 corrisponde alla cartellina 14. Il saldo di 2.400 L è quello della pratica P20; chiedi a Mara il nome associato a P20. Deve essere parte del secondo scambio, ma questo non significa che abbia commesso il delitto. Fra le ipotesi rimaste, cerca quella in cui il possessore della 14 durante il colpo può essere il terzo visitatore. Per il movente confronta L-6 e L-8 con i due verbali posseduti da Mara."
           ]
         }
       ]
