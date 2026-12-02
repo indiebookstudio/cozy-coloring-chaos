@@ -11,7 +11,7 @@ import {
 const BASE_PATH = '/alibi-per-due';
 const LOCALE = 'it';
 const CASE_ID = '01';
-const ASSET_V = '2.0';
+const ASSET_V = '2.1';
 
 const VIEWS = {
   MENU: 'menu',
@@ -286,7 +286,7 @@ async function boot() {
             decoding: 'async'
           }),
           el('span', { className: 'c01-role-text' }, [
-            el('span', { className: 'c01-role-badge', text: 'Pagine 10, 12, 14' }),
+            el('span', { className: 'c01-role-badge', text: casePublic.investigatorMenu.mara.badge }),
             el('span', { className: 'c01-role-name', text: casePublic.investigatorMenu.mara.roleTitle }),
             el('span', { className: 'c01-role-sub', text: casePublic.investigatorMenu.mara.subtitle })
           ]),
@@ -307,7 +307,7 @@ async function boot() {
             decoding: 'async'
           }),
           el('span', { className: 'c01-role-text' }, [
-            el('span', { className: 'c01-role-badge', text: 'Pagine 11, 13, 15' }),
+            el('span', { className: 'c01-role-badge', text: casePublic.investigatorMenu.elias.badge }),
             el('span', { className: 'c01-role-name', text: casePublic.investigatorMenu.elias.roleTitle }),
             el('span', { className: 'c01-role-sub', text: casePublic.investigatorMenu.elias.subtitle })
           ]),
@@ -324,7 +324,7 @@ async function boot() {
           className: 'c01-spoiler-entry',
           onClick: (e) => openConfirmDialog({ kind: 'solution', triggerEl: e.currentTarget })
         }, [
-          el('span', { className: 'c01-spoiler-tag', text: 'Spoiler · Pagine 19–25' }),
+          el('span', { className: 'c01-spoiler-tag', text: 'Fascicolo riservato' }),
           el('span', { className: 'c01-spoiler-title', text: 'Soluzione completa' }),
           el('span', { className: 'c01-spoiler-desc', text: 'Tutti i sette passaggi, tabelle e diagrammi. Richiede conferma esplicita.' })
         ]),
@@ -333,7 +333,7 @@ async function boot() {
           className: 'c01-spoiler-entry',
           onClick: (e) => openConfirmDialog({ kind: 'epilogue', triggerEl: e.currentTarget })
         }, [
-          el('span', { className: 'c01-spoiler-tag', text: 'Spoiler · Pagina 26' }),
+          el('span', { className: 'c01-spoiler-tag', text: 'Epilogo narrativo' }),
           el('span', { className: 'c01-spoiler-title', text: 'Epilogo · Il nome sbagliato' }),
           el('span', { className: 'c01-spoiler-desc', text: 'Racconto conclusivo integrale. Accesso separato con conferma esplicita.' })
         ])
@@ -352,8 +352,8 @@ async function boot() {
     const portraitAlt = isMara ? 'Ritratto di Mara Vale' : 'Ritratto di Elias Ward';
     const roleTitle = isMara ? 'Aiuti per Mara' : 'Aiuti per Elias';
     const roleSub = isMara
-      ? 'Indagine 1 (pag. 10) · Indagine 2 (pag. 12) · Indagine 3 (pag. 14)'
-      : 'Indagine 1 (pag. 11) · Indagine 2 (pag. 13) · Indagine 3 (pag. 15)';
+      ? casePublic.investigatorMenu.mara.subtitle
+      : casePublic.investigatorMenu.elias.subtitle;
 
     const invData = casePublic.hints[role];
     const groups = [invData.phase1[0], invData.phase2[0], invData.phase3[0]];
@@ -430,7 +430,7 @@ async function boot() {
 
       return el('section', { className: 'c01-inv-card', 'aria-labelledby': `inv-h-${grp.id}` }, [
         el('div', { className: 'c01-inv-card-head' }, [
-          el('span', { className: 'c01-inv-tag', text: `Indagine ${grp.investigation} · Pagina ${grp.printedPage}` }),
+          el('span', { className: 'c01-inv-tag', text: `Indagine ${grp.investigation}` }),
           el('span', { className: 'c01-inv-clues', text: `Indizi ${grp.clues}` })
         ]),
         el('h2', { id: `inv-h-${grp.id}`, className: 'c01-inv-topic', text: grp.topic }),
@@ -482,19 +482,36 @@ async function boot() {
 
     // PART 1/7
     const p1 = parts.part1;
+    const culpritAsset = assets[culprit.assetId];
     const sec1 = el('section', { className: 'c01-sheet' }, [
       el('p', { className: 'c01-kicker', text: p1.kicker }),
       el('h1', { className: 'c01-sheet-h1', text: p1.title }),
       el('p', { className: 'c01-sheet-sub', text: p1.subtitle }),
-      el('div', { className: 'c01-verdict-banner' }, [
-        el('div', { className: 'c01-verdict-name', text: culprit.name.toUpperCase() }),
-        el('div', { className: 'c01-verdict-role', text: culprit.role })
+      el('div', { className: 'c01-culprit-card' }, [
+        el('div', { className: 'c01-culprit-photo-wrap' }, [
+          el('img', {
+            className: 'c01-culprit-photo',
+            src: culpritAsset.path,
+            width: culpritAsset.width,
+            height: culpritAsset.height,
+            alt: `Ritratto di ${culprit.name}`,
+            loading: 'eager',
+            decoding: 'async'
+          })
+        ]),
+        el('div', { className: 'c01-culprit-details' }, [
+          el('div', { className: 'c01-culprit-name', text: culprit.name.toUpperCase() }),
+          el('p', { className: 'c01-culprit-role', text: culprit.role }),
+          el('div', { className: 'c01-culprit-box' }, [
+            el('span', { className: 'c01-culprit-box-label', text: culprit.conclusionTitle }),
+            el('p', { text: culprit.summary })
+          ]),
+          el('div', { className: 'c01-culprit-box' }, [
+            el('span', { className: 'c01-culprit-box-label', text: 'Movente' }),
+            el('p', { text: culprit.motive })
+          ])
+        ])
       ]),
-      el('div', { className: 'c01-callout' }, [
-        el('span', { className: 'c01-callout-label', text: culprit.conclusionTitle }),
-        el('p', { text: culprit.summary })
-      ]),
-      el('p', { className: 'c01-prose', text: culprit.motive }),
       el('p', { className: 'c01-prose', text: culprit.othersNote }),
       renderEvidenceFigure({
         asset: assets.case_01_paperweight,

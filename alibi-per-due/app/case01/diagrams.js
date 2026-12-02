@@ -69,37 +69,37 @@ export function renderRingsDiagram({ rings, title, note }) {
   svg.appendChild(svgEl('path', {
     d: 'M 250 112 L 250 158 L 590 158 L 590 112',
     fill: 'none',
-    stroke: '#767670',
+    stroke: '#8A8276',
     'stroke-width': 1.5,
     'stroke-dasharray': '5 4'
   }));
   svg.appendChild(svgEl('rect', {
     x: 345, y: 147, width: 150, height: 22, rx: 4,
-    fill: '#F2F2EF', stroke: '#767670', 'stroke-width': 1
+    fill: '#E8E0D1', stroke: '#8A8276', 'stroke-width': 1
   }));
   svg.appendChild(svgEl('text', {
-    x: 420, y: 162, fill: '#4A4A46', 'font-size': 11, 'font-weight': 700, 'text-anchor': 'middle'
+    x: 420, y: 162, fill: '#4A443C', 'font-size': 11, 'font-weight': 700, 'text-anchor': 'middle'
   }, '10 min · scartata'));
 
   // Selected pair bracket (top)
   svg.appendChild(svgEl('path', {
     d: 'M 90 78 L 90 36 L 440 36 L 440 78',
     fill: 'none',
-    stroke: '#111111',
+    stroke: '#8F2424',
     'stroke-width': 2.5
   }));
   svg.appendChild(svgEl('rect', {
     x: 195, y: 24, width: 140, height: 24, rx: 4,
-    fill: '#111111'
+    fill: '#8F2424'
   }));
   svg.appendChild(svgEl('text', {
-    x: 265, y: 40, fill: '#FFFFFF', 'font-size': 12, 'font-weight': 700, 'text-anchor': 'middle'
+    x: 265, y: 40, fill: '#F2EDE3', 'font-size': 12, 'font-weight': 700, 'text-anchor': 'middle'
   }, '10 minuti (scelta)'));
 
   // Main axis line
   svg.appendChild(svgEl('line', {
     x1: 36, y1: 95, x2: 644, y2: 95,
-    stroke: '#111111', 'stroke-width': 2
+    stroke: '#171614', 'stroke-width': 2
   }));
 
   const xs = [90, 250, 440, 590];
@@ -108,16 +108,16 @@ export function renderRingsDiagram({ rings, title, note }) {
     const selected = r.selected;
     svg.appendChild(svgEl('circle', {
       cx, cy: 95, r: selected ? 9 : 7,
-      fill: selected ? '#111111' : '#FFFFFF',
-      stroke: '#111111',
+      fill: selected ? '#8F2424' : '#FFFFFF',
+      stroke: selected ? '#8F2424' : '#171614',
       'stroke-width': selected ? 3 : 2
     }));
     svg.appendChild(svgEl('text', {
-      x: cx, y: 122, fill: '#111111',
+      x: cx, y: 122, fill: '#171614',
       'font-size': 14, 'font-weight': selected ? 900 : 700, 'text-anchor': 'middle'
     }, r.tape));
     svg.appendChild(svgEl('text', {
-      x: cx, y: 139, fill: selected ? '#111111' : '#4A4A46',
+      x: cx, y: 139, fill: selected ? '#8F2424' : '#4A443C',
       'font-size': 12, 'font-weight': selected ? 700 : 500, 'text-anchor': 'middle'
     }, r.type));
   });

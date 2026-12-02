@@ -30,6 +30,15 @@
       "height": 768,
       "bytes": 84190
     },
+    "case_01_culprit": {
+      "caseId": "01",
+      "role": "culprit",
+      "sourceFile": "case-01-culprit.webp",
+      "path": "/alibi-per-due/assets/shared/case-01-culprit.webp",
+      "width": 508,
+      "height": 508,
+      "bytes": 27496
+    },
     "case_01_recorder": {
       "caseId": "01",
       "role": "evidence",

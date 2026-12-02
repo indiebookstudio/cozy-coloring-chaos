@@ -3,18 +3,19 @@
   "title": "Il conto in sospeso",
   "setting": "Teatro del Porto · 12 novembre",
   "sceneAssetId": "case_01_scene",
-  "printedQrPage": 17,
   "introParagraphs": [
-    "Scegli il tuo investigatore per aprire i tre aiuti progressivi di ciascuna indagine, uno alla volta, senza svelare le pagine del partner. Soluzione completa ed epilogo restano protetti da conferma esplicita."
+    "Scegli il tuo investigatore per aprire gli aiuti progressivi della tua indagine, un livello alla volta, senza svelare le pagine del partner. Soluzione completa ed epilogo restano protetti da conferma esplicita."
   ],
   "investigatorMenu": {
     "mara": {
-      "roleTitle": "Mara",
-      "subtitle": "Indagini 1, 2 e 3 · Pagine 10, 12 e 14"
+      "badge": "Testimonianze e fornitori",
+      "roleTitle": "Aiuti per Mara",
+      "subtitle": "Testimonianze, persone e contraddizioni."
     },
     "elias": {
-      "roleTitle": "Elias",
-      "subtitle": "Indagini 1, 2 e 3 · Pagine 11, 13 e 15"
+      "badge": "Nastro, conti e reperti",
+      "roleTitle": "Aiuti per Elias",
+      "subtitle": "Tracce, tempi e prove."
     }
   },
   "levelLabels": [
@@ -28,7 +29,6 @@
         {
           "id": "m_i1",
           "investigation": 1,
-          "printedPage": 10,
           "topic": "L’ordine dei colloqui",
           "clues": "M1–M4",
           "levels": [
@@ -42,7 +42,6 @@
         {
           "id": "m_i2",
           "investigation": 2,
-          "printedPage": 12,
           "topic": "Le carte dei fornitori",
           "clues": "M5–M7",
           "levels": [
@@ -56,7 +55,6 @@
         {
           "id": "m_i3",
           "investigation": 3,
-          "printedPage": 14,
           "topic": "Le cartelline scambiate",
           "clues": "M8–M12",
           "levels": [
@@ -72,7 +70,6 @@
         {
           "id": "e_i1",
           "investigation": 1,
-          "printedPage": 11,
           "topic": "Il nastro e le chiamate",
           "clues": "E1–E3",
           "levels": [
@@ -86,7 +83,6 @@
         {
           "id": "e_i2",
           "investigation": 2,
-          "printedPage": 13,
           "topic": "Il rendiconto incompleto",
           "clues": "E4–E5",
           "levels": [
@@ -100,7 +96,6 @@
         {
           "id": "e_i3",
           "investigation": 3,
-          "printedPage": 15,
           "topic": "Il fermaglio spezzato",
           "clues": "E6–E10",
           "levels": [
