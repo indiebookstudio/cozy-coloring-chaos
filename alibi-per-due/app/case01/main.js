@@ -11,7 +11,7 @@ import {
 const BASE_PATH = '/alibi-per-due';
 const LOCALE = 'it';
 const CASE_ID = '01';
-const ASSET_V = '2.1';
+const ASSET_V = '2.2';
 
 const VIEWS = {
   MENU: 'menu',
@@ -491,7 +491,7 @@ async function boot() {
         el('div', { className: 'c01-culprit-photo-wrap' }, [
           el('img', {
             className: 'c01-culprit-photo',
-            src: culpritAsset.path,
+            src: `${culpritAsset.path}?v=${ASSET_V}`,
             width: culpritAsset.width,
             height: culpritAsset.height,
             alt: `Ritratto di ${culprit.name}`,
