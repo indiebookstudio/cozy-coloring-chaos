@@ -26,7 +26,7 @@ export function renderCaseMenu({ t, casePublic, assets, onSelectMara, onSelectEl
     el('div', { className: 'case-scene-frame' }, [
       el('img', {
         className: 'case-scene-img',
-        src: sceneAsset.path,
+        src: `${sceneAsset.path}?v=${sceneAsset.bytes}`,
         width: sceneAsset.width,
         height: sceneAsset.height,
         alt: sceneAlt,

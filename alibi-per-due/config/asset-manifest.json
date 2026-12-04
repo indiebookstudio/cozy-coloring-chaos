@@ -69,20 +69,20 @@
     "case_02_scene": {
       "caseId": "02",
       "role": "scene",
-      "sourceFile": "Caso_02_01.png",
+      "sourceFile": "Apertura_02.png",
       "path": "/alibi-per-due/assets/shared/case-02-scene.webp",
       "width": 1400,
-      "height": 467,
-      "bytes": 79998
+      "height": 933,
+      "bytes": 190206
     },
     "case_02_culprit": {
       "caseId": "02",
       "role": "culprit",
-      "sourceFile": "Caso_02_05.png",
+      "sourceFile": "ritratti/Caso_02_04.jpg",
       "path": "/alibi-per-due/assets/shared/case-02-culprit.webp",
       "width": 624,
       "height": 630,
-      "bytes": 36566
+      "bytes": 30538
     },
     "case_02_epilogue": {
       "caseId": "02",
@@ -96,20 +96,20 @@
     "case_03_scene": {
       "caseId": "03",
       "role": "scene",
-      "sourceFile": "Caso_03_01.png",
+      "sourceFile": "Apertura_03.png",
       "path": "/alibi-per-due/assets/shared/case-03-scene.webp",
       "width": 1400,
-      "height": 467,
-      "bytes": 85682
+      "height": 933,
+      "bytes": 118910
     },
     "case_03_culprit": {
       "caseId": "03",
       "role": "culprit",
-      "sourceFile": "Caso_03_04.png",
+      "sourceFile": "ritratti/Caso_03_04.jpg",
       "path": "/alibi-per-due/assets/shared/case-03-culprit.webp",
       "width": 631,
       "height": 623,
-      "bytes": 35090
+      "bytes": 37432
     },
     "case_03_epilogue": {
       "caseId": "03",
@@ -123,20 +123,20 @@
     "case_04_scene": {
       "caseId": "04",
       "role": "scene",
-      "sourceFile": "Caso_04_01.png",
+      "sourceFile": "Apertura_04.png",
       "path": "/alibi-per-due/assets/shared/case-04-scene.webp",
       "width": 1400,
-      "height": 467,
-      "bytes": 120856
+      "height": 933,
+      "bytes": 204806
     },
     "case_04_culprit": {
       "caseId": "04",
       "role": "culprit",
-      "sourceFile": "Caso_04_05.png",
+      "sourceFile": "ritratti/Caso_04_06.jpg",
       "path": "/alibi-per-due/assets/shared/case-04-culprit.webp",
       "width": 630,
       "height": 624,
-      "bytes": 27164
+      "bytes": 30784
     },
     "case_04_epilogue": {
       "caseId": "04",
@@ -150,20 +150,20 @@
     "case_05_scene": {
       "caseId": "05",
       "role": "scene",
-      "sourceFile": "Caso_05_01.png",
+      "sourceFile": "Apertura_05.png",
       "path": "/alibi-per-due/assets/shared/case-05-scene.webp",
       "width": 1400,
-      "height": 467,
-      "bytes": 112654
+      "height": 933,
+      "bytes": 187296
     },
     "case_05_culprit": {
       "caseId": "05",
       "role": "culprit",
-      "sourceFile": "Caso_05_04.png",
+      "sourceFile": "ritratti/Caso_05_06.jpg",
       "path": "/alibi-per-due/assets/shared/case-05-culprit.webp",
-      "width": 623,
-      "height": 630,
-      "bytes": 28646
+      "width": 624,
+      "height": 631,
+      "bytes": 43162
     },
     "case_05_epilogue": {
       "caseId": "05",
@@ -177,20 +177,20 @@
     "case_06_scene": {
       "caseId": "06",
       "role": "scene",
-      "sourceFile": "Caso_06_01.png",
+      "sourceFile": "Apertura_06.png",
       "path": "/alibi-per-due/assets/shared/case-06-scene.webp",
       "width": 1400,
-      "height": 467,
-      "bytes": 99806
+      "height": 933,
+      "bytes": 203810
     },
     "case_06_culprit": {
       "caseId": "06",
       "role": "culprit",
-      "sourceFile": "Caso_06_04.png",
+      "sourceFile": "ritratti/Caso_06_06.jpg",
       "path": "/alibi-per-due/assets/shared/case-06-culprit.webp",
       "width": 627,
       "height": 627,
-      "bytes": 35448
+      "bytes": 34902
     },
     "case_06_epilogue": {
       "caseId": "06",
@@ -204,20 +204,20 @@
     "case_07_scene": {
       "caseId": "07",
       "role": "scene",
-      "sourceFile": "Caso_07_01.png",
+      "sourceFile": "Apertura_07.jpg",
       "path": "/alibi-per-due/assets/shared/case-07-scene.webp",
-      "width": 1400,
-      "height": 788,
-      "bytes": 210042
+      "width": 751,
+      "height": 262,
+      "bytes": 40154
     },
     "case_07_culprit": {
       "caseId": "07",
       "role": "culprit",
-      "sourceFile": "Caso_07_04.png",
+      "sourceFile": "ritratti/Caso_07_07.jpg",
       "path": "/alibi-per-due/assets/shared/case-07-culprit.webp",
       "width": 625,
       "height": 629,
-      "bytes": 30020
+      "bytes": 33272
     },
     "case_07_epilogue": {
       "caseId": "07",
@@ -231,20 +231,20 @@
     "case_08_scene": {
       "caseId": "08",
       "role": "scene",
-      "sourceFile": "Caso_08_01.png",
+      "sourceFile": "Apertura_08.jpg",
       "path": "/alibi-per-due/assets/shared/case-08-scene.webp",
-      "width": 1400,
-      "height": 791,
-      "bytes": 171070
+      "width": 890,
+      "height": 308,
+      "bytes": 47566
     },
     "case_08_culprit": {
       "caseId": "08",
       "role": "culprit",
-      "sourceFile": "Caso_08_04.png",
+      "sourceFile": "ritratti/Caso_08_06.jpg",
       "path": "/alibi-per-due/assets/shared/case-08-culprit.webp",
       "width": 528,
       "height": 701,
-      "bytes": 28054
+      "bytes": 52938
     },
     "case_08_epilogue": {
       "caseId": "08",
@@ -258,20 +258,20 @@
     "case_09_scene": {
       "caseId": "09",
       "role": "scene",
-      "sourceFile": "Caso_09_01.png",
+      "sourceFile": "Apertura_09.jpg",
       "path": "/alibi-per-due/assets/shared/case-09-scene.webp",
-      "width": 1400,
-      "height": 791,
-      "bytes": 186264
+      "width": 940,
+      "height": 332,
+      "bytes": 53200
     },
     "case_09_culprit": {
       "caseId": "09",
       "role": "culprit",
-      "sourceFile": "Caso_09_04.png",
+      "sourceFile": "ritratti/Caso_09_06.jpg",
       "path": "/alibi-per-due/assets/shared/case-09-culprit.webp",
       "width": 528,
       "height": 701,
-      "bytes": 47966
+      "bytes": 31782
     },
     "case_09_epilogue": {
       "caseId": "09",
@@ -285,20 +285,20 @@
     "case_10_scene": {
       "caseId": "10",
       "role": "scene",
-      "sourceFile": "Caso_10_01.png",
+      "sourceFile": "Apertura_10.jpg",
       "path": "/alibi-per-due/assets/shared/case-10-scene.webp",
-      "width": 1400,
-      "height": 791,
-      "bytes": 108958
+      "width": 1140,
+      "height": 403,
+      "bytes": 45696
     },
     "case_10_culprit": {
       "caseId": "10",
       "role": "culprit",
-      "sourceFile": "Caso_10_04.png",
+      "sourceFile": "ritratti/Caso_10_04.jpg",
       "path": "/alibi-per-due/assets/shared/case-10-culprit.webp",
       "width": 528,
       "height": 701,
-      "bytes": 31380
+      "bytes": 33700
     },
     "case_10_epilogue": {
       "caseId": "10",

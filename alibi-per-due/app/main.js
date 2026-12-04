@@ -1,10 +1,10 @@
 import { createTranslator, el } from './i18n.js';
 import { VIEWS, readCurrentView, navigateToView } from './router.js';
 import { renderMasthead, renderFooter } from './components/CaseNavigation.js';
-import { renderCaseMenu } from './components/CaseMenu.js';
+import { renderCaseMenu } from './components/CaseMenu.js?v=4';
 import { renderHintSection } from './components/HintSection.js?v=3';
 import { renderSpoilerWarning } from './components/SpoilerWarning.js';
-import { renderSolutionView } from './components/SolutionStep.js?v=3';
+import { renderSolutionView } from './components/SolutionStep.js?v=4';
 import { renderEpilogueView } from './components/Epilogue.js';
 
 const BASE_PATH = '/alibi-per-due';
@@ -162,7 +162,7 @@ async function boot() {
     const [common, casePublic, manifest] = await Promise.all([
       fetchJson(`${BASE_PATH}/locales/${locale}/common.json?v=${version}`),
       fetchJson(`${BASE_PATH}/locales/${locale}/cases/${caseId}.public.json?v=${version}`),
-      fetchJson(`${BASE_PATH}/config/asset-manifest.json?v=1.0`)
+      fetchJson(`${BASE_PATH}/config/asset-manifest.json?v=4`)
     ]);
 
     state.common = common;

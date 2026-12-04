@@ -1,6 +1,6 @@
 import { el } from '../i18n.js';
 import { renderBackToMenuBar } from './CaseNavigation.js';
-import { renderCulpritCard } from './CulpritCard.js';
+import { renderCulpritCard } from './CulpritCard.js?v=4';
 import { renderCaseDiagrams, renderConvergenceDiagram } from './DeductionDiagram.js';
 
 function renderApprovedBlock(block) {
@@ -26,6 +26,7 @@ export function renderSolutionView({
   onBackToMenu
 }) {
   const { culprit, phase1, phase2, intersection, motiveSection, convergence, steps } = caseSecret;
+  const portrait = assets[culprit.assetId ?? `case_${casePublic.caseId}_culprit`];
 
   const sectionF = el('section', { className: 'ivory-sheet epilogue-cta-box' }, [
     el('button', {
@@ -38,11 +39,7 @@ export function renderSolutionView({
   if (steps) {
     return el('main', {}, [
       renderBackToMenuBar(t, onBackToMenu),
-      el('section', { className: 'ivory-sheet' }, [
-        el('h1', { className: 'solution-heading', text: t('solution.culpritTag') }),
-        el('p', { className: 'culprit-name', text: culprit.name }),
-        culprit.role && el('p', { className: 'culprit-role', text: culprit.role })
-      ]),
+      renderCulpritCard({ t, culprit, asset: portrait, heading: t('solution.culpritTag') }),
       ...steps.map(({ title, clues, sections }) => el('section', { className: 'ivory-sheet' }, [
         el('h2', { className: 'solution-heading', text: title }),
         clues && el('p', { className: 'solution-clues', text: clues }),
@@ -106,7 +103,7 @@ export function renderSolutionView({
 
   return el('main', {}, [
     renderBackToMenuBar(t, onBackToMenu),
-    renderCulpritCard({ t, culprit, assets }),
+    renderCulpritCard({ t, culprit, asset: portrait }),
     sectionB,
     sectionC,
     sectionD,
