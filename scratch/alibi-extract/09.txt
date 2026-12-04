@@ -1,0 +1,1214 @@
+
+[[PAGE 1]]
+CASO 09
+LEGGE MARA · 1°
+09 Il nome sulle ruote
+Orologeria Krenn · La notte prima della firma
+La piazza del campanile era deserta. Dietro la vetrina dell’orologeria Krenn, quaranta anni di lavoro
+ticchettavano ancora. Anselm Krenn aveva costruito la propria fama sul Calibro K-9, un movimento
+sottile come nessun altro. Nei cataloghi figurava un solo nome. Nessuno ricordava Franz Zeller,
+che aveva lavorato al primo prototipo.
+La mattina seguente un compratore avrebbe rilevato il marchio e i disegni del nuovo K-10. Anselm
+aveva chiesto a un notaio di sospendere la firma: nell’officina aveva ritrovato le carte originali di
+Franz e una contabilità che non quadrava. Voleva consegnare a Mara ed Elias il fascicolo
+preparato per la verifica, prima di incontrare il compratore.
+Al loro arrivo Filippo, il giovane apprendista, li condusse nello studio. Anselm era morto accanto al
+banco di collaudo. Il carillon taceva; sul feltro si vedeva il rettangolo chiaro lasciato dalla cassetta
+di prova scomparsa. Il maestro aveva lasciato a metà una frase sul blocco: «Il nome non è un
+prezzo».
+PRIMA DI GIOCARE
+Leggete a turno le quattro pagine introduttive (102–105). In ciascuna indagine leggete solo la
+scheda del vostro ruolo, poi confrontatevi a voce. Non mostratevi le pagine riservate. Usate gli aiuti
+solo se vi servono. Per il playtest stampate su un solo lato.
+Passa la voce / volta pagina
+102
+
+
+[[PAGE 2]]
+CASO 09
+LEGGE ELIAS · 2°
+La cassetta di prova
+I rilievi e la testimonianza di Filippo
+Il banco di collaudo del K-10 accoglieva una cassetta intercambiabile con movimento e cilindro del
+carillon. I supporti dei due pezzi determinavano la posizione delle molle di fermo: le guide
+appartenevano alla cassetta, non al banco. Nella tasca di servizio, accessibile solo a cassetta
+estratta, Anselm aveva riposto le carte di Franz: voleva consegnare insieme il prototipo e i
+documenti che ne attestavano la provenienza. Le sigle dei componenti non erano visibili a
+cassetta montata; restavano però le schede del collaudo. A catalogo c’erano quattro movimenti e
+quattro cilindri.
+Prima della cessione era previsto un inventario con verifica dei quattro kit di manutenzione. Filippo
+aveva affidato un kit a ciascun invitato, tutti pratici dell’officina o degli strumenti di precisione,
+registrando i quattro estrattori nelle rispettive custodie personali. Tutti indossavano lo stesso
+grembiule da visita. Dal corridoio, attraverso il vetro opaco della porta e una feritoia all’altezza del
+banco, vide le mani di Anselm opporsi a quelle di un invitato. Sentì il maestro gridare «No, quella
+no!», poi un colpo. La stessa persona estrasse l’intera cassetta con un estrattore preso dalla
+propria custodia e uscì dallo studio stringendo la cassetta al petto. Il volto e il numero della
+custodia restarono invisibili. Filippo corse a soccorrere il maestro.
+F1–F4  ·  FATTI ACCERTATI
+F1 Il medico collega la morte all’unico colpo udito da Filippo. Il testimone ha seguito senza interruzione
+la stessa figura dal contrasto al banco fino all’estrazione.
+F2 Le uscite erano presidiate; nessun estraneo nello studio. Il personale è escluso da riscontri
+indipendenti. La cassetta non è stata trovata nei locali perquisiti finora; le schede di collaudo sono
+rimaste.
+F3 Le quattro custodie e gli estrattori furono controllati: ogni invitato aveva avuto accesso
+esclusivamente al proprio. Nessuno scambio, prestito o estrattore di riserva. I quattro utensili sono stati
+recuperati.
+F4 La cassetta non è stata divelta: i fermi del banco sono integri. Per liberarla si dovevano sollevare
+insieme i due gruppi di molle delle guide, con lo stesso estrattore e nella stessa posizione.
+ANSELM KRENN · maestro orologiaio
+Aveva lasciato che per anni il silenzio proteggesse la sua fama. Quella notte
+voleva finalmente correggere il registro.
+«Un brevetto non è un atto di nascita.»
+Passa la voce / volta pagina
+103
+
+
+[[PAGE 3]]
+CASO 09
+LEGGE MARA · 1°
+Le mani dell’officina
+Due persone che avevano costruito il successo di Krenn
+DAVIDE ORSI · 46 anni · capofficina
+Diciotto anni al banco di Anselm. Aveva lavorato al K-10 aspettando di
+ereditare l’officina. La vendita gli avrebbe tolto questa prospettiva. Filippo lo
+aveva sentito chiedere di poter conservare i disegni del nuovo calibro.
+«Ho costruito ogni pezzo. Non ho preso un solo disegno senza permesso.»
+MARTA ZELLER · 52 anni · incisora
+Sorella di Franz, aveva inciso i quadranti del K-9. Il fratello era morto in povertà
+mentre il nome di Anselm si affermava. Aveva incontrato il maestro da sola il
+giorno precedente.
+«Voglio che mio fratello abbia il suo nome. Non ho parlato con nessun giornale.»
+UN PARTICOLARE
+Sotto il vetro del banco Mara trova la scheda di collaudo, con due numeri a matita e un piccolo
+schizzo di ingranaggi. Chiede a Filippo di spiegarle i rilievi: saranno il punto di partenza della prima
+indagine (M1). «Non confondiamo il risentimento con una prova», dice.
+Passa la voce / volta pagina
+104
+
+
+[[PAGE 4]]
+CASO 09
+LEGGE ELIAS · 2°
+La famiglia e il compratore
+Due persone che avevano bisogno della firma
+IRENE KRENN · 38 anni · amministratrice
+Nipote di Anselm, aveva imparato il mestiere da ragazza prima di occuparsi di
+contratti e stipendi. Da mesi anticipava denaro per mantenere l’officina. Voleva
+concludere la vendita prima che la banca revocasse il credito.
+«Il compratore conosceva ogni debito. Non c’erano accordi nascosti.»
+HUGO LINDT · 61 anni · industriale
+Collezionista e già costruttore di strumenti di precisione. Aveva promesso di
+conservare il laboratorio e impiegare gli artigiani. L’esclusiva sui brevetti era
+però il vero valore dell’acquisto.
+«Ho promesso di produrre qui il K-10. Non l’avrei rivenduto.»
+IL VOSTRO OBIETTIVO
+1. Identificare il movimento montato nella cassetta.
+2. Identificare il cilindro che riproduceva il motivo di Franz.
+3. Ricostruire quale estrattore poteva liberare la cassetta, e spiegare il delitto con prove e movente.
+Passa la voce / volta pagina
+105
+
+
+[[PAGE 5]]
+CASO 09
+LEGGE MARA · 1°
+Le ruote che si rispondono
+INDAGINE 1 · Mara · Il collaudo di velocità
+M1 · Scheda del banco. Sul foglio trovato sotto il vetro, Filippo aveva annotato il collaudo: quattro
+giri esatti della ruota di ingresso a e otto giri registrati dal contatore della ruota di uscita d. Il
+movimento era uno dei quattro qui sotto.
+M2 · Come si trasmette il moto
+Quando due ruote dentate si toccano, la ruota più piccola compie più giri: se a ha 24 denti e b ne ha
+12, un giro di a produce due giri di b. Due ruote sullo stesso asse compiono invece lo stesso
+numero di giri. Un’eventuale ruota intermedia, detta folle, cambia il verso ma non il rapporto finale
+di velocità.
+Ogni movimento ha due stadi: a aziona b; b e c sono sullo stesso asse; c aziona d, direttamente o
+tramite una ruota folle. Per trovare i giri di d, parti da 4 e moltiplica per denti di a / denti di b, poi per
+denti di c / denti di d.
+M3 · NUMERO DI DENTI DELLE QUATTRO RUOTE
+ Movimento
+ a
+ b
+ c
+ d
+ Giri di d
+ A
+ 24
+ 12
+ 20
+ 20
+ B
+ 30
+ 20
+ 24
+ 24
+ C
+ 24
+ 18
+ 30
+ 20
+ D
+ 18
+ 12
+ 16
+ 16
+CONFRONTATEVI
+Calcola i giri di uscita per i quattro movimenti. Comunica a Elias i candidati che producono otto giri
+e chiedigli quali rispettano il verso osservato. Non basta il rapporto di velocità: devono valere
+entrambe le condizioni.
+Candidati per velocità:
+Movimento montato:
+Passa la voce / volta pagina
+106
+
+
+[[PAGE 6]]
+CASO 09
+LEGGE ELIAS · 2°
+Il verso delle ruote
+INDAGINE 1 · Elias · La trasmissione del moto
+E1 · Rilievo del notaio. Guardando tutte le ruote dal lato della targhetta, l’ingresso a girava in senso
+orario. Anche l’uscita d girava in senso orario.
+E2 · Leggere gli schemi
+Ogni contatto tra due ruote inverte il verso. Il tratto tratteggiato indica due ruote sullo stesso asse:
+qui il verso resta uguale. La piccola ruota i è una ruota folle: conta entrambi i suoi contatti. I disegni
+sono schemi di collegamento, non in scala.
+E3 · QUATTRO SCHEMI DI TRASMISSIONE
+A
+ a
+b
+c
+d
+asse comune
+ i
+ingresso
+uscita
+B
+ a
+b
+c
+d
+asse comune
+ingresso
+uscita
+C
+ a
+b
+c
+d
+asse comune
+ingresso
+uscita
+D
+ a
+b
+c
+d
+asse comune
+ i
+ingresso
+uscita
+Per ogni movimento conta i contatti e ricava il verso di d. Se i contatti sono pari, il verso resta quello di
+partenza; se sono dispari, si inverte.
+CONFRONTATEVI
+Comunica a Mara i candidati con uscita nello stesso verso dell’ingresso. Incrociate il tuo risultato
+con il suo collaudo di velocità. Annotate entrambi il movimento.
+Candidati per verso:
+Movimento montato:
+Passa la voce / volta pagina
+107
+
+
+[[PAGE 7]]
+CASO 09
+LEGGE MARA · 1°
+Il motivo di Franz
+INDAGINE 2 · Mara · La melodia senza pentagramma
+M4 · Quaderno di Marta. Franz, prima di incidere un cilindro, annotava le note con numeri su una
+scala di otto altezze a intervalli uguali. I numeri non indicano le dita o il nome delle note: 1 è il
+suono più grave, 8 il più acuto. Su una pagina intitolata «Per il primo K-9» sono rimaste queste
+cinque note.
+M5 · LE CINQUE NOTE DEL MOTIVO ORIGINALE
+1
+2
+3
+4
+5
+6
+7
+8
+2
+1
+4
+2
+3
+3
+5
+4
+2
+5
+M6 · La stessa melodia, in un’altra tonalità
+La melodia resta riconoscibile se tutte le note vengono alzate o abbassate dello stesso numero di
+gradini. Conta quindi le differenze tra note successive, non i valori assoluti. Esempio: 2, 4, 3 e 4, 6, 5
+hanno entrambe i passaggi +2, −1. Non è necessario conoscere la musica.
+Anselm aveva montato il cilindro che conservava sia la successione degli intervalli sia il ritmo del
+motivo di Franz. La copia montata poteva partire da un’altezza diversa. Il ritmo originale è nella
+scheda di Elias.
+FOGLIO DI LAVORO
+ Passaggio
+ 1-2
+ 2-3
+ 3-4
+ 4-5
+ Differenza
+CONFRONTATEVI
+Detta a Elias le quattro differenze con il segno + o −. Fatti comunicare le cinque altezze di ciascun
+cilindro; verifica gli intervalli. Elias confronterà invece le distanze fra i perni. Scegliete il cilindro che
+rispetta entrambi i criteri.
+Candidati per melodia:
+Cilindro montato:
+Passa la voce / volta pagina
+108
+
+
+[[PAGE 8]]
+CASO 09
+LEGGE ELIAS · 2°
+Il ritmo inciso nel metallo
+INDAGINE 2 · Elias · I quattro cilindri
+E4 · Il ritmo originale. Il foglio di Franz riporta gli attacchi delle cinque note a queste posizioni: 1, 2, 4,
+5, 7. Le distanze fra gli attacchi sono ciò che conta. Le tacche sono equidistanti; il cilindro di copia può
+dilatare o comprimere il motivo, purché tutte le distanze siano moltiplicate per lo stesso fattore.
+E5 · Leggere i perni
+Ogni punto è un perno: la riga (1–8) è l’altezza, la colonna (1–13) è il momento in cui suona. Leggi i
+punti da sinistra a destra. Esempio: attacchi 1, 2, 4 e attacchi 1, 3, 7 hanno lo stesso ritmo (distanze 1,
+2 e 2, 4).
+CILINDRO I
+1
+2
+3
+4
+5
+6
+7
+8
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+CILINDRO II
+1
+2
+3
+4
+5
+6
+7
+8
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+CILINDRO III
+1
+2
+3
+4
+5
+6
+7
+8
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+CILINDRO IV
+1
+2
+3
+4
+5
+6
+7
+8
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+E6 · APPUNTI DI CONFRONTO
+ Cilindro
+ Cinque altezze
+ Quattro distanze
+ Ritmo?
+ I
+ II
+ III
+ IV
+CONFRONTATEVI
+Leggi le altezze a Mara e confronta le distanze con il ritmo di Franz. Il cilindro corretto deve superare i
+due controlli, non soltanto uno.
+Cilindro montato:
+Passa la voce / volta pagina
+109
+
+
+[[PAGE 9]]
+CASO 09
+LEGGE MARA · 1°
+La guida superiore
+INDAGINE 3 · Mara · La prima condizione di estrazione
+M7 · Il dispositivo. La cassetta di prova era trattenuta da due gruppi di molle. Gli estrattori hanno due
+file di denti, superiore (S) e inferiore (I). Si infilano nella guida e possono scorrere verso destra. Le
+posizioni ammesse sono 0, 1, 2 e 3 tacche. Un riscontro impedisce di capovolgerli. Per liberare i fermi, i
+due denti di ogni fila devono entrare nei due fori corrispondenti: tutti e quattro, nello stesso
+spostamento. L’estrattore solleva le molle senza torcerle; gli altri utensili lascerebbero danni ai fermi
+(F4).
+M8 · GUIDA SUPERIORE DELLA CASSETTA
+ Movimento montato
+ Fori superiori S
+ A oppure B
+ 2 e 5
+ C oppure D
+ 3 e 6
+M9 · Rilievi degli estrattori recuperati. Posizione 0: i quattro profili sono disegnati con le tacche allineate.
+Un rettangolo nero rappresenta un dente. S e I indicano le due file; le tacche vanno da 0 a 10.
+Davide
+S
+I
+ 0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Marta
+S
+I
+ 0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Irene
+S
+I
+ 0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Hugo
+S
+I
+ 0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+CONFRONTATEVI
+Usa il movimento dell’indagine 1. Per ciascun estrattore trova di quante tacche deve essere spostato
+per far coincidere i due denti S con i fori S. Comunica a Elias i quattro spostamenti, senza ancora
+scegliere il colpevole.
+ Davide
+ Marta
+ Irene
+ Hugo
+Passa la voce / volta pagina
+110
+
+
+[[PAGE 10]]
+CASO 09
+LEGGE ELIAS · 2°
+La guida inferiore
+INDAGINE 3 · Elias · La seconda condizione di estrazione
+E7 · Schema delle guide. I fori inferiori dipendono dal cilindro montato: i due gruppi di cilindri
+hanno supporti diversi. Il movimento determina invece la guida superiore (scheda di Mara). La
+cassetta e le guide sono state asportate insieme; sul banco non ne è rimasta una misura diretta.
+ Cilindro montato
+ Fori inferiori I
+ I oppure II
+ 4 e 6
+ III oppure IV
+ 6 e 8
+E8 · Lo stesso spostamento per le due file
+Un estrattore con denti S alle tacche 1 e 4 e I alle tacche 2 e 4, spostato di 2 tacche, porta S alle
+tacche 3 e 6 e I alle tacche 4 e 6. Non si può spostare una fila separatamente. Se anche uno dei
+quattro denti non coincide con un foro, l’estrazione è impossibile.
+Chiedi a Mara le posizioni dei due denti della fila inferiore, indicata con I, per ogni estrattore.
+Ricava per ciascuno lo spostamento necessario per allineare la fila I. Se non è compreso fra 0 e 3,
+segna «impossibile». Poi confrontalo con lo spostamento S ricavato da Mara.
+ Estrattore
+ S (Mara)
+ I (Elias)
+ Uguali?
+ Davide
+ Marta
+ Irene
+ Hugo
+E9 · IL FASCICOLO DEL NOTAIO
+L’estratto del conto mostra un anticipo di Hugo versato a Irene. Una parte era stata destinata, senza
+autorizzazione, a un debito personale; una dichiarazione firmata da lei negava vincoli sui brevetti. Il notaio
+aveva visto nella cassetta le lettere originali con cui Franz rivendicava la paternità congiunta del K-9 e un
+accordo sulle royalties mai pagate. Non aveva ancora autenticato quegli originali.
+E10 · Altri riscontri. Davide aveva copiato disegni per tutelare il proprio lavoro; Marta aveva scritto a un
+giornalista; Hugo aveva negoziato una rivendita all’estero. Nessuno dei tre fatti prova il delitto.
+CONFRONTATEVI
+Confrontate gli spostamenti S e I. Una sola persona può aver liberato la cassetta. Verificate F1–F4 e
+distinguete la prova materiale dal movente.
+Estrattore e spostamento:
+Passa la voce / volta pagina
+111
+
+
+[[PAGE 11]]
+CASO 09
+LEGGE MARA · 1°
+Il verbale di accusa
+Mara · Non aprire ancora la soluzione
+Ricostruite i fatti insieme, poi scrivete ciascuno il vostro verbale. Indicate non soltanto il nome, ma
+perché le prove escludono gli altri. Le irregolarità non sono automaticamente prove di omicidio.
+1. Movimento montato e due riscontri:
+2. Cilindro montato e motivo della scelta:
+3. Estrattore, spostamento e quattro fori:
+4. Colpevole e movente:
+5. Una falsa pista e perché non basta:
+Passa la voce / volta pagina
+112
+
+
+[[PAGE 12]]
+CASO 09
+LEGGE ELIAS · 2°
+Prima di aprire il fascicolo
+Elias · Autoverifica e verbale finale
+Se un punto non è ancora chiaro, tornate alla scheda pertinente o usate un aiuto. Non cercate la
+soluzione per confermare un sospetto: prima controllate le prove.
+AUTOVERIFICA
+Abbiamo verificato velocità e verso, non solo il numero dei giri.
+Abbiamo confrontato tutti e quattro gli intervalli musicali.
+Abbiamo verificato che le distanze del ritmo siano proporzionali.
+Abbiamo usato il movimento per la guida S e il cilindro per la guida I.
+Abbiamo provato tutti gli estrattori e un solo spostamento per ciascuna fila.
+Abbiamo verificato che tutti e quattro i denti coincidano.
+Abbiamo distinto la prova materiale dalle irregolarità degli altri.
+Abbiamo ricostruito la dinamica con i fatti F1–F4.
+VERBALE FINALE
+Movimento e cilindro:
+Colpevole e prova dell’estrattore:
+Movente e dinamica del delitto:
+Passa la voce / volta pagina
+113
+
+
+[[PAGE 13]]
+CASO 09
+AIUTI · LEGGI SOLO IL TUO RUOLO
+Indagine 1 · Mara
+Il numero di giri è il primo filtro.
+Leggi un livello alla volta. Fermati appena hai recuperato il filo dell’indagine. Non leggere gli aiuti
+dell’altro giocatore prima del confronto.
+AIUTO 1  ·  Orientamento
+Considera il rapporto fra denti delle ruote che si toccano. Le due ruote sullo stesso
+asse non cambiano la velocità.
+AIUTO 2  ·  Metodo
+Moltiplica 4 per a/b e poi per c/d. La ruota folle non modifica il risultato numerico.
+AIUTO 3  ·  Risultato
+A e C producono 8 giri; B e D ne producono 6. Comunica A e C a Elias.
+ALIBI PER DUE · Caso 09
+APPENDICE 01
+
+
+[[PAGE 14]]
+CASO 09
+AIUTI · LEGGI SOLO IL TUO RUOLO
+Indagine 1 · Elias
+Il verso è il secondo filtro.
+Leggi un livello alla volta. Fermati appena hai recuperato il filo dell’indagine. Non leggere gli aiuti
+dell’altro giocatore prima del confronto.
+AIUTO 1  ·  Orientamento
+Un asse comune non inverte il verso. Conta solo i contatti fra ruote diverse.
+AIUTO 2  ·  Metodo
+Nei movimenti A e D la ruota folle aggiunge un contatto. B e C hanno due contatti.
+AIUTO 3  ·  Risultato
+B e C mantengono il verso. Con il risultato di Mara rimane C.
+ALIBI PER DUE · Caso 09
+APPENDICE 02
+
+
+[[PAGE 15]]
+CASO 09
+AIUTI · LEGGI SOLO IL TUO RUOLO
+Indagine 2 · Mara
+Non cercare note identiche.
+Leggi un livello alla volta. Fermati appena hai recuperato il filo dell’indagine. Non leggere gli aiuti
+dell’altro giocatore prima del confronto.
+AIUTO 1  ·  Orientamento
+Le note possono essere tutte più alte o più basse. Guarda quanto sale o scende il
+suono.
+AIUTO 2  ·  Metodo
+Sottrai ogni nota dalla successiva: il primo salto vale +2. Mantieni i segni.
+AIUTO 3  ·  Risultato
+Gli intervalli sono +2, −1, +2, −3. I e III li rispettano. Chiedi a Elias il ritmo.
+ALIBI PER DUE · Caso 09
+APPENDICE 03
+
+
+[[PAGE 16]]
+CASO 09
+AIUTI · LEGGI SOLO IL TUO RUOLO
+Indagine 2 · Elias
+Il ritmo si legge nelle colonne.
+Leggi un livello alla volta. Fermati appena hai recuperato il filo dell’indagine. Non leggere gli aiuti
+dell’altro giocatore prima del confronto.
+AIUTO 1  ·  Orientamento
+Le righe indicano altezza; le colonne indicano il momento dell’attacco. Non
+confonderle.
+AIUTO 2  ·  Metodo
+Le distanze originali sono 1, 2, 1, 2. Ogni cilindro può moltiplicarle tutte per lo stesso
+fattore.
+AIUTO 3  ·  Risultato
+II ha distanze 1, 2, 1, 2; III ha 2, 4, 2, 4. Entrambi hanno il ritmo corretto. Con Mara
+resta III.
+ALIBI PER DUE · Caso 09
+APPENDICE 04
+
+
+[[PAGE 17]]
+CASO 09
+AIUTI · LEGGI SOLO IL TUO RUOLO
+Indagine 3 · Mara
+Prima allinea solo la fila S.
+Leggi un livello alla volta. Fermati appena hai recuperato il filo dell’indagine. Non leggere gli aiuti
+dell’altro giocatore prima del confronto.
+AIUTO 1  ·  Orientamento
+Il movimento C richiede due fori S. Cerca le posizioni nella tabella M8.
+AIUTO 2  ·  Metodo
+I fori S sono 3 e 6. Per ciascun estrattore sottrai al 3 la posizione del suo primo
+dente S; controlla anche il secondo.
+AIUTO 3  ·  Risultato
+Gli spostamenti S sono Davide 2, Marta 1, Irene 2, Hugo 1. Non scegliere prima del
+confronto con Elias.
+ALIBI PER DUE · Caso 09
+APPENDICE 05
+
+
+[[PAGE 18]]
+CASO 09
+AIUTI · LEGGI SOLO IL TUO RUOLO
+Indagine 3 · Elias
+Deve esistere uno spostamento comune.
+Leggi un livello alla volta. Fermati appena hai recuperato il filo dell’indagine. Non leggere gli aiuti
+dell’altro giocatore prima del confronto.
+AIUTO 1  ·  Orientamento
+Il cilindro III dà i due fori I. Usa le posizioni I degli estrattori di Mara.
+AIUTO 2  ·  Metodo
+I fori I sono 6 e 8. Gli spostamenti I sono Davide 3, Marta 0, Irene 2, Hugo 3.
+AIUTO 3  ·  Risultato
+Solo Irene ha lo stesso spostamento S e I: 2. I quattro denti si trovano a S 3 e 6, I 6 e
+8.
+ALIBI PER DUE · Caso 09
+APPENDICE 06
+
+
+[[PAGE 19]]
+CASO 09
+APPENDICE RISERVATA · SOLUZIONI E AIUTI
+La soluzione in breve
+Da aprire soltanto dopo aver formulato l’accusa
+INDAGINE 1
+Movimento C: otto giri all’uscita e stesso verso dell’ingresso.
+INDAGINE 2
+Cilindro III: intervalli +2, −1, +2, −3 e distanze 2, 4, 2, 4, proporzionali al ritmo originale.
+INDAGINE 3
+Estrattore di Irene Krenn, spostato di due tacche. I fori superiori sono 3 e 6; quelli inferiori 6
+e 8. Solo il suo utensile allinea tutti e quattro i denti nello stesso spostamento.
+COLPEVOLE
+Irene Krenn. Il fascicolo avrebbe dimostrato il vincolo sui brevetti e costretto a sospendere
+la vendita; la revisione contabile avrebbe rivelato il prelievo non autorizzato dell’anticipo.
+Non è il denaro, da solo, a identificarla. F1–F4 collegano chi ha aggredito Anselm a chi ha
+estratto la cassetta con il proprio utensile. La prova tecnica identifica quell’utensile; E9
+chiarisce il movente.
+ALIBI PER DUE · Caso 09
+APPENDICE 07
+
+
+[[PAGE 20]]
+CASO 09
+APPENDICE RISERVATA · SOLUZIONI E AIUTI
+Prima indagine · I giri
+Come ricavare il rapporto di trasmissione
+La ruota a aziona b: il numero di giri di b è il numero di giri di a moltiplicato per il rapporto dei denti.
+b e c ruotano solidali. Lo stesso principio vale fra c e d. Se si interpone una ruota folle, i suoi denti
+compaiono una volta al numeratore e una al denominatore: si semplificano.
+ Mov.
+ Primo stadio
+ Secondo stadio
+ Giri d
+ A
+ 4 × 24/12
+ × 20/20
+ 8
+ B
+ 4 × 30/20
+ × 24/24
+ 6
+ C
+ 4 × 24/18
+ × 30/20
+ 8
+ D
+ 4 × 18/12
+ × 16/16
+ 6
+Mara ha quindi due possibilità: A e C. Il valore sei è incompatibile con gli otto giri registrati nel
+collaudo. Non serve misurare fisicamente un ingranaggio: tutti i valori sono nella scheda.
+PERCHÉ IL DATO DI MARA NON BASTA
+A e C hanno entrambi lo stesso rapporto complessivo, ottenuto però con coppie di ruote differenti.
+Senza il verso di rotazione non si può scegliere il pezzo esatto.
+ALIBI PER DUE · Caso 09
+APPENDICE 08
+
+
+[[PAGE 21]]
+CASO 09
+APPENDICE RISERVATA · SOLUZIONI E AIUTI
+Prima indagine · Il verso
+Il secondo filtro, indipendente dal rapporto
+A
+ a
+b
+c
+d
+asse comune
+ i
+ingresso
+uscita
+B
+ a
+b
+c
+d
+asse comune
+ingresso
+uscita
+C
+ a
+b
+c
+d
+asse comune
+ingresso
+uscita
+D
+ a
+b
+c
+d
+asse comune
+ i
+ingresso
+uscita
+ Movimento
+ Contatti
+ Verso finale
+ Compatibile?
+ A
+ 3
+ Antiorario
+ No
+ B
+ 2
+ Orario
+ Sì
+ C
+ 2
+ Orario
+ Sì
+ D
+ 3
+ Antiorario
+ No
+CONCLUSIONE
+A e C rispettano la velocità; B e C rispettano il verso. Il solo movimento comune è C. La guida
+superiore della cassetta, secondo M8, ha fori alle tacche 3 e 6.
+ALIBI PER DUE · Caso 09
+APPENDICE 09
+
+
+[[PAGE 22]]
+CASO 09
+APPENDICE RISERVATA · SOLUZIONI E AIUTI
+Seconda indagine · Le altezze
+Riconoscere il motivo anche quando cambia la tonalità
+CILINDRO I
+1
+2
+3
+4
+5
+6
+7
+8
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+CILINDRO II
+1
+2
+3
+4
+5
+6
+7
+8
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+CILINDRO III
+1
+2
+3
+4
+5
+6
+7
+8
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+CILINDRO IV
+1
+2
+3
+4
+5
+6
+7
+8
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+Dal quaderno di Franz: 2, 4, 3, 5, 2. Le differenze successive sono +2, −1, +2, −3. Le note del cilindro
+III sono tutte due gradini più alte, ma i quattro intervalli sono identici.
+ Cilindro
+ Altezze
+ Intervalli
+ Esito
+ I
+ 2, 4, 3, 5, 2
+ +2, -1, +2, -3
+ Sì
+ II
+ 1, 3, 4, 6, 3
+ +2, +1, +2, -3
+ No
+ III
+ 4, 6, 5, 7, 4
+ +2, -1, +2, -3
+ Sì
+ IV
+ 2, 3, 2, 5, 3
+ +1, -1, +3, -2
+ No
+PRIMO FILTRO
+I e III riproducono il motivo. I due cilindri si distinguono soltanto confrontando il ritmo.
+ALIBI PER DUE · Caso 09
+APPENDICE 10
+
+
+[[PAGE 23]]
+CASO 09
+APPENDICE RISERVATA · SOLUZIONI E AIUTI
+Seconda indagine · Le distanze
+La stessa successione a velocità diverse
+Gli attacchi originali sono 1, 2, 4, 5, 7. Le differenze, cioè le distanze fra gli attacchi, sono 1, 2, 1, 2.
+Non importa quanto duri un giro del cilindro: per conservare il ritmo, tutte le distanze devono
+crescere o diminuire nella stessa proporzione.
+ Cilindro
+ Attacchi
+ Distanze
+ Fattore comune?
+ I
+ 1, 3, 5, 9, 13
+ 2, 2, 4, 4
+ No
+ II
+ 1, 2, 4, 5, 7
+ 1, 2, 1, 2
+ Sì
+ III
+ 1, 3, 7, 9, 13
+ 2, 4, 2, 4
+ Sì
+ IV
+ 1, 2, 3, 5, 8
+ 1, 1, 2, 3
+ No
+Nel cilindro I le distanze sono 2, 2, 4, 4. La prima richiederebbe un fattore 2, la seconda un fattore
+1: non è lo stesso ritmo. Nel II il fattore è 1; nel III è 2. Il IV non ha distanze proporzionali.
+CONCLUSIONE
+I e III rispettano le altezze relative; II e III rispettano il ritmo. Solo III supera entrambi i controlli. La
+guida inferiore ha fori alle tacche 6 e 8.
+ALIBI PER DUE · Caso 09
+APPENDICE 11
+
+
+[[PAGE 24]]
+CASO 09
+APPENDICE RISERVATA · SOLUZIONI E AIUTI
+Terza indagine · La fila superiore
+Ricostruire le posizioni prima del confronto
+Il movimento C comporta fori S alle posizioni 3 e 6. Gli estrattori possono scorrere solo verso
+destra di 0, 1, 2 o 3 tacche. Sottrai la posizione del primo dente S da 3 e verifica anche il secondo
+dente. Il riscontro meccanico impedisce di ribaltare l’utensile.
+Davide
+S
+I
+ 0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Marta
+S
+I
+ 0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Irene
+S
+I
+ 0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Hugo
+S
+I
+ 0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+ Utensile
+ Denti S in 0
+ Spostamento S
+ Denti S allineati
+ Davide
+ 1, 4
+ 2
+ 3, 6
+ Marta
+ 2, 5
+ 1
+ 3, 6
+ Irene
+ 1, 4
+ 2
+ 3, 6
+ Hugo
+ 2, 5
+ 1
+ 3, 6
+ATTENZIONE
+Tutti gli estrattori possono raggiungere la fila superiore. Ma lo spostamento ricavato non può
+essere modificato indipendentemente per la fila inferiore.
+ALIBI PER DUE · Caso 09
+APPENDICE 12
+
+
+[[PAGE 25]]
+CASO 09
+APPENDICE RISERVATA · SOLUZIONI E AIUTI
+Terza indagine · La fila inferiore
+Solo una posizione soddisfa entrambi i gruppi di molle
+Il cilindro III comporta fori I alle posizioni 6 e 8. Per ogni estrattore ripeti il controllo sulla fila
+inferiore, con lo stesso vincolo di scorrimento. Gli spostamenti necessari sono indicati qui sotto.
+ Utensile
+ Denti I in 0
+ S richiesto
+ I richiesto
+ Esito
+ Davide
+ 3, 5
+ 2
+ 3
+ No
+ Marta
+ 6, 8
+ 1
+ 0
+ No
+ Irene
+ 4, 6
+ 2
+ 2
+ Sì
+ Hugo
+ 3, 5
+ 1
+ 3
+ No
+CASSETTA · posizione dei fori
+S
+I
+ 0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+IRENE · estrattore spostato di 2 tacche
+S
+I
+ 0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+CONCLUSIONE
+Solo Irene richiede due tacche su entrambe le file. Davide richiede 2 e 3; Marta 1 e 0; Hugo 1 e 3.
+Non esiste uno spostamento unico per loro. F4 esclude un’estrazione forzata; F3 esclude l’utilizzo
+dell’utensile di un altro.
+ALIBI PER DUE · Caso 09
+APPENDICE 13
+
+
+[[PAGE 26]]
+CASO 09
+APPENDICE RISERVATA · SOLUZIONI E AIUTI
+Controllo di unicità
+Tutti i 16 abbinamenti di movimento e cilindro
+Ogni cella indica il titolare dell’unico estrattore che potrebbe liberare la cassetta con quella
+combinazione. Fra parentesi, il numero di tacche. La cella effettiva è C / III. I quattro movimenti e i
+quattro cilindri sono possibili per costruzione del banco; i due collaudi identificano quelli davvero
+montati.
+ Mov. / Cil.
+ Cil. I
+ Cil. II
+ Cil. III
+ Cil. IV
+ A
+ Davide (1)
+ Davide (1)
+ Marta (0)
+ Marta (0)
+ B
+ Davide (1)
+ Davide (1)
+ Marta (0)
+ Marta (0)
+ C
+ Hugo (1)
+ Hugo (1)
+ Irene (2)
+ Irene (2)
+ D
+ Hugo (1)
+ Hugo (1)
+ Irene (2)
+ Irene (2)
+SENZA LA PRIMA INDAGINE
+Con III restano Marta (A o B) e Irene (C o D).
+SENZA LA SECONDA INDAGINE
+Con C restano Hugo (I o II) e Irene (III o IV).
+SENZA LA TERZA INDAGINE
+C e III identificano solo i componenti montati, non una persona. Occorrono i profili dei quattro
+estrattori, il vincolo dello spostamento comune e la testimonianza di Filippo.
+Verifica esaustiva: per ciascuno dei 16 abbinamenti sono stati testati 4 utensili × 4 spostamenti, cioè 256
+configurazioni. Ogni abbinamento ha una sola configurazione possibile; con C / III è Irene a +2. Nessun
+capovolgimento o spostamento indipendente è ammesso dal dispositivo.
+ALIBI PER DUE · Caso 09
+APPENDICE 14
+
+
+[[PAGE 27]]
+CASO 09
+APPENDICE RISERVATA · SOLUZIONI E AIUTI
+Ricostruzione del delitto
+La verità sui brevetti e sulle altre menzogne
+Franz aveva contribuito al K-9 senza ricevere il riconoscimento promesso. Anselm aveva accettato
+quel silenzio per decenni. Il fascicolo originale avrebbe documentato l’accordo e impedito che il
+marchio fosse venduto come se nessun altro avesse diritti. In più il notaio aveva già rilevato un
+anticipo parzialmente sottratto da Irene e una sua dichiarazione incompatibile con i vincoli sui
+brevetti (E9).
+Irene aveva contato sulla firma del mattino per sanare il proprio debito e conservare l’officina. Il
+notaio poteva già ricostruire il prelievo: sottrarre la cassetta non avrebbe cancellato quella traccia.
+Irene sperava però che, senza gli originali di Franz, il compratore accettasse di riaprire la trattativa
+prima di una verifica completa. Fu un gesto disperato, non un piano infallibile. Ignorava il valore
+probatorio delle schede di collaudo.
+Durante il contrasto Anselm cercò di impedirle di prendere il fascicolo. Filippo vide le mani e udì il
+colpo fatale; vide poi la stessa persona usare l’estrattore della propria custodia. Irene fece
+scorrere il suo utensile di due tacche, liberò la cassetta e la portò via. I fermi intatti provano che
+non fu strappata dal banco. Il medico e il testimone collegano l’estrazione all’aggressione (F1–F4).
+LE FALSE PISTE
+Davide: aveva copiato disegni e temeva di perdere il futuro dell’officina; ma i suoi denti richiedono
+spostamenti 2 e 3, incompatibili.
+Marta: aveva cercato l’aiuto della stampa; il suo risentimento era reale, ma il suo estrattore
+richiede 1 e 0.
+Hugo: aveva già trattato una rivendita. Il suo utensile richiede 1 e 3; non poteva estrarre la
+cassetta.
+Irene: gli spostamenti coincidono. La prova materiale la identifica; il fascicolo del notaio spiega
+perché voleva fermare Anselm. Solo dopo l’accusa Irene indicò il vano di servizio dove aveva
+nascosto la cassetta. Gli originali furono recuperati. Questo riscontro successivo conferma la
+ricostruzione, ma non è necessario per risolvere il caso.
+ALIBI PER DUE · Caso 09
+APPENDICE 15
+
+
+[[PAGE 28]]
+CASO 09
+APPENDICE RISERVATA · SOLUZIONI E AIUTI
+Epilogo · Il nome inciso
+La piazza del campanile, qualche settimana dopo
+Marta tornò al laboratorio quando il freddo aveva già lasciato la piazza. Non si sedette al banco di
+Anselm. Scelse quello di Franz, dove la lampada proiettava un piccolo cerchio sul legno
+consumato. Davide le portò una lastra di ottone e aspettò che prendesse il bulino.
+La vendita era sospesa. I creditori avrebbero dovuto attendere, il notaio verificare le carte
+recuperate e ricostruire i diritti. Nessun orologio poteva restituire gli anni perduti. Ma per la prima
+volta i registri avrebbero contenuto anche la storia di chi li aveva costruiti.
+Marta incise due nomi, separati da uno spazio sottile. Non chiese di cancellare quello di Anselm.
+«Non voglio che si faccia a lui ciò che lui ha fatto a Franz», disse.
+Davide rimise in moto il carillon con il motivo recuperato. Le cinque note salirono, ridiscesero e si
+fermarono. Mara ascoltò fino all’ultima. Elias non disse nulla. Fuori, le campane ripresero a
+suonare: e per una volta nessuno ebbe bisogno di contare i rintocchi.
+ALIBI PER DUE · Caso 09
+APPENDICE 16
