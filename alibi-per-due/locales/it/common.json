@@ -34,7 +34,7 @@
     },
     "solution": {
       "badge": "Fascicolo riservato",
-      "title": "Soluzione ed epilogo",
+      "title": "Soluzione / Epilogo",
       "subtitle": "Da aprire dopo aver completato il verbale di accusa."
     }
   },
@@ -45,8 +45,8 @@
     "eliasSectionTitle": "Aiuti per Elias",
     "eliasSectionSubtitle": "Tracce, tempi e prove",
     "eliasInstructions": "Apri un livello alla volta solo se siete bloccati. Gli aiuti di Elias non rivelano ciò che deve ricavare Mara.",
-    "phase1Title": "Prima fase · Riduzione dei sospettati",
-    "phase2Title": "Seconda fase · Prova decisiva",
+    "phase1Title": "Indagine 1",
+    "phase2Title": "Indagine 2",
     "showHint": "Mostra aiuto",
     "hideHint": "Nascondi aiuto",
     "cluesLabel": "Indizi:",
@@ -54,8 +54,9 @@
     "levelNames": {
       "1": "Livello 1 · Orientamento iniziale",
       "2": "Livello 2 · Suggerimento sul procedimento",
-      "3": "Livello 3 · Risultato dell'enigma"
-    }
+      "3": "Livello 3 · Aiuto più esplicito"
+    },
+    "phase3Title": "Indagine 3"
   },
   "spoiler": {
     "badge": "Protezione anti-spoiler",

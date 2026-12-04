@@ -1,38 +1,52 @@
 {
   "caseId": "02",
   "title": "Il peso del vapore",
-  "setting": "Bagni di Pietra",
+  "setting": "Bagni di Pietra · 27 novembre",
   "sceneAssetId": "case_02_scene",
-  "printedQrPage": 25,
   "introParagraphs": [
-    "Ogni martedì sera, quando i vecchi Bagni di Pietra chiudevano al pubblico, il creditore Victor Radek riceveva i suoi debitori nella Sala del Vapore per incassare le rate, conservando i loro pegni di valore affettivo chiusi in sacchetti di velluto nero.",
-    "Alle 21:55 il guardiano notturno Nils ha sentito una lite dal tubo acustico e ha trovato Radek morto sulla panca, colpito alla nuca con il pesante volantino d'ottone svitato dal tubo, mentre i quattro sacchetti di velluto giacevano sparsi sulle piastrelle bagnate."
+    "I Bagni di Pietra occupavano un intero isolato: sotto le vasche di marmo correvano gallerie di servizio, rampe e tubature costruite quando ancora si riscaldava l’acqua a carbone. Il martedì, dopo l’uscita degli ultimi clienti, il salone privato restava a disposizione di Victor Radek."
   ],
   "hints": {
     "mara": {
       "phase1": [
         {
-          "id": "m_p1",
-          "printedPage": 20,
-          "topic": "Le quattro stanze",
-          "clues": "M1–M4",
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "La voce interrotta",
+          "printedPage": 24,
+          "clues": "M1, M2, M3, M4",
           "levels": [
-            "Parti dal dato diretto di M1 sullo Spogliatoio. Poi incrocia M3 e M4 per capire chi non è entrato nella Vasca Fredda.",
-            "Hanna era nello Spogliatoio (M1). Né Rolf (M3) né Alma (M4) sono entrati nella Vasca Fredda, quindi lì si trovava Dante. Per M2 nella Sala Riposo è stata udita una voce maschile: escluso Dante, resta un solo uomo.",
-            "Spogliatoio = Hanna Berg; Sala Riposo = Rolf Stern; Vasca Fredda = Dante Koster; Stanza del Sale = Alma Dorner."
+            "Cerca ciò che ciascun testimone ha visto o sentito, senza usare l’interpretazione di Alma come fatto.",
+            "M3 e M4 descrivono lo stesso istante: la bandierina e lo scarico. M2 dice che tra la nota sullo scarico alto e il grido passò una sola campanella.",
+            "Prima prova: N. Colpo: SB. Prova immediatamente precedente: scarico A. Il rumore alla prima campanella era la chiave inglese caduta. Chiedi a Elias l’intervallo."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "m_p2",
-          "printedPage": 22,
-          "topic": "Il registro dei pegni",
-          "clues": "M5–M7",
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "I tagliandi perforati",
+          "printedPage": 26,
+          "clues": "M5, M6, M7",
           "levels": [
-            "Usa i vincoli su genere, metallo, peso e tema sportivo in M7 per abbinare ciascun pegno al proprietario, ricordando le parole udite da Nils in M5.",
-            "Hanna ha un gioiello d'oro diverso da un orologio (Anello da 25 g); Dante ha l'Orologio da 85 g. I due oggetti d'argento pesano entrambi 45 g: uno è sportivo (Rolf), l'altro è il medaglione con foto (Alma). M5 collega l'aggressione alla scoperta del proprio pegno venduto.",
-            "Orologio da tasca (85 g) = Dante Koster; Medaglione con foto (45 g) = Alma Dorner; Anello con sigillo (25 g) = Hanna Berg; Medaglia sportiva (45 g) = Rolf Stern."
+            "Il tagliando con la firma del cliente attesta il ritiro. Quello annullato identifica la richiesta che Radek dovette controllare.",
+            "Per ciascun frammento confronta solo i tre segni leggibili: un punto deve corrispondere a un foro, un trattino a carta integra. M6 colloca la fascetta della richiesta respinta in L.",
+            "T è compatibile con 241 o 647. U è compatibile con 241 o 641. Comunica a Elias entrambe le coppie, non scegliere ancora. Il ritiro deve corrispondere a una griglia; Y deve stare in L."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "Gli otto riscontri",
+          "printedPage": 28,
+          "clues": "M8, M9, M10, M11, M12",
+          "levels": [
+            "M8 impone per ciascuna persona un riscontro 1 e uno 2, in due luoghi diversi. Parti dai dettagli di A2 e B2.",
+            "Rolf = D1/A2; Alma = C1/B2; Dante = A1/D2; Hanna = B1/C2. La scala X non è utilizzabile. Y si apre solo da B verso P. Confronta il percorso diretto di ritorno da P con l’eventuale giro P–V–Q.",
+            "Da P: B richiede almeno 3 minuti, D almeno 3, A e C 1. Somma a ciascuno i 2 minuti da V a P, poi sottrai il totale dall’ora del secondo riscontro ricevuta da Elias. Le ultime ore sono Alma 21:41, Hanna 21:44, Dante 21:41, Rolf 21:41."
           ]
         }
       ]
@@ -40,27 +54,43 @@
     "elias": {
       "phase1": [
         {
-          "id": "e_p1",
-          "printedPage": 21,
-          "topic": "La pianta dei Bagni di Pietra",
-          "clues": "E1–E2",
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Il quadro di distribuzione",
+          "printedPage": 25,
+          "clues": "E1, E2, E3, E4",
           "levels": [
-            "Identifica prima i nomi delle quattro stanze (I–IV) usando le pareti confinanti e la presenza di porte e lucchetti indicati in E1.",
-            "La stanza che confina con la Guardiola di Nils ed è senza porta a sud è I (Spogliatoio). La stanza confinante con la Sala del Vapore è IV (Stanza del Sale). La porta a sud con lucchetto esterno chiuso appartiene alla II (Sala Riposo). Verifica in E2 quali stanze hanno porte aperte sul Passaggio Sud.",
-            "I = Spogliatoio, II = Sala Riposo (lucchetto chiuso), III = Vasca Fredda (aperta), IV = Stanza del Sale (aperta). Solo III e IV danno accesso cieco alla Sala del Vapore."
+            "Ragiona prima sui circuiti, poi sugli scarichi. La seconda e la terza prova hanno lo stesso circuito.",
+            "Prima e quarta hanno l’altro circuito. La quarta termina in A, quindi la prima termina in B. Prova entrambi i circuiti iniziali e i due ordini centrali.",
+            "Le sequenze sono NB–SA–SB–NA; NB–SB–SA–NA; SB–NA–NB–SA; SB–NB–NA–SA. Comunicale a Mara e filtra usando i suoi vincoli."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "e_p2",
-          "printedPage": 23,
-          "topic": "La bilancia d'ottone",
-          "clues": "E3–E4",
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Le quattro fascette",
+          "printedPage": 27,
+          "clues": "E5, E6, E7, E8",
           "levels": [
-            "Risolvi le quattro pesate in equilibrio partendo dalla Pesata 1 (S1 + 5 g = 20 g + 10 g). La tara è già compensata su entrambi i piatti.",
-            "Dalla prima pesata trovi S1 = 25 g. Sostituiscilo nella Pesata 2 per ricavare S2, poi usa S2 nella Pesata 3 per ottenere la somma S3 + S4, ricordando che dalla Pesata 4 i due sacchetti pesano uguale.",
-            "S1 = 25 g, S2 = 85 g, S3 + S4 = 90 g, quindi S3 = S4 = 45 g. Solo S3 ha il sigillo spezzato e sangue fresco: il piombo al suo interno pesa 45 g."
+            "Ogni numero può apparire una sola volta. P può iniziare con 2 o 6; prova separatamente le due possibilità.",
+            "Se P = 247, L deve essere 241, R deve essere 641 e Q resta 647. Se P = 647, Q deve essere 641, R = 241 e L = 247.",
+            "Le assegnazioni P/Q/L/R sono 247/647/241/641 oppure 647/641/247/241. Usa le due liste di Mara per scegliere l’assegnazione e distinguere la restituzione dalla fascetta dello studio."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "La pianta dei Bagni",
+          "printedPage": 29,
+          "clues": "E9, E10",
+          "levels": [
+            "Prima scambia con Mara identità e vincoli. Per l’andata cerca il percorso più rapido verso V senza imporre la griglia dell’uscita.",
+            "Da A e C si raggiunge V via P in 3 minuti. Da B e D si raggiunge V via Q in 2 minuti (Y non è più veloce). Aggiungi i minuti al primo riscontro.",
+            "Prime ore possibili: Alma 21:39, Hanna 21:41, Dante 21:39, Rolf 21:42. Chiedi a Mara le ultime ore e confronta le finestre con l’intervallo del delitto. Verifica un percorso effettivamente possibile prima di accusare."
           ]
         }
       ]

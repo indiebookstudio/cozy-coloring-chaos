@@ -1,38 +1,52 @@
 {
   "caseId": "04",
-  "title": "Sotto la vernice",
-  "setting": "Atelier Lindner",
+  "title": "Il ritratto sotto il fiume",
+  "setting": "Laboratorio Lindner · La sera prima della restituzione",
   "sceneAssetId": "case_04_scene",
-  "printedQrPage": 45,
   "introParagraphs": [
-    "Da trent'anni Henrik Lindner era il restauratore a cui musei e collezionisti affidavano le tele più delicate. Due mesi prima gli era arrivato un modesto paesaggio annerito dal fumo, «Mulino nella nebbia»; ieri sera, passando la tela ai raggi X, aveva scoperto un segreto capace di far tremare il mondo dell'arte.",
-    "Convocate quattro persone nel suo atelier per le 21:00, alle 20:55 l'assistente Milo ha trovato Lindner morto sulla scrivania, davanti al bicchiere di amaro quasi vuoto e al flacone delle gocce cardiache rimasto senza tappo."
+    "Nel magazzino comunale, dopo la guerra, erano finite centinaia di opere senza un proprietario certo. Fra quelle dichiarate perdute c’era il Ritratto di Ada, dipinto su tavola: una giovane filatrice, ritratta davanti alla finestra della fabbrica. Il quadro era stato acquistato dalle sue compagne di lavoro e apparteneva alla loro cooperativa. Di Ada era rimasta una fotografia; del ritratto, nessuna traccia. Quindici anni dopo, quattro piccole vedute del fiume, provenienti dallo stesso deposito, erano state riunite nel laboratorio del restauratore Alfred Lindner. Il museo intendeva acquisirle da una collezione privata. Un esame preliminare aveva rivelato che le quattro tavole provenivano da supporti più antichi, ridipinti e ridotti nelle dimensioni. Sotto una di esse poteva nascondersi Ada. Il consiglio della cooperativa aveva chiesto a Mara ed Elias di verificare la provenienza delle opere prima che il museo le accettasse. Lindner aveva accolto l’incarico con entusiasmo. Quella mattina aveva trovato una vecchia scheda di restauro e quattro fogli di uscita dal deposito. Aveva invitato le quattro persone che avevano seguito, a vario titolo, la sorte delle tavole: la figlia di Ada, il mercante che aveva trattato la vendita, la funzionaria responsabile degli archivi e il pittore incaricato dei ritocchi. «Domani nessuno potrà più dire che il quadro è andato perduto», aveva scritto a Mara. «Mi serve il tempo di distinguere i documenti originali da quelli che hanno cercato di renderli regolari.»"
   ],
   "hints": {
     "mara": {
       "phase1": [
         {
-          "id": "m_p1",
-          "printedPage": 40,
-          "topic": "I quattro tavoli",
-          "clues": "M1–M4",
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "La tavola prima del taglio",
+          "printedPage": 48,
+          "clues": "M1, M4, M2, M3",
           "levels": [
-            "Confronta le dichiarazioni di M2: due ospiti indicano lo stesso tavolo. Sapendo da M1 che una sola persona mente, deduci subito chi dice certamente la verità.",
-            "Sia Clara sia Sonia dichiarano il Tavolo C. Quindi Lukas (Tavolo B) e Bruno (Tavolo D) dicono per forza la verità. Usa M3 (Sonia aveva Polvere di Pomice, presente solo sui tavoli B e C) per smascherare chi mente.",
-            "Lukas = Tavolo B, Sonia = Tavolo C (dice il vero), Bruno = Tavolo D, Clara = Tavolo A (è l'unica a mentire)."
+            "Il disegno originale ha 7 colonne e 6 righe, quello attuale ne ha 5 e 4. In totale sono state tolte due colonne e due righe. Usa M2 per stabilire da quali bordi verticali sono state tolte le colonne.",
+            "Entrambi i bordi verticali sono stati asportati: la sola possibilità è togliere la prima e l’ultima colonna. Per le righe, prova i tre intervalli di quattro righe consecutive. Solo uno contiene sia la farfalla sia il doppio foro.",
+            "Rimangono le colonne 2–6 e le righe 2–5. In un rettangolo 5×4, con l’alto originale ancora in alto, i segni sono: farfalla (2,1), graffio lungo (4,2), tassello (1,4), doppio foro (4,4). Comunica a Elias queste quattro posizioni (colonna, riga)."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "m_p2",
-          "printedPage": 42,
-          "topic": "Sei anni di assenze",
-          "clues": "M5–M7",
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "Le regole del deposito",
+          "printedPage": 50,
+          "clues": "M5, M8, M6, M7",
           "levels": [
-            "Leggi la nota M5 per stabilire da quale mese e anno può essere stato dipinto il falso paesaggio sopra il ritratto rubato. Quando Elias ti comunicherà gli anni ricavati dalla radiografia, usa M5 per scartare quello impossibile.",
-            "Compila la tabella delle presenze (1944–1949) con M7. Per M5 il quadro originale «La Donna al Balcone» è sparito nell'incendio del marzo 1946: il falso superiore non può precedere il furto. Verifica chi si trovava in città nell'anno compatibile comunicato da Elias.",
-            "Eliminati gli anni anteriori al marzo 1946 (M5), scarta l'anno precedente al furto tra i due trovati da Elias e controlla nella tua griglia l'unico anno successivo: in quell'anno Clara era a Vienna e Sonia a Ginevra, quindi in città c'erano solo Bruno Falk e Lukas Adler."
+            "Non basta trovare A su un foglio: l’autorizzazione deve essere valida quando avviene U. Se S è precedente a U, S cancella ogni A precedente. Scrivi la regola con frecce e attendi da Elias l’ordine dei timbri.",
+            "Le relazioni che devi comunicare a Elias sono: R1 U prima di S; R2 A prima di U; R3 I prima di S; R4 S prima di U. Dopo aver ricevuto gli ordini, valuta le due uscite della tavola identificata nella prima indagine.",
+            "Con gli ordini ricostruiti, R1 e R2 sono autorizzate; R3 e R4 no. La tavola B compare su R2 e R4. Dunque la busta trattenuta è R4: A precede S e S precede U, perciò l’autorizzazione era stata annullata."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "Quattro cartelline personali",
+          "printedPage": 52,
+          "clues": "M9, M12, M10, M11",
+          "levels": [
+            "Una zona è libera soltanto se è bianca in entrambi gli schemi della stessa cartellina. Puoi copiare i due tratteggi nel terzo rettangolo e poi leggere i numeri rimasti bianchi.",
+            "Le zone libere sono: Clara 2,3,5,6,7; Lukas 2,3,4,7; Sonia 2,3,5,7; Bruno 2,3,4,7,8. Per ogni timbro che Elias ti descrive, ignora i punti che cadono nelle zone coperte; confronta gli altri con la traccia effettiva.",
+            "Per Clara sono compatibili R1 e R2. Per Sonia sono compatibili R1, R2 e R4. Non scegliere ancora: chiedi a Elias i risultati di Lukas e Bruno. Ogni busta è stata usata una sola volta e tutte e quattro devono comparire."
           ]
         }
       ]
@@ -40,27 +54,43 @@
     "elias": {
       "phase1": [
         {
-          "id": "e_p1",
-          "printedPage": 41,
-          "topic": "La polvere sul flacone",
-          "clues": "E1–E2",
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Quattro vedute del fiume",
+          "printedPage": 49,
+          "clues": "E1, E3, E2",
           "levels": [
-            "Applica uno alla volta i tre test di E1 alla tabella E2, eliminando le righe che non soddisfano ciascuna proprietà.",
-            "Agli UV restano «Opaco» solo Polvere di Pomice, Terra d'Ombra e Cera d'Api. In acqua calda non si sciolgono solo Polvere di Pomice e Terra d'Ombra. Controlla l'aspetto alla lente (scaglie piatte).",
-            "L'unica sostanza compatibile con tutti e tre i test è la Terra d'Ombra."
+            "Fatti descrivere da Mara la disposizione dei segni nel rettangolo sopravvissuto. Non cercare semplicemente un quadro con gli stessi segni: devono essere tutti negli stessi punti relativi.",
+            "Una rotazione di 180° scambia la prima colonna con la quinta, la seconda con la quarta, la prima riga con la quarta e la seconda con la terza. Applica la stessa trasformazione a tutti i segni. Prova anche l’orientamento originale.",
+            "Nella versione ruotata le posizioni (colonna, riga) sono: farfalla (4,4), graffio (2,3), tassello (5,1), doppio foro (2,1). Solo la tavola B contiene esattamente questi quattro segni. La veduta attuale è capovolta rispetto al ritratto."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "e_p2",
-          "printedPage": 43,
-          "topic": "La data sotto la vernice",
-          "clues": "E3–E4",
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "I timbri sovrapposti",
+          "printedPage": 51,
+          "clues": "E4, E6, E5",
           "levels": [
-            "Parti dall'intervallo 1940–1951 ed elimina gli anni esclusi dai primi due reperti di E3 (entrata in produzione del Bianco di Titanio Tipo II e uscita di produzione della Vernice rapida K).",
-            "Il Bianco di Titanio Tipo II esclude 1940–1943; la Vernice rapida K esclude 1949–1951. Restano gli anni 1944–1948. Applica ora il terzo vincolo: il punzone biennale veniva stampato solo negli anni DISPARI.",
-            "Escludendo gli anni pari (1944, 1946, 1948) restano esattamente due anni compatibili con la radiografia: 1945 e 1947. Comunica entrambi gli anni a Mara."
+            "A ogni incrocio, la lettera a sinistra identifica il tratto orizzontale e quella in alto il verticale. Il tratto con il vuoto al centro è il più antico. Scrivi una freccia da quel timbro a quello continuo. I due esempi mostrano la stessa relazione, con i tratti orientati diversamente.",
+            "Dalle micrografie ricavi: R1 I→A→U e I→S; R2 I→S→A e I→U; R3 S→U→A e I→A; R4 I→A→S e I→U. Non fissare la posizione della lettera ancora libera senza il vincolo datato di Mara.",
+            "Dopo il confronto gli ordini sono R1 I–A–U–S; R2 I–S–A–U; R3 I–S–U–A; R4 I–A–S–U. Chiedi a Mara di applicare il regolamento, e usate il risultato della prima indagine per individuare la busta trattenuta."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "Le tracce che non si vedono",
+          "printedPage": 53,
+          "clues": "E7, E9, E8, F4",
+          "levels": [
+            "Scrivi per ciascuna busta l’elenco delle zone con un punto nero. Per ogni cartellina confronta le zone esposte che ti comunica Mara: soltanto le zone esposte possono ricevere inchiostro.",
+            "Bruno è compatibile soltanto con R1. Lukas è compatibile con R2, R3 e R4. Chiedi a Mara le possibilità di Clara e Sonia. Inizia da chi ha una sola scelta, e cancella quella busta dalle altre righe.",
+            "L’unica assegnazione è Bruno R1, Clara R2, Sonia R4, Lukas R3. Incrociala con la busta trattenuta ricavata nell’indagine 2: chi possiede la cartellina che ha toccato R4 durante la colluttazione?"
           ]
         }
       ]

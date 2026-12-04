@@ -810,6 +810,37 @@ a:focus-visible {
   color: var(--text-ink);
 }
 
+.solution-subsection + .solution-subsection {
+  margin-top: 24px;
+}
+
+.solution-subsection h3 {
+  margin: 0 0 10px;
+}
+
+.solution-table-wrap {
+  overflow-x: auto;
+  margin: 0 0 16px;
+}
+
+.solution-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.solution-table :is(th, td) {
+  padding: 8px;
+  border: 1px solid rgba(23, 22, 20, 0.23);
+  text-align: left;
+  vertical-align: top;
+}
+
+.solution-table th {
+  background: #e6dece;
+}
+
 .key-result-banner {
   margin-top: 14px;
   padding: 11px 14px;

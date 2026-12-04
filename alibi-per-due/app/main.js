@@ -2,12 +2,13 @@ import { createTranslator, el } from './i18n.js';
 import { VIEWS, readCurrentView, navigateToView } from './router.js';
 import { renderMasthead, renderFooter } from './components/CaseNavigation.js';
 import { renderCaseMenu } from './components/CaseMenu.js';
-import { renderHintSection } from './components/HintSection.js';
+import { renderHintSection } from './components/HintSection.js?v=3';
 import { renderSpoilerWarning } from './components/SpoilerWarning.js';
-import { renderSolutionView } from './components/SolutionStep.js';
+import { renderSolutionView } from './components/SolutionStep.js?v=3';
 import { renderEpilogueView } from './components/Epilogue.js';
 
 const BASE_PATH = '/alibi-per-due';
+const IT_VERSION = '3';
 
 async function fetchJson(url) {
   const res = await fetch(url, { credentials: 'same-origin' });
@@ -21,6 +22,8 @@ async function boot() {
   const root = document.getElementById('alibi-app');
   const locale = document.body.dataset.locale;
   const caseId = document.body.dataset.case;
+  const isItalian = locale === 'it';
+  const version = isItalian ? IT_VERSION : '1.0';
 
   if (!root || !locale || !caseId) {
     return;
@@ -69,10 +72,7 @@ async function boot() {
           casePublic: state.casePublic,
           assets: state.assets,
           openHintsMap: state.openHintsMap,
-          onToggleHint: (key) => {
-            state.openHintsMap[key] = !state.openHintsMap[key];
-            render();
-          },
+          onToggleHint: (key, isOpen) => { state.openHintsMap[key] = isOpen; },
           onBackToMenu: () => navigateToView(VIEWS.MENU, setView)
         })
       );
@@ -114,6 +114,7 @@ async function boot() {
   }
 
   function setView(nextView) {
+    if (nextView !== state.view) state.openHintsMap = {};
     state.view = nextView;
     render();
   }
@@ -127,8 +128,8 @@ async function boot() {
     render();
     try {
       const [caseSecret, solutionData] = await Promise.all([
-        fetchJson(`${BASE_PATH}/locales/${locale}/cases/${caseId}.secret.json?v=1.0`),
-        fetchJson(`${BASE_PATH}/data/cases/${caseId}.solution.json?v=1.0`)
+        fetchJson(`${BASE_PATH}/locales/${locale}/cases/${caseId}.secret.json?v=${version}`),
+        isItalian ? null : fetchJson(`${BASE_PATH}/data/cases/${caseId}.solution.json?v=${version}`)
       ]);
       state.caseSecret = caseSecret;
       state.solutionData = solutionData;
@@ -159,8 +160,8 @@ async function boot() {
 
   try {
     const [common, casePublic, manifest] = await Promise.all([
-      fetchJson(`${BASE_PATH}/locales/${locale}/common.json?v=1.0`),
-      fetchJson(`${BASE_PATH}/locales/${locale}/cases/${caseId}.public.json?v=1.0`),
+      fetchJson(`${BASE_PATH}/locales/${locale}/common.json?v=${version}`),
+      fetchJson(`${BASE_PATH}/locales/${locale}/cases/${caseId}.public.json?v=${version}`),
       fetchJson(`${BASE_PATH}/config/asset-manifest.json?v=1.0`)
     ]);
 
@@ -173,8 +174,8 @@ async function boot() {
 
     state.view = readCurrentView(state.solutionUnlocked);
     window.addEventListener('hashchange', () => {
-      state.view = readCurrentView(state.solutionUnlocked);
-      render();
+      const nextView = readCurrentView(state.solutionUnlocked);
+      if (nextView !== state.view) setView(nextView);
     });
 
     render();

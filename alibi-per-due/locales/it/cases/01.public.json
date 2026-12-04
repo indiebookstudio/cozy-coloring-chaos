@@ -30,7 +30,8 @@
           "id": "m_i1",
           "investigation": 1,
           "topic": "L’ordine dei colloqui",
-          "clues": "M1–M4",
+          "printedPage": 12,
+          "clues": "M1, M2, M3, M4",
           "levels": [
             "Tratta G–S come un blocco inseparabile: Silas entra immediatamente dopo Gideon. June deve precedere Iris, ma non per forza di una sola posizione. Prova a collocare il blocco all’inizio, al centro e alla fine.",
             "Con M1–M2 sono compatibili G–S–J–I, J–G–S–I e J–I–G–S. Chiedi a Elias l’ora reale della firma di Gideon e gli intervalli delle visite. La firma dimostra che Gideon non era nello studio in quell’istante.",
@@ -43,7 +44,8 @@
           "id": "m_i2",
           "investigation": 2,
           "topic": "Le carte dei fornitori",
-          "clues": "M5–M7",
+          "printedPage": 14,
+          "clues": "M5, M6, M7",
           "levels": [
             "Non usare il preventivo come se fosse sempre la somma pagata. Per ogni documento chiediti: quale prestazione è stata eseguita per lo spettacolo, quale è stata annullata, quale somma è stata restituita o riguarda un altro contratto?",
             "Per la stampa resta la prima tiratura più l’impaginazione. Per il rinfresco considera il cibo e solo metà delle bevande. Dalle 3.000 L dell’audio elimina sia la cauzione restituita sia la penale estranea. Per il trasporto l’andata e ritorno costituiscono un solo servizio; il ritiro sud non è avvenuto. Usa poi i quattro vincoli di M7 con i netti di Elias: la persona che ha ricevuto un assegno non è necessariamente quella che ha ricevuto il più alto dei due.",
@@ -56,7 +58,8 @@
           "id": "m_i3",
           "investigation": 3,
           "topic": "Le cartelline scambiate",
-          "clues": "M8–M12",
+          "printedPage": 16,
+          "clues": "M8, M9, M10, F2, M11, M12",
           "levels": [
             "Disegna quattro caselle, una per volontario. Inserisci i numeri iniziali, poi quelli finali che ricavi incrociando M11 con i reperti di Elias. Un singolo scambio inverte due numeri; uno dei quattro volontari conserva il proprio numero.",
             "Se la persona che conserva il proprio numero avesse partecipato a entrambi gli scambi, per riottenerlo dovrebbe scambiare di nuovo con la stessa persona: tutte le assegnazioni tornerebbero iniziali. Non è così. Prova quindi soltanto le tre coppie possibili fra le altre persone, come primo scambio, e determina quale secondo scambio produce la situazione finale.",
@@ -71,7 +74,8 @@
           "id": "e_i1",
           "investigation": 1,
           "topic": "Il nastro e le chiamate",
-          "clues": "E1–E3",
+          "printedPage": 13,
+          "clues": "E1, E2, E3",
           "levels": [
             "Le due chiamate del porto distano dieci minuti. Cerca due coppie di squilli che abbiano questa stessa distanza. Non usare ancora gli altri squilli per fissare l’ora reale.",
             "Le coppie sono 05:40–15:40 e 09:10–19:10. Solo una ha il primo squillo all’interno della prima visita, secondo il fatto che deve comunicarti Mara. Dopo aver scelto, usa la corrispondenza fra quel tempo e le 21:03 per trasformare ogni punto del nastro in ora del giorno.",
@@ -84,7 +88,8 @@
           "id": "e_i2",
           "investigation": 2,
           "topic": "Il rendiconto incompleto",
-          "clues": "E4–E5",
+          "printedPage": 15,
+          "clues": "E4, E5",
           "levels": [
             "Cerca un tratto del registro con un solo importo mancante e due fondi residui noti. Puoi cominciare dalla fine anziché dall’inizio. Le restituzioni aumentano il fondo; anticipi e saldi lo diminuiscono.",
             "Dal fondo di 14.800 L fino al fondo di 13.100 L ci sono due entrate note e una sola uscita ignota: P20. Poi usa la distinta dei due assegni per trovare P17. Infine il tratto da 17.400 a 14.800 L contiene solo P17 e P19. Calcola i quattro netti prima di abbinare i nomi.",
@@ -97,7 +102,8 @@
           "id": "e_i3",
           "investigation": 3,
           "topic": "Il fermaglio spezzato",
-          "clues": "E6–E10",
+          "printedPage": 17,
+          "clues": "E6, E7, E8, E9, E10",
           "levels": [
             "Il frammento identifica un numero interno, non un nome. Determina se il delitto avviene prima, fra o dopo gli scambi. Ricorda che durante una visita il visitatore conserva la propria cartellina.",
             "Cerca nel registro dell’indagine 2 il solo pagamento a saldo di 2.400 L. Non confonderlo con l’anticipo dello stesso importo. Il titolare, identificato insieme a Mara, è uno dei due partecipanti al secondo scambio. Scarta le ricostruzioni in cui non compare in quel secondo scambio.",

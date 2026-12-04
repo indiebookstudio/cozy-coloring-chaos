@@ -14,7 +14,13 @@ export function renderHintCard({ t, hintId, levelNumber, text, isOpen, onToggle 
     'aria-expanded': isOpen ? 'true' : 'false',
     'aria-controls': bodyId,
     text: isOpen ? t('hints.hideHint') : t('hints.showHint'),
-    onClick: () => onToggle(hintId, levelNumber)
+    onClick: () => {
+      const expanded = body.hidden;
+      body.hidden = !expanded;
+      btn.setAttribute('aria-expanded', String(expanded));
+      btn.textContent = expanded ? t('hints.hideHint') : t('hints.showHint');
+      onToggle(expanded);
+    }
   });
 
   const body = el('div', {

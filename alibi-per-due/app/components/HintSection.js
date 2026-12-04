@@ -1,7 +1,7 @@
 import { el } from '../i18n.js';
 import { renderBackToMenuBar } from './CaseNavigation.js';
 import { renderInvestigatorBanner } from './InvestigatorCard.js';
-import { renderHintCard } from './HintCard.js';
+import { renderHintCard } from './HintCard.js?v=3';
 
 export function renderHintSection({
   t,
@@ -29,7 +29,7 @@ export function renderHintSection({
             el('h3', { className: 'hint-group-topic', text: grp.topic }),
             el('span', {
               className: 'hint-group-meta',
-              text: `${t('hints.pageLabel')} ${grp.printedPage} · ${t('hints.cluesLabel')} ${grp.clues}`
+              text: [grp.printedPage && `${t('hints.pageLabel')} ${grp.printedPage}`, `${t('hints.cluesLabel')} ${grp.clues}`].filter(Boolean).join(' · ')
             })
           ]),
           el('div', { className: 'hint-levels' },
@@ -42,7 +42,7 @@ export function renderHintSection({
                 levelNumber,
                 text: levelText,
                 isOpen: Boolean(openHintsMap[key]),
-                onToggle: () => onToggleHint(key)
+                onToggle: (isOpen) => onToggleHint(key, isOpen)
               });
             })
           )
@@ -65,6 +65,7 @@ export function renderHintSection({
     el('p', { className: 'hints-instructions', text: instructions }),
     renderPhaseBlock(t('hints.phase1Title'), investigatorHints.phase1),
     renderPhaseBlock(t('hints.phase2Title'), investigatorHints.phase2),
+    investigatorHints.phase3 && renderPhaseBlock(t('hints.phase3Title'), investigatorHints.phase3),
     renderBackToMenuBar(t, onBackToMenu)
   ]);
 }

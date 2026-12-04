@@ -1,38 +1,52 @@
 {
   "caseId": "08",
   "title": "La settima cassa",
-  "setting": "Magazzino Doganale 4",
+  "setting": "Magazzino Doganale 4 · Una notte di nebbia",
   "sceneAssetId": "case_08_scene",
-  "printedQrPage": 85,
   "introParagraphs": [
-    "Sul bordo della diga foranea, il Magazzino 4 della Dogana custodiva quattro spedizioni da sei casse ciascuna bloccate dall'ispettore capo Arturo Bardi. Alle 00:30, non vedendolo arrivare in Capitaneria, il guardiano Gino ha aperto il magazzino con le chiavi di riserva.",
-    "Accanto a una pila di casse di legno, Bardi giaceva morto sulle assi bagnate, colpito alla nuca con un piede di porco, mentre il suo orologio da tasca si era fermato esattamente alle 23:30. Ai suoi piedi c'era una settima cassa fuori manifesto forzata a metà, piena di fiale di vetro."
+    "Nel porto la nebbia cancellava le gru prima ancora delle navi. Dal Magazzino 4 partivano medicinali, stoffe, caffè e ricambi; sulla carta ogni carico aveva un nome, una destinazione, un valore. Per Arturo Bardi, ispettore della Dogana, contava anche chi lo aspettava dall’altra parte del mare. Un’infermiera dell’ospedale di San Luca gli aveva scritto: alcuni flaconi venduti come penicillina non contenevano il principio attivo dichiarato. Bardi aveva ritrovato una traccia nei registri del porto e disposto un controllo su quattro partite di merci. Ciascuna comprendeva sei casse dichiarate. Una venticinquesima cassa, senza numero di manifesto, era comparsa al momento dell’ispezione. Bardi convocò quattro operatori e invitò Mara ed Elias a raggiungerlo prima della spedizione del mattino. «Non voglio soltanto sapere da dove viene quell’acqua», disse a Mara. «Voglio sapere chi ha già guadagnato sulla sua assenza.» Quando Gino, il guardiano, aprì il locale d’ispezione agli investigatori, il corpo di Bardi era accanto al banco. La cassa non dichiarata era aperta: tra la paglia, file di fiale. Una parte del cartellino di spedizione era rimasta nella mano dell’ispettore; il resto era scomparso."
   ],
   "hints": {
     "mara": {
       "phase1": [
         {
-          "id": "m_p1",
-          "printedPage": 80,
-          "topic": "Le quattro barche del molo",
-          "clues": "M1–M4",
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Le casse dietro le casse",
+          "printedPage": 96,
+          "clues": "M1, M3, M2, F1, F2",
           "levels": [
-            "Assegna subito la barca di servizio della Dogana (M1) e utilizza il requisito della patente costiera (M2) per determinare chi guida la Stella.",
-            "Claudio ha il Maestrale (M1). Né Silvia né Agnese hanno mai guidato la Stella, quindi è di Renzo (M2). Per M3 Agnese è salpata su una barca con nome di vento: essendo il Maestrale già di Claudio, resta un solo vento.",
-            "Maestrale = Claudio Righi; Stella = Renzo Baldi; Libeccio = Agnese Lodi; Cormorano = Silvia Corvi."
+            "Non sommare le altezze della fotografia. Un cumulo alto tre può nascondere una pila alta uno o due. Il posto vuoto vale zero.",
+            "Per ogni posto, prendi il minore fra l’altezza frontale della sua colonna e quella laterale della sua fila. Ogni massimo osservato deve essere effettivamente raggiunto.",
+            "Per A il posto F2 vale 1; R2 è vuoto; R1 deve valere 3. F1 non può superare 2. Per raggiungere 6 serve F1=2. Per C il fronte e il fianco impongono F1=3, F2=2, R1=2: il totale è 7."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "m_p2",
-          "printedPage": 82,
-          "topic": "Le quattro bolle di carico",
-          "clues": "M5–M7",
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "La merce che non era perduta",
+          "printedPage": 98,
+          "clues": "M4, M6, M5",
           "levels": [
-            "Ricorda che su ogni bolla (M6) compare esattamente una firma di trasporto (Renzo o Silvia) e una firma di controllo/assicurazione (Claudio o Agnese). Incrocia i punti 1–4 di M7.",
-            "Renzo firma Bolla I (Ricambi) e Bolla IV (Caffè); Silvia firma Bolla II (Tessuti) e Bolla III (Porcellane). Claudio controlla i carichi del mattino (I e II), Agnese i carichi serali (III e IV).",
-            "Bolla I = Renzo + Claudio; Bolla II = Silvia + Claudio; Bolla III = Silvia + Agnese; Bolla IV = Renzo + Agnese."
+            "Per ciascun sinistro chiediti separatamente: la consegna integrale è provata? L’indennizzo è stato riscosso e non annullato?",
+            "Una ricevuta priva di timbro autentico può essere sostituita da due copie indipendenti valide. Un accredito con restituzione non prova denaro trattenuto.",
+            "H2 non passa la via della ricevuta timbrata, ma le due copie attestano entrambe la consegna. L’accredito è assente, tuttavia chiedi a Elias se vi sia una compensazione accettata e uno storno."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "Il primo distributore",
+          "printedPage": 100,
+          "clues": "M7, M9, M8, F3",
+          "levels": [
+            "A–D sono le impostazioni del selettore, non gli sportelli. Prendi la riga C e segui ogni numero attraverso i quattro scambi.",
+            "Per C si incrociano 1–2, 3–4 e 1–3. Il quarto scambio 2–4 è rettilineo. Parti da 1, 2, 3, 4 e mantieni il numero se non appartiene alla coppia.",
+            "Le linee intermedie per sportelli 1, 2, 3, 4 sono rispettivamente 2, 3, 4, 1. Se Elias ti comunica la linea 4, lo sportello è il 3."
           ]
         }
       ]
@@ -40,27 +54,43 @@
     "elias": {
       "phase1": [
         {
-          "id": "e_p1",
-          "printedPage": 81,
-          "topic": "La marea e il ponte",
-          "clues": "E1–E2",
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Il fianco del magazzino",
+          "printedPage": 97,
+          "clues": "E1, E3, E2, F1, F2",
           "levels": [
-            "Conta quante mezz'ore passano tra le 21:00 e le 23:30, somma +0,20 m per ogni mezz'ora alla profondità di partenza (1,10 m) e sottrai la nuova profondità dai 4,30 m del ponte.",
-            "Passano 5 mezze ore (+1,00 m): alle 23:30 la profondità è 2,10 m e lo spazio sopra l'acqua sotto il ponte è 4,30 − 2,10 = 2,20 m. Controlla che ciascuna barca abbia sia pescaggio inferiore a 2,10 m sia altezza inferiore a 2,20 m.",
-            "Il Libeccio si incaglia (pescaggio 2,50 m) e il Maestrale urta il ponte (altezza 2,60 m). Passano soltanto Cormorano e Stella."
+            "La sagoma F non è la prima colonna: è il massimo dei due posti della fila frontale. R è la fila retrostante.",
+            "In B F1 è vuoto e in D R1 è vuoto. Comunica a Mara prima le altezze F, poi R. Usa anche i massimi frontali.",
+            "B ha tre posti occupati alti al massimo 2; per fare almeno 6 devono essere tutti 2. D: F1=3, F2=2, R1=0, R2=1. Entrambi fanno 6; la partita extra è C."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "e_p2",
-          "printedPage": 83,
-          "topic": "I sigilli di piombo",
-          "clues": "E3–E4",
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Una ricevuta senza naufragio",
+          "printedPage": 99,
+          "clues": "E4, E6, E5",
           "levels": [
-            "Per ciascuno degli otto sigilli selezionati per l'ispezione (A e B sono riferimenti provvisori), somma le prime tre cifre (A + B + C) e controlla se l'ultima cifra del risultato coincide con D.",
-            "Verifica in ordine: 247-3 → 13 (3), 518-4 → 14 (4), 369-8 → 18 (8), 194-4 → 14 (4), 625-3 → 13 (3). Controlla ora la Cassa 3B sulla Bolla III e le due successive.",
-            "Su Bolla III (Cassa 3B), il codice 485-9 dà 4 + 8 + 5 = 17: l'ultima cifra attesa è 7, non 9! Tutti gli altri sette sigilli sono autentici."
+            "Non basta una sola delle due prove. Per l’invio G servono consegna integrale e indennizzo effettivo trattenuto nella stessa pratica.",
+            "H1 non ha la firma autenticata e manca la copia dell’ospedale. H3 ha ricevuta valida, ma verifica la restituzione. H4 non ha compensazione.",
+            "H2 è consegnato integralmente grazie alle due copie, e la compensazione accettata non è stata restituita né stornata. È la sola pratica che soddisfa entrambi i requisiti. Il selettore è G."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "Il percorso a ritroso",
+          "printedPage": 101,
+          "clues": "E7, E10, E8, E9",
+          "levels": [
+            "Parti dalla vaschetta 1. In un incrocio il numero torna al compagno della coppia; in un rettilineo non cambia. Leggi da destra a sinistra.",
+            "Nella riga G il 2–4 non cambia 1. Lo scambio 1–3 lo riporta a 3. Lo scambio 3–4 lo riporta a 4; il 1–2 non cambia 4.",
+            "La linea di ingresso della seconda sezione è 4. Chiedi a Mara quale sportello finisce lì. Il percorso deve tornare alla vaschetta 1 se lo percorrete in avanti."
           ]
         }
       ]

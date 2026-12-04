@@ -3,6 +3,19 @@ import { renderBackToMenuBar } from './CaseNavigation.js';
 import { renderCulpritCard } from './CulpritCard.js';
 import { renderCaseDiagrams, renderConvergenceDiagram } from './DeductionDiagram.js';
 
+function renderApprovedBlock(block) {
+  if (typeof block === 'string') {
+    return el('p', { className: 'solution-prose', text: block });
+  }
+  const [header, ...rows] = block.rows;
+  return el('div', { className: 'solution-table-wrap' }, [
+    el('table', { className: 'solution-table' }, [
+      el('thead', {}, el('tr', {}, header.map((text) => el('th', { scope: 'col', text })))),
+      el('tbody', {}, rows.map((row) => el('tr', {}, row.map((text) => el('td', { text })))))
+    ])
+  ]);
+}
+
 export function renderSolutionView({
   t,
   casePublic,
@@ -12,7 +25,36 @@ export function renderSolutionView({
   onOpenEpilogue,
   onBackToMenu
 }) {
-  const { culprit, phase1, phase2, intersection, motiveSection, convergence } = caseSecret;
+  const { culprit, phase1, phase2, intersection, motiveSection, convergence, steps } = caseSecret;
+
+  const sectionF = el('section', { className: 'ivory-sheet epilogue-cta-box' }, [
+    el('button', {
+      type: 'button',
+      className: 'btn-primary-crimson',
+      onClick: onOpenEpilogue
+    }, t('solution.readEpilogueBtn'))
+  ]);
+
+  if (steps) {
+    return el('main', {}, [
+      renderBackToMenuBar(t, onBackToMenu),
+      el('section', { className: 'ivory-sheet' }, [
+        el('h1', { className: 'solution-heading', text: t('solution.culpritTag') }),
+        el('p', { className: 'culprit-name', text: culprit.name }),
+        culprit.role && el('p', { className: 'culprit-role', text: culprit.role })
+      ]),
+      ...steps.map(({ title, clues, sections }) => el('section', { className: 'ivory-sheet' }, [
+        el('h2', { className: 'solution-heading', text: title }),
+        clues && el('p', { className: 'solution-clues', text: clues }),
+        ...sections.map((section) => el('section', { className: 'solution-subsection' }, [
+          el('h3', { text: section.title }),
+          ...section.blocks.map(renderApprovedBlock)
+        ]))
+      ])),
+      sectionF,
+      renderBackToMenuBar(t, onBackToMenu)
+    ]);
+  }
 
   const sectionB = el('section', { className: 'ivory-sheet' }, [
     el('p', { className: 'section-kicker', text: t('solution.sectionBLabel') }),
@@ -60,16 +102,6 @@ export function renderSolutionView({
     el('h2', { className: 'solution-heading', text: motiveSection.title }),
     el('p', { className: 'solution-clues', text: `${t('solution.cluesUsedLabel')} ${motiveSection.clues}` }),
     ...motiveSection.paragraphs.map((p) => el('p', { className: 'solution-prose', text: p }))
-  ]);
-
-  const sectionF = el('section', { className: 'ivory-sheet epilogue-cta-box' }, [
-    el('p', { className: 'section-kicker', text: t('solution.sectionFLabel') }),
-    el('p', { text: t('solution.epiloguePrompt') }),
-    el('button', {
-      type: 'button',
-      className: 'btn-primary-crimson',
-      onClick: onOpenEpilogue
-    }, t('solution.readEpilogueBtn'))
   ]);
 
   return el('main', {}, [

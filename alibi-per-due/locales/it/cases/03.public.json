@@ -1,38 +1,52 @@
 {
   "caseId": "03",
-  "title": "Quattro fermate nel buio",
-  "setting": "Notturno 412",
+  "title": "L’ultima testimonianza",
+  "setting": "Notturno 412 · La notte prima dell’udienza",
   "sceneAssetId": "case_03_scene",
-  "printedQrPage": 35,
   "introParagraphs": [
-    "Il Notturno 412 attraversava le montagne avvolto nella nebbia verso Valchiara, dove l'indomani il tribunale avrebbe riaperto l'inchiesta sul crollo del Viadotto San Marco. Nella Carrozza 4 viaggiavano l'ingegnere Emil Brandt e le uniche altre quattro persone legate a quel processo.",
-    "Alle 23:40 il convoglio ha frenato di colpo alla stazione deserta di Passo Corvo: nello Scompartimento 3, Brandt giaceva morto sul pavimento tra i vetri della lampada infranta, colpito al petto con il suo tagliacarte d'ottone e con la valigetta aperta e vuota."
+    "Cinque anni prima, una campata del Viadotto San Marco era crollata durante il turno di lavoro. Undici operai erano morti. Il tribunale aveva archiviato l’inchiesta come una fatalità: il documento tecnico che avrebbe potuto dimostrare la responsabilità dell’impresa non era mai arrivato al giudice. L’ingegnere Emil Brandt aveva firmato il collaudo del viadotto. Da settimane chiedeva accesso ai vecchi archivi. Due giorni prima aveva scritto a Mara: «All’udienza di domani porterò qualcosa che non riguarda soltanto il crollo. Qualcuno ha fatto sparire una prova dopo la tragedia. Voglio consegnarvi gli originali perché non spariscano di nuovo.»"
   ],
   "hints": {
     "mara": {
       "phase1": [
         {
-          "id": "m_p1",
-          "printedPage": 30,
-          "topic": "Gli alibi sul treno",
-          "clues": "M1–M4",
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Due sguardi nel buio",
+          "printedPage": 36,
+          "clues": "M1, M2, M3, M4",
           "levels": [
-            "Compila prima tutta la tabella degli alibi (Tratta 2, Tratta 3 e Tratta 4) usando M1–M4, prima di confrontarti con Elias.",
-            "Per ciascuna tratta verifica sia gli alibi confermati al Vagone Ristorante sia l'orario di salita a bordo di ogni passeggero (M2). Quando Elias ti comunicherà la tratta del delitto, controlla esclusivamente quella colonna.",
-            "Tratta 2 (22:25–22:45): Nora al Ristorante, Otto non a bordo → restano Julian e Tessa. Tratta 3 (22:50–23:15): Tessa gioca a carte col cuoco (M1) e Otto non è ancora salito (M2) → restano Nora e Julian. Tratta 4 (23:20–23:40): Julian al Ristorante (M4) → restano Nora, Tessa e Otto."
+            "Il grido e il foglio teso collocano M1 durante l’aggressione. M4 riguarda una copia calpestata in precedenza, il cui margine fu staccato da Brandt: non sono due tracce della stessa aggressione.",
+            "Anita ha visto il petto di fronte e una R rovesciata nella stessa immagine. Chiedi a Elias come si spiega la lettera rovesciata. Rudi indica il lato della locomotiva, non un piede anatomico.",
+            "Trasmetti: scarpa sul lato della locomotiva, scarpe affiancate, bottoni visti insieme a una R rovesciata. Il riflesso e la manovra di Ponte Grigio devono essere ricostruiti da Elias."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "m_p2",
-          "printedPage": 32,
-          "topic": "I settori del viadotto",
-          "clues": "M5–M7",
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "Il registro che cambiò versione",
+          "printedPage": 38,
+          "clues": "M5, M6, M7",
           "levels": [
-            "Abbina ogni persona descritta in M7 alla colonna centrale della tabella (Funzione nel cantiere).",
-            "Nora = Arcata 1 (calcoli strutturali della volta); Tessa = Deposito 3 (fatture e consegne dei materiali); Campata 2 = nessuno (collaudo binari archiviato prima del crollo). Resta un solo settore per la squadra delle fondamenta.",
-            "Al Pilone 4 (squadra di fondamenta) corrispondono Otto Reiner (capocantiere) e Tomas Weber (meccanico, fratello defunto di Julian). M5–M6 collegano il delitto alla falsa perizia che scaricava la colpa sulla squadra di cantiere."
+            "Tratta P–S come un blocco di due caselle consecutive. Prova a farlo partire nei quattro punti possibili.",
+            "Per ogni posizione del blocco, colloca V dopo S; poi colloca C e A negli spazi restanti, con C prima di A. Non usare supposizioni basate sul nome degli atti.",
+            "Le sei sequenze possibili sono CPSVA, CPSAV, CAPSV, PSCVA, PSCAV, PSVCA. Chiedi a Elias i suoi ordini possibili per individuare quella autentica."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "L’impronta sbagliata",
+          "printedPage": 40,
+          "clues": "M8, M9",
+          "levels": [
+            "La finestra 3×3 può partire in una delle tre prime righe e delle tre prime colonne di ciascuna griglia 5×5. Il segno ? non vincola la cella.",
+            "Non cercare singoli segni isolati. Scegli un possibile angolo superiore sinistro e confronta tutte le celle leggibili; una sola differenza basta per scartare quella posizione.",
+            "Nei tuoi rilievi R1 coincide con Julian DX, a partire dalla riga 2, colonna 3; R2 coincide con Otto SX, riga 3, colonna 3. Comunica a Elias queste possibilità e confrontale con i suoi risultati, il piede e il numero 65 autentico."
           ]
         }
       ]
@@ -40,27 +54,43 @@
     "elias": {
       "phase1": [
         {
-          "id": "e_p1",
-          "printedPage": 31,
-          "topic": "Il nastro del tachigrafo",
-          "clues": "E1–E2",
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Lo specchio del 412",
+          "printedPage": 37,
+          "clues": "E1, E2, E3",
           "levels": [
-            "Il treno viaggia a 60 km/h (1 km al minuto) con soste fisse di 5 minuti nelle stazioni intermedie. Ricostruisci arrivo e partenza di ogni stazione a partire da Porto Nord (km 0, 22:00).",
-            "Valverde (km 20): arrivo 22:20, partenza 22:25. Ponte Grigio (km 40): arrivo 22:45, partenza 22:50. Il guasto registrato dal tachigrafo cade al km 52, ossia 12 km dopo Ponte Grigio.",
-            "12 km a 1 km/min corrispondono a 12 minuti dopo le 22:50: il delitto è avvenuto alle 23:02 esatte, dentro la Tratta 3 (Ponte Grigio → San Vito)."
+            "Le estremità I e II restano fisse anche se il treno cambia senso. Ricostruisci la posizione della locomotiva dopo la manovra.",
+            "La targhetta è visibile dal corridoio solo nello specchio. Se Mara conferma che i bottoni erano nella stessa immagine riflessa, la persona guardava verso lo specchio, cioè il finestrino.",
+            "Dopo Ponte Grigio la locomotiva è sul lato II. Guardando il finestrino il lato II è la destra anatomica. Se Mara conferma che il foglio era sul lato locomotiva, la traccia pertinente è del piede destro."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "e_p2",
-          "printedPage": 33,
-          "topic": "Il telegramma nel sangue",
-          "clues": "E3–E4",
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Le ricevute dell’archivio",
+          "printedPage": 39,
+          "clues": "E4, E5, E6, E7",
           "levels": [
-            "In ogni coppia di cifre del telegramma (E3), la prima cifra indica la RIGA (1–5) e la seconda indica la COLONNA (1–5) nella griglia di E4.",
-            "Decifra la Parola 1: 21 = F, 11 = A, 25 = L, 42 = S, 11 = A. La seconda parola inizia con 34 = P, 24 = I, 25 = L e termina con 55 = 4.",
-            "Il telegramma decodificato dice FALSA PILONE4 («PERIZIA FALSA SU PILONE4»)."
+            "S può essere 63 o 65; A può essere 62 o 65. Scarta la coppia 65/65: due atti non possono avere lo stesso numero.",
+            "In ogni combinazione, V deve occupare la casella libera più a destra, perché C e P lo precedono. Scambia C e P nelle altre due caselle libere: avrai due ordini per ogni coppia ammessa.",
+            "I tuoi sei ordini sono CPSVA, PCSVA, CAPVS, PACVS, CASPV e PASCV. Soltanto uno deve essere presente anche nella lista di Mara. Il compenso al portatore del verbale suggerisce il motivo della sottrazione."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "Le tracce che restano",
+          "printedPage": 41,
+          "clues": "E8, E9",
+          "levels": [
+            "Fatti descrivere i frammenti da Mara prima del confronto. Mantieni l’orientamento della punta in alto.",
+            "Confronta ciascuna finestra trascritta con le nove posizioni possibili di entrambe le scarpe di Nora e di Tessa. Non scartare subito la scarpa sinistra: ti serve per confrontare le alternative.",
+            "Nei tuoi rilievi R1 coincide con Tessa SX, riga 3, colonna 1; R2 con Nora DX, riga 1, colonna 2. Chiedi a Mara i suoi riscontri. Soltanto dopo usa il reperto del prospetto autentico e il piede ricavato nell’indagine 1."
           ]
         }
       ]

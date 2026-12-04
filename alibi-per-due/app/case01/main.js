@@ -11,7 +11,7 @@ import {
 const BASE_PATH = '/alibi-per-due';
 const LOCALE = 'it';
 const CASE_ID = '01';
-const ASSET_V = '2.2';
+const ASSET_V = '2.3';
 
 const VIEWS = {
   MENU: 'menu',

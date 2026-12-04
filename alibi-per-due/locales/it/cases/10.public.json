@@ -1,38 +1,52 @@
 {
   "caseId": "10",
-  "title": "Il fascicolo chiuso",
-  "setting": "Palazzo di Giustizia",
+  "title": "Il fascicolo riaperto",
+  "setting": "Palazzo di Giustizia · Sette anni dopo",
   "sceneAssetId": "case_10_scene",
-  "printedQrPage": 105,
   "introParagraphs": [
-    "Sette anni prima, Mara Vale ed Elias Ward si erano incontrati per la prima volta sul Fascicolo 108, il fallimento pilotato della Cassa Marittima chiuso senza colpevoli dopo la sparizione dell'allegato decisivo. Stasera l'archivista capo Corrado Salvi aveva chiamato Mara: «Riordinando gli scaffali del seminterrato ho ritrovato ciò che mancava al Fascicolo 108».",
-    "Alle 22:00 in punto Mara ed Elias sono scesi nella Sala dei Sigilli con il guardiano Luigi e hanno trovato Corrado Salvi morto davanti alla scrivania, colpito alla testa con il timbro a secco in ottone del tribunale, accanto alla cartella vuota del Fascicolo 108."
+    "Sette anni prima, Mara Vale ed Elias Ward si erano incontrati per la prima volta davanti a un portone di questo palazzo. Centinaia di risparmiatori avevano perso tutto nel fallimento della Cassa Marittima. Il Fascicolo 108 era stato chiuso senza condanne: l’allegato decisivo era scomparso alla vigilia dell’udienza. Mara ricordava la donna con il libretto di risparmio tra le mani. Elias ricordava soprattutto la propria firma sul rapporto che non aveva portato a nulla."
   ],
   "hints": {
     "mara": {
       "phase1": [
         {
-          "id": "m_p1",
-          "printedPage": 100,
-          "topic": "I quattro piani del Palazzo",
-          "clues": "M1–M4",
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Le carte che si citano",
+          "printedPage": 120,
+          "clues": "M1, M2, M3",
           "levels": [
-            "Parti dal piano fisso indicato in M2 per Paola Greco, poi ricostruisci la sequenza verticale degli altri tre uffici usando M1 e M3.",
-            "Paola è al Piano 1 (M2). Da M1 e M3 ottieni l'ordine verso l'alto Alberto → Livia → Sandro, pienamente compatibile con M4 (Alberto non occupa né il primo né l'ultimo piano).",
-            "Piano 1 = Paola Greco; Piano 2 = Alberto Melli; Piano 3 = Livia Valenti; Piano 4 = Sandro Neri."
+            "Parti soltanto da P, non da tutte le lettere. Una freccia può essere seguita solo nel verso indicato.",
+            "Unisci le frecce di Elias alle tue. P conduce a L; da L partono due rami. Segui ciascuno fino a un allegato.",
+            "P conduce a L, poi M o N. Attraverso M raggiungi A, attraverso N raggiungi C. Chiedi a Elias quale dei due è raggiungibile anche da V."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "m_p2",
-          "printedPage": 102,
-          "topic": "Gli allegati del Fascicolo 108",
-          "clues": "M5–M7",
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "La regola cancellata",
+          "printedPage": 122,
+          "clues": "M4, M5, M6, M7",
           "levels": [
-            "Incrocia i quattro vincoli di M7 per associare ciascuna coppia di firme a uno dei quattro atti (MANDATO, VERBALE, PERIZIA, DECRETO).",
-            "Per i punti 1 e 3, Sandro firma solo MANDATO e DECRETO, mentre Livia firma solo MANDATO e PERIZIA: l'unico atto che entrambi firmano (Allegato 1) deve essere il MANDATO. Ricava gli altri per esclusione con i punti 2 e 4.",
-            "Allegato 1 (Livia + Sandro) = MANDATO; Allegato 2 (Paola + Alberto) = VERBALE; Allegato 3 (Livia + Alberto) = PERIZIA; Allegato 4 (Paola + Sandro) = DECRETO."
+            "Una regola va verificata su tutte le pratiche, anche quelle rifiutate. SÌ nella colonna R non significa automaticamente autorizzata.",
+            "La pratica 01 ha solo R. La 03 ha solo G. Confronta questi due casi con gli esiti autentici di Elias.",
+            "01 e 03 sono entrambe rifiutate: la regola I e la IV sono false. Chiedi l’esito di 02, che ha solo U: deve essere autorizzata."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "La piega dell’allegato",
+          "printedPage": 124,
+          "clues": "M8, M9, M10",
+          "levels": [
+            "Le pieghe dipendono dall’allegato, non dalla forma del simbolo. Usa la riga dell’allegato trovato nell’Indagine 1.",
+            "Per C piega sinistra sopra destra. Ottieni due pile, dal basso: 3, 2 e 4, 1. La seconda piega porta la pila destra sopra la sinistra, ribaltandola.",
+            "La pila finale dal basso è 3, 2, 1, 4. In cima il pannello 4. Il triangolo appartiene a Livia e Paola. Chiedi i candidati B."
           ]
         }
       ]
@@ -40,27 +54,43 @@
     "elias": {
       "phase1": [
         {
-          "id": "e_p1",
-          "printedPage": 101,
-          "topic": "Il nastro del montacarichi",
-          "clues": "E1–E2",
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "La seconda fonte",
+          "printedPage": 121,
+          "clues": "E1, E2, E3",
           "levels": [
-            "Parti dal Piano 0 alle 21:00 e somma o sottrai in sequenza tutti i nove spostamenti (+2, +2, −3, −2, +2, +2, −4, +4, −3) annotando il piano dopo ogni mossa.",
-            "Le prime tre mosse portano a 0 → 2 → 4 → 1. Prosegui con le mosse successive per individuare le due discese al Piano −1 e annota da quale piano è partita ciascuna visita.",
-            "Sequenza delle fermate: 0 → 2 → 4 → 1 → −1 → 1 → 3 → −1 → 3 → 0. La prima visita al Piano −1 parte dal Piano 1 (e vi ritorna); la seconda parte dal Piano 3 (e vi ritorna)."
+            "La fonte V è indipendente da P. Non confondere i documenti intermedi con le quattro versioni A–D.",
+            "Da V vai a R. Cerca nel complesso delle due schede le due frecce che partono da R.",
+            "V–R–Q–B e V–R–T–C. Insieme a Mara ottieni C, con due percorsi senza intermedi in comune. U e W si citano senza una fonte."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "e_p2",
-          "printedPage": 103,
-          "topic": "La griglia del custode",
-          "clues": "E3–E4",
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Cinque decisioni autentiche",
+          "printedPage": 123,
+          "clues": "E4, E5",
           "levels": [
-            "Parti dalla casella con la stella M★ (Riga 1, Colonna 2) e spostati di una casella alla volta secondo i punti cardinali: N = Su, S = Giù, E = Destra, O = Sinistra.",
-            "Per la Parola 1 parti da M★ e segui E (A), S (N), E (D), S (A), O (T), O (O), arrivando alla O di Riga 3, Colonna 2. Da lì continua per la Parola 2 seguendo S, S, E, E, N.",
-            "Parola 1 = MANDATO; Parola 2 = FALSO. Il messaggio finale di Corrado è MANDATO FALSO."
+            "Prendi una regola alla volta. Se un esito previsto differisce dall’esito autentico, la regola non è quella giusta.",
+            "La pratica 02 ha solo U ed è autorizzata; elimina la II. Le pratiche 01 e 03 eliminano rispettivamente I e IV.",
+            "Resta III: R e G insieme, oppure U. Per il mandato R è presente, G e U no: non era autorizzato."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "La piega del mandato",
+          "printedPage": 125,
+          "clues": "E6, E7, E8, E9",
+          "levels": [
+            "La striscia B segue la regola autentica. Conta il pannello in cima, non quello che rimane fisicamente sul tavolo.",
+            "Per III piega destra sopra sinistra due volte. Dopo la prima piega le pile dal basso sono 1, 4 e 2, 3. La seconda ribalta la pila destra sulla sinistra.",
+            "La pila finale dal basso è 1, 4, 3, 2. In cima il pannello 2. La croce appartiene a Livia e Alberto. Livia è il solo nome comune."
           ]
         }
       ]

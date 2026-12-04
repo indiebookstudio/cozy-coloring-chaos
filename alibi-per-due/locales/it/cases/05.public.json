@@ -1,38 +1,52 @@
 {
   "caseId": "05",
-  "title": "La linea occupata",
-  "setting": "Grand Hotel Aurora",
+  "title": "Le parole rimaste",
+  "setting": "Grand Hotel Aurora · Una notte di neve",
   "sceneAssetId": "case_05_scene",
-  "printedQrPage": 55,
   "introParagraphs": [
-    "In pieno gennaio l'editrice Beatrice Morel aveva affittato l'intero Grand Hotel Aurora, chiuso al pubblico, per riunire quattro persone legate al successo di «Lettere dall'inverno», il romanzo pubblicato dieci anni prima sotto lo pseudonimo di «A. Verner».",
-    "Alle 23:00 precise il portiere Carlo, seduto al centralino proprio sotto la Suite 304, ha udito una colluttazione e un tonfo sul soffitto. Salito al terzo piano, ha trovato Beatrice morta sul tappeto, colpita alla testa con la lampada di bronzo, mentre nel caminetto fumava ancora la cenere di una lettera."
+    "In inverno il Grand Hotel Aurora chiudeva le persiane sul lago. Quella sera di gennaio, invece, erano accese quattro camere e una suite. Beatrice Morel aveva affittato l’albergo per un incontro che non voleva tenere in città, lontano dai giornalisti e dai salotti letterari. Dieci anni prima le Edizioni Morel avevano pubblicato Lettere dall’inverno, un romanzo firmato A. Verner. Raccontava di una madre che attraversava un confine durante la guerra, con una valigia troppo piccola per la vita che stava lasciando. Era diventato il libro più venduto della casa editrice. Nessuno, fuori da una cerchia ristrettissima, aveva mai conosciuto l’autore."
   ],
   "hints": {
     "mara": {
       "phase1": [
         {
-          "id": "m_p1",
-          "printedPage": 50,
-          "topic": "Le quattro camere",
-          "clues": "M1–M4",
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "La dedica a pezzi",
+          "printedPage": 60,
+          "clues": "M1, M4, M2, M3",
           "levels": [
-            "Separa subito gli ospiti dei piani inferiori (102 al 1° piano, 204 al 2° piano) da quelli del terzo piano (301 e 305) usando M1, poi assegna ciascuna stanza con M2 e M3.",
-            "Da M1 Greta ed Elena alloggiano sotto il terzo piano; per M2 Elena riceve il vassoio del tè al secondo piano (204), quindi Greta è alla 102. Al terzo piano, Felix rifiuta la 301 davanti alle scale rumorose (M3).",
-            "Camera 102 = Greta Soren; Camera 204 = Elena Vance; Camera 301 = Martin Krell (confermato da M4); Camera 305 = Felix Bauer."
+            "Non ordinare le strisce in base alle lettere A–F: sono etichette del repertorio. Cerca parole sovrapposte. Il frammento A lega due oggetti in modo che nessun altro lascito possa inserirsi fra loro.",
+            "Quaderno e chiave costituiscono un solo blocco Q–C. Le fotografie F e il medaglione M sono gli altri due blocchi. Disponi i tre blocchi in tutti gli ordini: QCFM, QCMF, FQCM, FMQC, MQCF, MFQC.",
+            "Il nome segue sempre i quattro oggetti, e la chiusura è NON LASCIARE CHE LO VENDANO. Chiedi a Elias i due vincoli: la sola successione compatibile è Q–C–F–M. Ricopia tutte e cinque le frasi con TI LASCIO ripetuto."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "m_p2",
-          "printedPage": 52,
-          "topic": "Le quattro lingue",
-          "clues": "M5–M7",
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "Chi aveva diritto al denaro?",
+          "printedPage": 62,
+          "clues": "M5, M8, M6, M7",
           "levels": [
-            "Applica la regola di simmetria di M7: ogni ospite conosce esattamente DUE lingue e ogni lingua è conosciuta esattamente da DUE ospiti. Inserisci prima i dati diretti di Greta (1) e di Felix (2).",
-            "Greta conosce Francese e Svedese. Felix non conosce Francese né Polacco, quindi conosce per forza Tedesco e Svedese. Con Greta e Felix, lo Svedese ha già raggiunto 2 persone: né Martin né Elena possono conoscerlo.",
-            "Martin non conosce il Tedesco (3) né lo Svedese → Francese e Polacco. Elena non conosce il Francese (4) né lo Svedese → Tedesco e Polacco."
+            "Non basta che due documenti portino lo stesso titolo: per la cessione servono le due firme sullo stesso originale. Non confondere una firma per procura con la firma personale di Irena.",
+            "Incrocia i numeri: la cessione n. 41 ha soltanto la firma di Irena, la n. 42 solo quella di Beatrice. Il mandato 17 è scaduto alla morte. Confronta le date delle designazioni con il 12 marzo e controlla la firma della revoca.",
+            "La designazione 23 è valida; la 29 è tardiva e la revoca 31 non reca la firma dell’autrice. Rimane in vigore la destinazione alla figlia. Formula: DIRITTI ALLA FIGLIA."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "La carta e la macchina",
+          "printedPage": 64,
+          "clues": "M9, M12, M10, M11",
+          "levels": [
+            "Prima scambiate i rilievi. Il testo è un’unica sequenza, formula seguita da dedica. Nessuna riga vuota; in ciascuna riga entra il massimo numero possibile di parole intere. La prima riga del modulo da 17 termina con ALLA.",
+            "Non occorre trascrivere ogni cella: segna il punto in cui la prossima parola non entra. Sul modulo da 17, la riga 3 finisce con TI ma la 5 con LE. Sul modulo da 21, la riga 3 finisce con CHIAVE e la 5 con LASCIO.",
+            "Né Elena né Greta soddisfano i due rilievi (riga 3 TI, riga 5 IL). Chiedi a Elias le sue due ricostruzioni: il colpevole è il proprietario dell’unico modulo che soddisfa entrambe le prove."
           ]
         }
       ]
@@ -40,27 +54,43 @@
     "elias": {
       "phase1": [
         {
-          "id": "e_p1",
-          "printedPage": 51,
-          "topic": "Il centralino a spine",
-          "clues": "E1–E2",
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "La memoria di Irena",
+          "printedPage": 61,
+          "clues": "E1, E4, E2, E3",
           "levels": [
-            "Segui cronologicamente l'inserimento e la chiusura di ciascuno dei quattro cavi (A, B, C, D) dalle 22:45 fino alle 23:00 esatte.",
-            "Il Cavo A (301 ↔ 304) chiude alle 22:52; il Cavo C (204 ↔ 305) chiude alle 22:57. Verifica quali cavi restano collegati alle 23:00 e su quali Carlo conferma voci vive.",
-            "Alle 23:00 sono attivi con voce confermata solo il Cavo B (Camera 102) e il Cavo D (Camera 301). Le camere SENZA alibi alle 23:00 sono 204 e 305."
+            "Identifica le «cose» descritte senza nome: ciò che apre una porta è la chiave; ciò che mostra i visi della famiglia sono le fotografie. E1 stabilisce il loro ordine.",
+            "E2 dice che le fotografie non possono essere l’ultimo oggetto prima del nome. Chiedi a Mara la coppia inseparabile. Dopo aver trattato quaderno e chiave come blocco, ricava quale oggetto resta dopo le fotografie.",
+            "L’unico ordine è quaderno, chiave, fotografie, medaglione; poi nome e frase finale. Irena Vance è A. Verner. La trascrizione deve conservare ogni TI LASCIO."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "e_p2",
-          "printedPage": 53,
-          "topic": "Il cifrario del romanzo",
-          "clues": "E3–E4",
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Il registro delle disposizioni",
+          "printedPage": 63,
+          "clues": "E5, E8, E6, E7",
           "levels": [
-            "In ogni coppia «riga-parola», il primo numero indica la riga dell'esergo (1–5) e il secondo indica la posizione della parola in quella riga da sinistra a destra; prendi la prima lettera di quella parola.",
-            "Per la Parola 1: 1-4 = dorme (D), 1-5 = il (I), 1-7 = antico (A), 2-6 = rive (R), 5-3 = il (I), 2-4 = oggi (O). Per la Parola 2 inizia da 4-2 = parola (P) e 4-1 = Ogni (O).",
-            "Parola 1 = DIARIO; Parola 2 = POLACCO («DIARIO POLACCO»)."
+            "I titoli nel registro non bastano a rendere validi gli atti. Chiedi a Mara le firme, la data della morte e l’ordine in cui il contratto impone di esaminare le disposizioni.",
+            "La cessione manca di un originale con entrambe le firme, il mandato cessa al decesso. Il deposito 29 è del 18 marzo, successivo al decesso. La revoca 31 fu depositata prima, ma è priva della firma personale necessaria.",
+            "La 23 resta valida, quindi DIRITTI ALLA FIGLIA è la formula da usare. Il conto transitorio fu alimentato dopo il decesso con il mandato ormai cessato. Felix e Greta erano abilitati: il dato contabile non dimostra chi ha commesso l’omicidio."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "La prova del margine",
+          "printedPage": 65,
+          "clues": "E9, E12, E10, E11, F1, F4",
+          "levels": [
+            "Fatti dare il rilievo di Mara e il testo completo. Non usare il 26 o il 22 come numero di parole: sono i posti per lettere e spazi. La parola successiva deve entrare per intero, con lo spazio che la precede.",
+            "Nel modulo da 26 la riga 3 finisce con LASCIO e la riga 5 con IL. Nel modulo da 22 la riga 3 finisce con TI e la riga 5 con IL. Entrambi sono compatibili con il tuo frammento, ma solo uno con quello di Mara.",
+            "Solo la scheda da 22 posti, quella di Felix, ha entrambe le terminazioni. I fatti F1–F4 escludono scambi e attribuiscono la scheda strappata alla persona presente alla colluttazione."
           ]
         }
       ]

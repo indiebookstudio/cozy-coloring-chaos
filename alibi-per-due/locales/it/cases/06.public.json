@@ -1,38 +1,52 @@
 {
   "caseId": "06",
-  "title": "Il cielo di vetro",
-  "setting": "Osservatorio di Monte Alto",
+  "title": "La luce rubata",
+  "setting": "Osservatorio di Monte Alto · Una notte d’autunno",
   "sceneAssetId": "case_06_scene",
-  "printedQrPage": 65,
   "introParagraphs": [
-    "L'Osservatorio di Monte Alto rischiava la chiusura ministeriale per mancanza di risultati, ma il 14 ottobre la scoperta della «Cometa Solis-4» sulla Lastra #407 lo aveva rilanciato assicurando un finanziamento decennale. Questa sera la direttrice Vera Solis aveva trattenuto quattro persone per l'ultima verifica tecnica.",
-    "Alle 00:38 la sirena d'emergenza della Cupola Principale ha squarciato la notte: salito dal generatore, il guardiano Pietro ha trovato Vera Solis morta ai piedi della scala a chiocciola di ferro e la Lastra originale #407 ridotta in frantumi sulla scrivania."
+    "La montagna scompariva già al tramonto. Dalla strada non si vedeva più l’osservatorio, soltanto il cerchio della cupola contro un cielo di nuvole. Vera Solis dirigeva Monte Alto da ventidue anni. Il Ministero aveva annunciato che avrebbe chiuso la struttura, a meno che la commissione non convalidasse una scoperta originale di grande interesse. Il 14 ottobre l’osservatorio aveva annunciato un piccolo corpo celeste in movimento, battezzato provvisoriamente Solis-4. I giornali lo chiamavano già una cometa. La direttrice aveva però chiesto di sospendere il decreto di finanziamento. Da un archivio di osservazioni indipendenti era emersa una pista che poteva cambiare il nome di chi aveva scoperto per primo quell’oggetto. La stessa commissione avrebbe riesaminato il rapporto scientifico e le spese dell’istituto."
   ],
   "hints": {
     "mara": {
       "phase1": [
         {
-          "id": "m_p1",
-          "printedPage": 60,
-          "topic": "Le quattro stanze di lavoro",
-          "clues": "M1–M4",
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Un cielo che si sposta",
+          "printedPage": 72,
+          "clues": "M1, M2",
           "levels": [
-            "Parti dal dato diretto di M1 su Camilla. Poi utilizza M2 per dividere le due stanze fotografiche assegnate ai due uomini.",
-            "Camilla era assegnata alla Biblioteca (M1). Dario e Oskar erano assegnati a Camera Oscura e Archivio Ottico (M2): per M3 Dario soffre d'asma ed evita i vapori acidi della Camera Oscura, lasciando un'unica stanza libera per Miriam (M4).",
-            "Biblioteca = Camilla Dori; Ufficio Calcoli = Miriam Lantz; Camera Oscura = Oskar Holm; Archivio Ottico = Dario Ferri."
+            "Confronta le coordinate delle due stelle fisse a e b. Che cosa cambia allo stesso modo in entrambe? Non confrontare ancora le tracce con la terza lastra.",
+            "Le stelle si spostano di +2 in x e −1 in y. Sottrai quindi 2 alle x della lastra 2 e aggiungi 1 alle y. Q torna nella posizione iniziale; R non si è mai mosso sul vetro.",
+            "P passa da (3; 3) a (4; 4) nel riferimento della lastra 1. S passa da (5; 5) a (6; 6). Entrambe sono ancora possibili: comunica a Elias le coordinate per verificare la terza esposizione."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "m_p2",
-          "printedPage": 62,
-          "topic": "Le quattro lastre d'archivio",
-          "clues": "M5–M7",
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "Il colore della luce",
+          "printedPage": 74,
+          "clues": "M4, M6, M5",
           "levels": [
-            "Incrocia i vincoli delle colonne (punti 1 e 2 di M7) con quelli delle righe (punti 3 e 4) per trovare la coordinata di ciascuna lastra.",
-            "V-11 e V-13 (firmate da Miriam) appartengono alla Colonna B; V-12 e V-14 (firmate da Camilla) appartengono alla Colonna E. V-11 e V-12 sono alla Riga 2, mentre V-13 e V-14 sono alla Riga 5.",
-            "V-11 = B2 (Oskar + Miriam); V-12 = E2 (Dario + Camilla); V-13 = B5 (Dario + Miriam); V-14 = E5 (Oskar + Camilla)."
+            "Non confrontare direttamente i valori di densità delle diverse lastre. Devi confrontare il corpo con le stelle nella sua stessa banda.",
+            "Per il blu ordina le stelle B, A, D, C; per il rosso C, B, A, D. Cerca poi le due stelle fra cui cade il valore del corpo in ogni banda.",
+            "Blu: A–D (25 < 37 < 48). Rosso: A–D (36 < 50 < 60). Comunica a Elias gli ordini completi delle stelle, i due intervalli e la posizione (2; 2)."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "La tacca sullo schermo",
+          "printedPage": 76,
+          "clues": "M7, M9, M8",
+          "levels": [
+            "Non cercare il varco più vicino alla tacca. Il centro dell’ombra, il centro della guida e la sorgente luminosa appartengono alla stessa retta.",
+            "Parti dalla lanterna L, ottenuta dal plico A, e con un righello raggiungi la tacca 8 sullo schermo.",
+            "La retta passa per le guide di Dario (2; 2) e Miriam (4; 4). Non puoi scegliere tra loro senza la distanza ricavata da Elias."
           ]
         }
       ]
@@ -40,27 +54,43 @@
     "elias": {
       "phase1": [
         {
-          "id": "e_p1",
-          "printedPage": 61,
-          "topic": "Il carico del generatore",
-          "clues": "E1–E2",
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "La terza lastra",
+          "printedPage": 73,
+          "clues": "E1, E2",
           "levels": [
-            "Dal consumo totale registrato alle 00:38 (1.170 W), sottrai prima i 500 W fissi della Cupola Principale (400 W) e della sirena (100 W).",
-            "Restano 670 W per le stanze del piano inferiore. Cerca fra le potenze disponibili (550 W, 250 W, 120 W, 50 W) l'unica somma uguale a 670 W e verifica quali apparecchi richiedono pressione manuale continua.",
-            "550 W (Biblioteca, pedale) + 120 W (Ufficio Calcoli, tasto) = 670 W. Le due stanze SPENTE (senza alibi elettrico) sono Camera Oscura e Archivio Ottico."
+            "La terza lastra non ha la stessa origine delle altre. Usa la prima come riferimento, non la seconda.",
+            "Rispetto alla prima lastra, a e b sulla terza si sono spostate di (−1; +2). Aggiungi 1 alla x e sottrai 2 alla y di ciascuna traccia.",
+            "P diventa (5; 5), coerente con (3; 3), (4; 4). S diventa (9; 1), incoerente con (5; 5), (6; 6). P si muove di (+1; +1) per intervallo; un intervallo prima della lastra 1 era in (2; 2)."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "e_p2",
-          "printedPage": 63,
-          "topic": "Il comparatore a lastre",
-          "clues": "E3–E4",
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Prima dell’annuncio",
+          "printedPage": 75,
+          "clues": "E4, E5",
           "levels": [
-            "Cancella nella griglia 6×6 gli otto punti del catalogo indicati in E3 (A1, A5, B6, C3, D1, D5, E6, F3) per individuare il nono punto rimasto sulla Lastra #407.",
-            "Il punto rimasto sulla #407 è in E2. Ricorda però E4: la stampa a contatto faccia a faccia specchia le colonne (A ↔ F, B ↔ E, C ↔ D) lasciando invariata la riga.",
-            "Sulla Lastra #407 la presunta cometa è in E2; specchiando la colonna (E ↔ B), la stella sulla vecchia lastra donatrice si trova in B2 (non E2!)."
+            "Prima elimina il plico con la posizione sbagliata. Per gli altri non guardare la densità isolata: identifica l’intervallo tra le stelle.",
+            "Per A e C, X è blu e Y è rosso; per B e D è il contrario. B ha il giusto intervallo blu, ma nel rosso è B–A. C ha il giusto intervallo rosso ma nel blu è B–A.",
+            "Solo A soddisfa posizione (2; 2), blu A–D e rosso A–D. È la segnalazione di Ada Neri. La lanterna è L e il portatelai è alto 2 dm."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "Quanto è grande un’ombra?",
+          "printedPage": 77,
+          "clues": "E7, E10, E8, E9, F3",
+          "levels": [
+            "La misura 4 dm è l’altezza dell’ombra, non quella del telaio. Recupera l’altezza reale dal plico scelto.",
+            "Il telaio è alto 2 dm e l’ombra 4 dm. Applica la proporzione: 4 = 2 × 8 ÷ distanza. Oppure: un raddoppio dell’altezza indica metà della distanza dello schermo.",
+            "La distanza è 4 unità. Sono compatibili Miriam e Camilla. Incrocia con i due nomi di Mara: resta Miriam. Controlla F1–F3 e la ricevuta di consegna E10 per motivare l’accusa."
           ]
         }
       ]

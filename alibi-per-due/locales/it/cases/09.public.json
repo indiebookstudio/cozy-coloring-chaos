@@ -1,38 +1,52 @@
 {
   "caseId": "09",
-  "title": "L'ultimo rintocco",
-  "setting": "Orologeria Krenn",
+  "title": "Il nome sulle ruote",
+  "setting": "Orologeria Krenn · La notte prima della firma",
   "sceneAssetId": "case_09_scene",
-  "printedQrPage": 95,
   "introParagraphs": [
-    "Sulla piazza del campanile, il Laboratorio Krenn scandiva il tempo della città da quarant'anni. Stasera Anselm Krenn aveva convocato nel suo studio quattro persone legate al futuro dell'officina, annunciando che dopo cena avrebbe chiuso i conti con un tradimento appena scoperto.",
-    "Alle 21:15 il giovane apprendista Filippo ha trovato Krenn morto alla scrivania, strangolato alle spalle con la sottile catenella d'ottone di una pendola, mentre sul banco l'arresto magnetico aveva fermato di colpo tutti e quattro gli orologi sperimentali."
+    "La piazza del campanile era deserta. Dietro la vetrina dell’orologeria Krenn, quaranta anni di lavoro ticchettavano ancora. Anselm Krenn aveva costruito la propria fama sul Calibro K-9, un movimento sottile come nessun altro. Nei cataloghi figurava un solo nome. Nessuno ricordava Franz Zeller, che aveva lavorato al primo prototipo."
   ],
   "hints": {
     "mara": {
       "phase1": [
         {
-          "id": "m_p1",
-          "printedPage": 90,
-          "topic": "I tre rintocchi",
-          "clues": "M1–M4",
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Le ruote che si rispondono",
+          "printedPage": 108,
+          "clues": "M1, M2, M3",
           "levels": [
-            "Usa M1–M4 per compilare tutte e tre le colonne degli alibi (20:00, 20:30 e 21:00) prima di confrontarti con Elias.",
-            "Segna in quali rintocchi ciascun sospettato dispone di un testimone esterno confermato (Davide alle 20:00; Irene alle 20:30 e 21:00; Hugo alle 20:00 e 21:00; Marta alle 20:30). Quando Elias ti comunicherà l'ora reale del delitto, individua i due sospettati privi di alibi in quella colonna.",
-            "Alle 20:00 hanno un alibi Davide e Hugo (restano Irene e Marta). Alle 20:30 hanno un alibi Irene e Marta (restano Davide e Hugo). Alle 21:00 hanno un alibi Irene e Hugo (restano Davide Orsi e Marta Zeller)."
+            "Considera il rapporto fra denti delle ruote che si toccano. Le due ruote sullo stesso asse non cambiano la velocità.",
+            "Moltiplica 4 per a/b e poi per c/d. La ruota folle non modifica il risultato numerico.",
+            "A e C producono 8 giri; B e D ne producono 6. Comunica A e C a Elias."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "m_p2",
-          "printedPage": 92,
-          "topic": "Le quattro cassette del caveau",
-          "clues": "M5–M7",
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "Il motivo di Franz",
+          "printedPage": 110,
+          "clues": "M4, M5, M6",
           "levels": [
-            "Confronta la prima e l'ultima nota di ciascuna melodia (α, β, γ, δ) utilizzando i vincoli 1–4 di M7.",
-            "Le cassette di Hugo (I e IV) iniziano con LA (α o δ). Le cassette di Davide (I e III) terminano con DO o MI (α o γ). La Cassetta I è firmata da entrambi: individua l'unica melodia che soddisfa entrambe le condizioni.",
-            "Cassetta I = α (LA–FA–RE–MI–SOL–DO); Cassetta II = β (MI–SOL–DO–LA–FA–RE); Cassetta III = γ (DO–RE–FA–LA–SOL–MI); Cassetta IV = δ (LA–SOL–MI–DO–FA–RE)."
+            "Le note possono essere tutte più alte o più basse. Guarda quanto sale o scende il suono.",
+            "Sottrai ogni nota dalla successiva: il primo salto vale +2. Mantieni i segni.",
+            "Gli intervalli sono +2, −1, +2, −3. I e III li rispettano. Chiedi a Elias il ritmo."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "La guida superiore",
+          "printedPage": 112,
+          "clues": "M7, F4, M8, M9",
+          "levels": [
+            "Il movimento C richiede due fori S. Cerca le posizioni nella tabella M8.",
+            "I fori S sono 3 e 6. Per ciascun estrattore sottrai al 3 la posizione del suo primo dente S; controlla anche il secondo.",
+            "Gli spostamenti S sono Davide 2, Marta 1, Irene 2, Hugo 1. Non scegliere prima del confronto con Elias."
           ]
         }
       ]
@@ -40,27 +54,43 @@
     "elias": {
       "phase1": [
         {
-          "id": "e_p1",
-          "printedPage": 91,
-          "topic": "I quattro orologi sfasati",
-          "clues": "E1–E2",
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Il verso delle ruote",
+          "printedPage": 109,
+          "clues": "E1, E2, E3",
           "levels": [
-            "Partendo dalle 18:00, calcola per ciascun orologio (A, B, C, D) l'ora teorica alle 20:00 (+2 h), alle 20:30 (+2,5 h) e alle 21:00 (+3 h) usando il relativo scarto orario.",
-            "Confronta i risultati con l'ORA FERMA (A 21:12, B 20:42, C 20:04, D 20:48). Verifica quale rintocco è confermato esattamente da tre orologi su quattro e quale orologio segna invece l'orario di un rintocco diverso.",
-            "Alle 21:00 (3 ore): A (+12 min) = 21:12, B (−18 min) = 20:42, D (−12 min) = 20:48: tre orologi confermano le 21:00 reali. L'orologio C (+2 min/h) dovrebbe segnare 21:06 ma è fermo sulle 20:04: è stato spostato per simulare le 20:00."
+            "Un asse comune non inverte il verso. Conta solo i contatti fra ruote diverse.",
+            "Nei movimenti A e D la ruota folle aggiunge un contatto. B e C hanno due contatti.",
+            "B e C mantengono il verso. Con il risultato di Mara rimane C."
           ]
         }
       ],
       "phase2": [
         {
-          "id": "e_p2",
-          "printedPage": 93,
-          "topic": "Il rullo del carillon",
-          "clues": "E3–E4",
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Il ritmo inciso nel metallo",
+          "printedPage": 111,
+          "clues": "E4, E5, E6",
           "levels": [
-            "Non iniziare a leggere dalla Posizione 1: cerca prima la tacca ★ indicata dalle istruzioni di E4.",
-            "La tacca ★ si trova alla Posizione 4 (LA). Poiché il cilindro è circolare, dopo la Posizione 6 si prosegue dalla Posizione 1 nell'ordine 4 → 5 → 6 → 1 → 2 → 3.",
-            "Pos. 4 = LA, Pos. 5 = FA, Pos. 6 = RE, Pos. 1 = MI, Pos. 2 = SOL, Pos. 3 = DO → Melodia LA–FA–RE–MI–SOL–DO."
+            "Le righe indicano altezza; le colonne indicano il momento dell’attacco. Non confonderle.",
+            "Le distanze originali sono 1, 2, 1, 2. Ogni cilindro può moltiplicarle tutte per lo stesso fattore.",
+            "II ha distanze 1, 2, 1, 2; III ha 2, 4, 2, 4. Entrambi hanno il ritmo corretto. Con Mara resta III."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "La guida inferiore",
+          "printedPage": 113,
+          "clues": "E7, E8, E9, E10, F1, F4",
+          "levels": [
+            "Il cilindro III dà i due fori I. Usa le posizioni I degli estrattori di Mara.",
+            "I fori I sono 6 e 8. Gli spostamenti I sono Davide 3, Marta 0, Irene 2, Hugo 3.",
+            "Solo Irene ha lo stesso spostamento S e I: 2. I quattro denti si trovano a S 3 e 6, I 6 e 8."
           ]
         }
       ]
