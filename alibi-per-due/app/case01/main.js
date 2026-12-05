@@ -11,7 +11,7 @@ import {
 const BASE_PATH = '/alibi-per-due';
 const LOCALE = 'it';
 const CASE_ID = '01';
-const ASSET_V = '2.4';
+const ASSET_V = '2.5';
 
 const VIEWS = {
   MENU: 'menu',
@@ -508,7 +508,7 @@ async function boot() {
       renderEvidenceFigure({
         asset: assets.case_01_paperweight,
         alt: 'Fermacarte di bronzo dello studio del Teatro del Porto',
-        caption: 'Reperto dello studio: il fermacarte di bronzo usato durante la colluttazione delle 21:16.'
+        caption: 'Il fermacarte di bronzo trovato accanto a Voss dopo il colpo delle 21:16.'
       }),
       renderScrollTable({
         id: 'three-investigations',
@@ -529,8 +529,8 @@ async function boot() {
       el('p', { className: 'c01-prose', text: p2.intro }),
       renderEvidenceFigure({
         asset: assets.case_01_recorder,
-        alt: 'Registratore a bobine sullo studio del Teatro del Porto',
-        caption: 'Il registratore a bobine rimasto acceso nello studio: inizio registrazione alle 20:57:20.'
+        alt: 'Registratore a bobine sulla scrivania dello studio',
+        caption: 'Il nastro del registratore trovato nello studio parte alle 20:57:20.'
       }),
       renderRingsDiagram({
         rings: solutionData.timeline.rings,
@@ -684,8 +684,8 @@ async function boot() {
       el('p', { className: 'c01-prose', text: p6.intro }),
       renderEvidenceFigure({
         asset: assets.case_01_folders,
-        alt: 'Quattro cartelline chiuse identiche senza scritte sul tavolo',
-        caption: 'All’esterno le quattro cartelline sono identiche; il numero interno (12, 14, 17, 19) distingue possessore iniziale, al colpo (21:16) e al sequestro.'
+        alt: 'Quattro cartelline identiche, chiuse e senza scritte',
+        caption: 'Le quattro cartelline sono identiche all’esterno. Il numero interno permette di seguirne gli scambi fino al sequestro.'
       }),
       renderScrollTable({
         id: 'custody',
