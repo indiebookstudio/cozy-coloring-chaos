@@ -35,16 +35,16 @@
     "solution": {
       "badge": "Fascicolo riservato",
       "title": "Soluzione ed epilogo",
-      "subtitle": "Da aprire dopo aver completato il verbale di accusa."
+      "subtitle": "Rivela il verdetto, le prove e il finale. Apri dopo aver compilato il verbale."
     }
   },
   "hints": {
     "maraSectionTitle": "Aiuti per Mara",
     "maraSectionSubtitle": "Pagine pari",
-    "maraInstructions": "Se vi bloccate, apri un aiuto alla volta e confrontati a voce con chi gioca con te.",
+    "maraInstructions": "Se ti blocchi, apri un aiuto alla volta e confrontati a voce con chi gioca con te.",
     "eliasSectionTitle": "Aiuti per Elias",
     "eliasSectionSubtitle": "Pagine dispari",
-    "eliasInstructions": "Se vi bloccate, apri un aiuto alla volta e confrontati a voce con chi gioca con te.",
+    "eliasInstructions": "Se ti blocchi, apri un aiuto alla volta e confrontati a voce con chi gioca con te.",
     "phase1Title": "Indagine 1",
     "phase2Title": "Indagine 2",
     "showHint": "Mostra aiuto",
@@ -85,7 +85,11 @@
       "eliasHeader": "Indagine di Elias",
       "intersectionHeader": "Incrocio decisivo",
       "excludedHeader": "Sospettati esclusi"
-    }
+    },
+    "decisiveClueLabel": "Indizio decisivo",
+    "deductionLabel": "Come ci si arriva",
+    "closeLabel": "Chiudi la soluzione",
+    "loadError": "Impossibile aprire la soluzione. Controlla la connessione e premi di nuovo il pulsante."
   },
   "epilogue": {
     "badge": "Epilogo",

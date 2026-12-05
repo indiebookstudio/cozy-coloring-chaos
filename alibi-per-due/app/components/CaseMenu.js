@@ -1,7 +1,7 @@
 import { el } from '../i18n.js';
 import { renderActionButton } from './InvestigatorCard.js';
 
-export function renderCaseMenu({ t, casePublic, assets, onSelectMara, onSelectElias, onSelectSolution }) {
+export function renderCaseMenu({ t, casePublic, assets, onSelectMara, onSelectElias, onSelectSolution, solutionDisclosure }) {
   const sceneAsset = assets[casePublic.sceneAssetId];
   const maraAsset = assets.mara_portrait;
   const eliasAsset = assets.elias_portrait;
@@ -58,7 +58,7 @@ export function renderCaseMenu({ t, casePublic, assets, onSelectMara, onSelectEl
         portraitAlt: t('alt.eliasPortrait'),
         onClick: onSelectElias
       }),
-      renderActionButton({
+      solutionDisclosure ?? renderActionButton({
         badge: t('menu.solution.badge'),
         title: t('menu.solution.title'),
         subtitle: t('menu.solution.subtitle'),

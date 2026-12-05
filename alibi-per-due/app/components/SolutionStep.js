@@ -16,6 +16,17 @@ function renderSolutionBlock(block, sectionTitle) {
   ]);
 }
 
+export function renderSolutionSteps(steps, heading = 'h2', subheading = 'h3') {
+  return steps.map(({ title, clues, sections }) => el('section', { className: 'ivory-sheet' }, [
+    el(heading, { className: 'solution-heading', text: title }),
+    clues && el('p', { className: 'solution-clues', text: clues }),
+    ...sections.map((section) => el('section', { className: 'solution-subsection' }, [
+      el(subheading, { text: section.title }),
+      ...section.blocks.map((block) => renderSolutionBlock(block, section.title))
+    ]))
+  ]));
+}
+
 export function renderSolutionView({
   t,
   casePublic,
@@ -40,14 +51,7 @@ export function renderSolutionView({
     return el('main', {}, [
       renderBackToMenuBar(t, onBackToMenu),
       renderCulpritCard({ t, culprit, asset: portrait, heading: t('solution.culpritTag') }),
-      ...steps.map(({ title, clues, sections }) => el('section', { className: 'ivory-sheet' }, [
-        el('h2', { className: 'solution-heading', text: title }),
-        clues && el('p', { className: 'solution-clues', text: clues }),
-        ...sections.map((section) => el('section', { className: 'solution-subsection' }, [
-          el('h3', { text: section.title }),
-          ...section.blocks.map((block) => renderSolutionBlock(block, section.title))
-        ]))
-      ])),
+      ...renderSolutionSteps(steps),
       sectionF,
       renderBackToMenuBar(t, onBackToMenu)
     ]);

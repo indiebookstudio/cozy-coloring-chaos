@@ -94,7 +94,10 @@ function loadOrCreateRoutes() {
 }
 
 function renderEntryHtml({ locale, caseId, loadingLabel, noscriptLabel }) {
-  const assetVersion = locale === 'it' ? '5' : ASSET_VERSION;
+  const assetVersion = locale === 'it' ? '6' : ASSET_VERSION;
+  const proofStyles = locale === 'it' && caseId === '01'
+    ? '\n  <link rel="stylesheet" href="/alibi-per-due/styles/case01.css?v=6">'
+    : '';
   return `<!DOCTYPE html>
 <html lang="${locale}">
 <head>
@@ -110,7 +113,7 @@ function renderEntryHtml({ locale, caseId, loadingLabel, noscriptLabel }) {
   <link rel="icon" type="image/png" href="/assets/icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;700;800&family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;700;800&family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap" rel="stylesheet">${proofStyles}
   <link rel="stylesheet" href="/alibi-per-due/styles/alibi.css?v=${assetVersion}">
 </head>
 <body class="alibi-body" data-locale="${locale}" data-case="${caseId}">
@@ -152,8 +155,6 @@ function buildEntryShells(routes) {
     fs.mkdirSync(outDir, { recursive: true });
 
     for (const caseId of CASE_IDS) {
-      // The Italian opening case has a dedicated entry and renderer.
-      if (locale === 'it' && caseId === '01') continue;
       const htmlPath = path.join(outDir, `${caseId}.html`);
       const html = renderEntryHtml({ locale, caseId, loadingLabel, noscriptLabel });
       fs.writeFileSync(htmlPath, html, 'utf8');

@@ -1,0 +1,114 @@
+import { el } from '../i18n.js';
+import { renderActionButton } from './InvestigatorCard.js';
+import { renderSolutionSteps } from './SolutionStep.js?v=6';
+
+function renderVerdict(t, culprit, portrait) {
+  return el('section', { className: 'ivory-sheet verdict-card', 'aria-labelledby': 'verdict-name' }, [
+    el('div', { className: 'verdict-identity' }, [
+      el('img', {
+        src: portrait.path,
+        width: portrait.width,
+        height: portrait.height,
+        alt: t('alt.culpritPortraitTemplate', { name: culprit.name }),
+        decoding: 'async'
+      }),
+      el('div', {}, [
+        el('p', { className: 'section-kicker', text: t('solution.culpritTag') }),
+        el('h2', { id: 'verdict-name', tabindex: -1, text: culprit.name }),
+        el('p', { className: 'verdict-role', text: culprit.role })
+      ])
+    ]),
+    el('dl', { className: 'verdict-findings' }, [
+      el('dt', { text: t('solution.motiveLabel') }),
+      el('dd', { text: culprit.motive }),
+      el('dt', { text: t('solution.decisiveClueLabel') }),
+      el('dd', { text: culprit.decisiveClue })
+    ])
+  ]);
+}
+
+function renderEpilogue(t, epilogue, image) {
+  return el('article', { className: 'ivory-sheet', 'aria-labelledby': 'epilogue-heading' }, [
+    el('h2', { id: 'epilogue-heading', className: 'section-kicker', text: t('epilogue.badge') }),
+    el('h3', { className: 'epilogue-title', text: epilogue.title }),
+    epilogue.subtitle && el('p', { className: 'solution-prose', text: epilogue.subtitle }),
+    el('figure', { className: 'epilogue-image-wrap' }, [
+      el('img', {
+        src: image.path,
+        width: image.width,
+        height: image.height,
+        alt: epilogue.imageAlt || t('alt.epilogueImageTemplate', { title: epilogue.title }),
+        loading: 'lazy',
+        decoding: 'async'
+      })
+    ]),
+    el('div', { className: 'epilogue-prose' }, epilogue.paragraphs.map((text) => el('p', { text })))
+  ]);
+}
+
+export function renderSolutionDisclosure({ t, load }) {
+  const panel = el('div', { id: 'solution-panel', className: 'solution-panel', hidden: true });
+  const status = el('p', { className: 'solution-status', role: 'status', hidden: true });
+  const trigger = renderActionButton({
+    badge: t('menu.solution.badge'),
+    title: t('menu.solution.title'),
+    subtitle: t('menu.solution.subtitle'),
+    isSolution: true,
+    onClick: toggle
+  });
+  const title = trigger.querySelector('.action-title');
+  trigger.setAttribute('aria-controls', panel.id);
+  trigger.setAttribute('aria-expanded', 'false');
+
+  function close() {
+    panel.hidden = true;
+    panel.replaceChildren();
+    trigger.setAttribute('aria-expanded', 'false');
+    title.textContent = t('menu.solution.title');
+    trigger.focus({ preventScroll: true });
+    trigger.scrollIntoView({ block: 'start' });
+  }
+
+  async function toggle() {
+    if (!panel.hidden) {
+      close();
+      return;
+    }
+    if (trigger.getAttribute('aria-busy') === 'true') return;
+    trigger.setAttribute('aria-busy', 'true');
+    status.hidden = false;
+    status.textContent = t('ui.loadingSolution');
+    try {
+      const { assets, caseId, caseSecret, renderProof } = await load();
+      if (!trigger.isConnected) return;
+
+      const { culprit, epilogue, steps } = caseSecret;
+      const portrait = assets[culprit.assetId ?? `case_${caseId}_culprit`];
+      const verdict = renderVerdict(t, culprit, portrait);
+      panel.replaceChildren(
+        verdict,
+        el('section', { 'aria-labelledby': 'deduction-heading' }, [
+          el('h2', { id: 'deduction-heading', className: 'verdict-section-heading', text: t('solution.deductionLabel') }),
+          ...(renderProof ? renderProof() : renderSolutionSteps(steps, 'h3', 'h4'))
+        ]),
+        renderEpilogue(t, epilogue, assets[epilogue.assetId]),
+        el('button', { type: 'button', className: 'btn-primary-crimson', onClick: close }, t('solution.closeLabel'))
+      );
+      status.hidden = true;
+      status.textContent = '';
+      panel.hidden = false;
+      trigger.setAttribute('aria-expanded', 'true');
+      title.textContent = t('solution.closeLabel');
+      verdict.querySelector('#verdict-name').focus({ preventScroll: true });
+      trigger.scrollIntoView({ block: 'start' });
+    } catch (error) {
+      if (!trigger.isConnected) return;
+      console.error(error);
+      status.textContent = t('solution.loadError');
+    } finally {
+      trigger.removeAttribute('aria-busy');
+    }
+  }
+
+  return el('div', {}, [trigger, status, panel]);
+}

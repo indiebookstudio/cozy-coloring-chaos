@@ -1,14 +1,15 @@
 import { createTranslator, el } from './i18n.js';
 import { VIEWS, readCurrentView, navigateToView } from './router.js';
 import { renderMasthead, renderFooter } from './components/CaseNavigation.js';
-import { renderCaseMenu } from './components/CaseMenu.js?v=4';
+import { renderCaseMenu } from './components/CaseMenu.js?v=6';
+import { renderSolutionDisclosure } from './components/ItalianSolution.js?v=6';
 import { renderHintSection } from './components/HintSection.js?v=3';
 import { renderSpoilerWarning } from './components/SpoilerWarning.js';
 import { renderSolutionView } from './components/SolutionStep.js?v=5';
 import { renderEpilogueView } from './components/Epilogue.js?v=5';
 
 const BASE_PATH = '/alibi-per-due';
-const IT_VERSION = '5';
+const IT_VERSION = '6';
 
 async function fetchJson(url, signal) {
   const res = await fetch(url, { credentials: 'same-origin', signal });
@@ -58,6 +59,7 @@ async function boot() {
           assets: state.assets,
           onSelectMara: () => navigateToView(VIEWS.MARA, setView),
           onSelectElias: () => navigateToView(VIEWS.ELIAS, setView),
+          solutionDisclosure: isItalian ? renderSolutionDisclosure({ t, load: loadItalianSolution }) : null,
           onSelectSolution: () => {
             const target = state.solutionUnlocked ? VIEWS.SOLUTION : VIEWS.SPOILER_CHECK;
             navigateToView(target, setView);
@@ -130,6 +132,27 @@ async function boot() {
     render();
   }
 
+  function getCurrentView() {
+    const view = readCurrentView(state.solutionUnlocked);
+    return isItalian && view === VIEWS.SPOILER_CHECK ? VIEWS.MENU : view;
+  }
+
+  async function loadItalianSolution() {
+    const caseSecret = await fetchJson(`${BASE_PATH}/locales/${locale}/cases/${caseId}.secret.json?v=${version}`);
+    const model = { caseSecret, assets: state.assets, caseId };
+    if (caseId === '01') {
+      const [solutionData, { renderPaperweight, renderTheatreProof }] = await Promise.all([
+        fetchJson(`${BASE_PATH}/data/cases/${caseId}.solution.json?v=${version}`),
+        import('./case01/proof.js?v=6')
+      ]);
+      model.renderProof = () => [
+        el('div', { className: 'ivory-sheet' }, renderPaperweight(state.assets)),
+        ...renderTheatreProof({ parts: caseSecret.parts, solutionData, assets: state.assets })
+      ];
+    }
+    return model;
+  }
+
   async function revealSolution() {
     if (state.solutionUnlocked) {
       navigateToView(VIEWS.SOLUTION, setView);
@@ -185,9 +208,9 @@ async function boot() {
     // Set spoiler-free page title (never includes culprit!)
     document.title = `${common.bookTitle} · ${common.caseLabel} ${casePublic.caseId} — ${casePublic.title}`;
 
-    state.view = readCurrentView(state.solutionUnlocked);
+    state.view = getCurrentView();
     window.addEventListener('hashchange', () => {
-      const nextView = readCurrentView(state.solutionUnlocked);
+      const nextView = getCurrentView();
       if (nextView !== state.view) setView(nextView);
     });
 
