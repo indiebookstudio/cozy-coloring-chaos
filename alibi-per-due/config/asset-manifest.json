@@ -87,11 +87,11 @@
     "case_02_epilogue": {
       "caseId": "02",
       "role": "epilogue",
-      "sourceFile": "Caso_02_09.png",
+      "sourceFile": "case-02-epilogue.webp",
       "path": "/alibi-per-due/assets/shared/case-02-epilogue.webp",
       "width": 1400,
       "height": 467,
-      "bytes": 81736
+      "bytes": 81762
     },
     "case_03_scene": {
       "caseId": "03",

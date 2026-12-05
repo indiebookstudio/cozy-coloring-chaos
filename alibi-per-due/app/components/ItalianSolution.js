@@ -34,7 +34,7 @@ function renderEpilogue(t, epilogue, image) {
     epilogue.subtitle && el('p', { className: 'solution-prose', text: epilogue.subtitle }),
     el('figure', { className: 'epilogue-image-wrap' }, [
       el('img', {
-        src: image.path,
+        src: `${image.path}?v=${image.bytes}`,
         width: image.width,
         height: image.height,
         alt: epilogue.imageAlt || t('alt.epilogueImageTemplate', { title: epilogue.title }),

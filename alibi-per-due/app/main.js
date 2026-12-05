@@ -2,14 +2,14 @@ import { createTranslator, el } from './i18n.js';
 import { VIEWS, readCurrentView, navigateToView } from './router.js';
 import { renderMasthead, renderFooter } from './components/CaseNavigation.js';
 import { renderCaseMenu } from './components/CaseMenu.js?v=6';
-import { renderSolutionDisclosure } from './components/ItalianSolution.js?v=6';
+import { renderSolutionDisclosure } from './components/ItalianSolution.js?v=7';
 import { renderHintSection } from './components/HintSection.js?v=3';
 import { renderSpoilerWarning } from './components/SpoilerWarning.js';
 import { renderSolutionView } from './components/SolutionStep.js?v=5';
 import { renderEpilogueView } from './components/Epilogue.js?v=5';
 
 const BASE_PATH = '/alibi-per-due';
-const IT_VERSION = '6';
+const IT_VERSION = '7';
 
 async function fetchJson(url, signal) {
   const res = await fetch(url, { credentials: 'same-origin', signal });
@@ -198,7 +198,7 @@ async function boot() {
     const [common, casePublic, manifest] = await Promise.all([
       fetchJson(`${BASE_PATH}/locales/${locale}/common.json?v=${version}`),
       fetchJson(`${BASE_PATH}/locales/${locale}/cases/${caseId}.public.json?v=${version}`),
-      fetchJson(`${BASE_PATH}/config/asset-manifest.json?v=5`)
+      fetchJson(`${BASE_PATH}/config/asset-manifest.json?v=7`)
     ]);
 
     state.common = common;

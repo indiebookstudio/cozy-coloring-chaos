@@ -94,7 +94,7 @@ function loadOrCreateRoutes() {
 }
 
 function renderEntryHtml({ locale, caseId, loadingLabel, noscriptLabel }) {
-  const assetVersion = locale === 'it' ? '6' : ASSET_VERSION;
+  const assetVersion = locale === 'it' ? '7' : ASSET_VERSION;
   const proofStyles = locale === 'it' && caseId === '01'
     ? '\n  <link rel="stylesheet" href="/alibi-per-due/styles/case01.css?v=6">'
     : '';
