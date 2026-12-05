@@ -4,14 +4,14 @@ import { renderMasthead, renderFooter } from './components/CaseNavigation.js';
 import { renderCaseMenu } from './components/CaseMenu.js?v=4';
 import { renderHintSection } from './components/HintSection.js?v=3';
 import { renderSpoilerWarning } from './components/SpoilerWarning.js';
-import { renderSolutionView } from './components/SolutionStep.js?v=4';
-import { renderEpilogueView } from './components/Epilogue.js';
+import { renderSolutionView } from './components/SolutionStep.js?v=5';
+import { renderEpilogueView } from './components/Epilogue.js?v=5';
 
 const BASE_PATH = '/alibi-per-due';
-const IT_VERSION = '3';
+const IT_VERSION = '5';
 
-async function fetchJson(url) {
-  const res = await fetch(url, { credentials: 'same-origin' });
+async function fetchJson(url, signal) {
+  const res = await fetch(url, { credentials: 'same-origin', signal });
   if (!res.ok) {
     throw new Error(`HTTP ${res.status} loading ${url}`);
   }
@@ -36,10 +36,10 @@ async function boot() {
     solutionData: null,
     assets: null,
     solutionUnlocked: false,
-    loadingSecret: false,
     openHintsMap: {},
     view: VIEWS.MENU
   };
+  let solutionRequest;
 
   function getT() {
     return createTranslator(state.common, state.casePublic, state.caseSecret);
@@ -80,7 +80,7 @@ async function boot() {
       root.appendChild(
         renderSpoilerWarning({
           t,
-          isLoading: state.loadingSecret,
+          isLoading: Boolean(solutionRequest),
           onBack: () => navigateToView(VIEWS.MENU, setView),
           onReveal: revealSolution
         })
@@ -114,7 +114,18 @@ async function boot() {
   }
 
   function setView(nextView) {
-    if (nextView !== state.view) state.openHintsMap = {};
+    if (nextView !== state.view) {
+      state.openHintsMap = {};
+      if (nextView !== VIEWS.SPOILER_CHECK) {
+        solutionRequest?.abort();
+        solutionRequest = undefined;
+      }
+      if (nextView === VIEWS.MENU || nextView === VIEWS.MARA || nextView === VIEWS.ELIAS) {
+        state.solutionUnlocked = false;
+        state.caseSecret = null;
+        state.solutionData = null;
+      }
+    }
     state.view = nextView;
     render();
   }
@@ -124,21 +135,23 @@ async function boot() {
       navigateToView(VIEWS.SOLUTION, setView);
       return;
     }
-    state.loadingSecret = true;
+    const request = new AbortController();
+    solutionRequest = request;
     render();
     try {
-      const [caseSecret, solutionData] = await Promise.all([
-        fetchJson(`${BASE_PATH}/locales/${locale}/cases/${caseId}.secret.json?v=${version}`),
-        isItalian ? null : fetchJson(`${BASE_PATH}/data/cases/${caseId}.solution.json?v=${version}`)
-      ]);
+      const caseSecret = await fetchJson(`${BASE_PATH}/locales/${locale}/cases/${caseId}.secret.json?v=${version}`, request.signal);
+      const solutionData = caseSecret.steps ? null
+        : await fetchJson(`${BASE_PATH}/data/cases/${caseId}.solution.json?v=${version}`, request.signal);
+      if (request.signal.aborted) return;
       state.caseSecret = caseSecret;
       state.solutionData = solutionData;
       state.solutionUnlocked = true;
-      state.loadingSecret = false;
+      solutionRequest = undefined;
       navigateToView(VIEWS.SOLUTION, setView);
     } catch (err) {
+      if (request.signal.aborted) return;
       console.error(err);
-      state.loadingSecret = false;
+      solutionRequest = undefined;
       renderError(getT());
     }
   }
@@ -147,13 +160,13 @@ async function boot() {
     root.innerHTML = '';
     root.appendChild(
       el('div', { className: 'alibi-error' }, [
-        el('h1', { className: 'spoiler-title', text: t('ui.errorTitle') }),
-        el('p', { className: 'spoiler-body', text: t('ui.errorLoad') }),
+        el('h1', { className: 'spoiler-title', text: t ? t('ui.errorTitle') : 'Fascicolo non disponibile' }),
+        el('p', { className: 'spoiler-body', text: t ? t('ui.errorLoad') : 'Verifica la connessione e riprova.' }),
         el('button', {
           type: 'button',
           className: 'btn-primary-crimson',
           onClick: () => window.location.reload()
-        }, t('ui.retryBtn'))
+        }, t ? t('ui.retryBtn') : 'Riprova')
       ])
     );
   }
@@ -162,7 +175,7 @@ async function boot() {
     const [common, casePublic, manifest] = await Promise.all([
       fetchJson(`${BASE_PATH}/locales/${locale}/common.json?v=${version}`),
       fetchJson(`${BASE_PATH}/locales/${locale}/cases/${caseId}.public.json?v=${version}`),
-      fetchJson(`${BASE_PATH}/config/asset-manifest.json?v=4`)
+      fetchJson(`${BASE_PATH}/config/asset-manifest.json?v=5`)
     ]);
 
     state.common = common;
@@ -181,12 +194,7 @@ async function boot() {
     render();
   } catch (err) {
     console.error(err);
-    root.innerHTML = '';
-    root.appendChild(
-      el('div', { className: 'alibi-error' }, [
-        el('p', { text: err.message })
-      ])
-    );
+    renderError(state.common ? getT() : null);
   }
 }
 

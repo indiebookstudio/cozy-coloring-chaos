@@ -4,7 +4,8 @@
   "setting": "Laboratorio Lindner · La sera prima della restituzione",
   "sceneAssetId": "case_04_scene",
   "introParagraphs": [
-    "Nel magazzino comunale, dopo la guerra, erano finite centinaia di opere senza un proprietario certo. Fra quelle dichiarate perdute c’era il Ritratto di Ada, dipinto su tavola: una giovane filatrice, ritratta davanti alla finestra della fabbrica. Il quadro era stato acquistato dalle sue compagne di lavoro e apparteneva alla loro cooperativa. Di Ada era rimasta una fotografia; del ritratto, nessuna traccia. Quindici anni dopo, quattro piccole vedute del fiume, provenienti dallo stesso deposito, erano state riunite nel laboratorio del restauratore Alfred Lindner. Il museo intendeva acquisirle da una collezione privata. Un esame preliminare aveva rivelato che le quattro tavole provenivano da supporti più antichi, ridipinti e ridotti nelle dimensioni. Sotto una di esse poteva nascondersi Ada. Il consiglio della cooperativa aveva chiesto a Mara ed Elias di verificare la provenienza delle opere prima che il museo le accettasse. Lindner aveva accolto l’incarico con entusiasmo. Quella mattina aveva trovato una vecchia scheda di restauro e quattro fogli di uscita dal deposito. Aveva invitato le quattro persone che avevano seguito, a vario titolo, la sorte delle tavole: la figlia di Ada, il mercante che aveva trattato la vendita, la funzionaria responsabile degli archivi e il pittore incaricato dei ritocchi. «Domani nessuno potrà più dire che il quadro è andato perduto», aveva scritto a Mara. «Mi serve il tempo di distinguere i documenti originali da quelli che hanno cercato di renderli regolari.»"
+    "Dopo la guerra, il Ritratto di Ada era sparito dal deposito comunale. L’avevano pagato le compagne di fabbrica di Ada, che lo avevano lasciato alla loro cooperativa. Quindici anni dopo, Alfred Lindner riconosce una pista in quattro vedute del fiume destinate al museo. Le tavole sono state ritagliate e ridipinte. Sotto una di esse potrebbe ancora esserci il ritratto.",
+    "Lindner convoca quattro persone e promette a Mara ed Elias un documento che chiarirà come l’opera è uscita dal deposito. Quando arrivano, la polizia ha già chiuso il laboratorio. Il restauratore è morto accanto al banco e le quattro vedute sono ancora lì. Tra le macchie d’inchiostro è rimasto il rettangolo pulito di una busta."
   ],
   "hints": {
     "mara": {
@@ -16,9 +17,9 @@
           "printedPage": 48,
           "clues": "M1, M4, M2, M3",
           "levels": [
-            "Il disegno originale ha 7 colonne e 6 righe, quello attuale ne ha 5 e 4. In totale sono state tolte due colonne e due righe. Usa M2 per stabilire da quali bordi verticali sono state tolte le colonne.",
-            "Entrambi i bordi verticali sono stati asportati: la sola possibilità è togliere la prima e l’ultima colonna. Per le righe, prova i tre intervalli di quattro righe consecutive. Solo uno contiene sia la farfalla sia il doppio foro.",
-            "Rimangono le colonne 2–6 e le righe 2–5. In un rettangolo 5×4, con l’alto originale ancora in alto, i segni sono: farfalla (2,1), graffio lungo (4,2), tassello (1,4), doppio foro (4,4). Comunica a Elias queste quattro posizioni (colonna, riga)."
+            "Confronta le dimensioni originali e attuali. Quante colonne e righe sono state tolte? Che cosa dice M2 sui due bordi verticali?",
+            "È stata tolta una colonna per lato. Prova i tre intervalli di quattro righe consecutive e cerca quello che conserva sia la farfalla sia il doppio foro.",
+            "Restano colonne 2–6 e righe 2–5. Nel ritaglio, le coppie (colonna, riga) sono farfalla (2,1), graffio (4,2), tassello (1,4) e doppio foro (4,4). Comunicale a Elias."
           ]
         }
       ],
@@ -30,9 +31,9 @@
           "printedPage": 50,
           "clues": "M5, M8, M6, M7",
           "levels": [
-            "Non basta trovare A su un foglio: l’autorizzazione deve essere valida quando avviene U. Se S è precedente a U, S cancella ogni A precedente. Scrivi la regola con frecce e attendi da Elias l’ordine dei timbri.",
-            "Le relazioni che devi comunicare a Elias sono: R1 U prima di S; R2 A prima di U; R3 I prima di S; R4 S prima di U. Dopo aver ricevuto gli ordini, valuta le due uscite della tavola identificata nella prima indagine.",
-            "Con gli ordini ricostruiti, R1 e R2 sono autorizzate; R3 e R4 no. La tavola B compare su R2 e R4. Dunque la busta trattenuta è R4: A precede S e S precede U, perciò l’autorizzazione era stata annullata."
+            "Un’autorizzazione conta solo se è ancora valida quando avviene l’uscita. Che effetto ha una sospensione dopo A ma prima di U?",
+            "Comunica a Elias i rapporti di M6: R1 U prima di S, R2 A prima di U, R3 I prima di S, R4 S prima di U. Chiedigli l’ordine completo prima di giudicare i fogli.",
+            "R1 e R2 sono autorizzate, R3 e R4 no. La tavola B compare su R2 e R4. In R4 la sospensione annulla l’autorizzazione prima dell’uscita."
           ]
         }
       ],
@@ -44,9 +45,9 @@
           "printedPage": 52,
           "clues": "M9, M12, M10, M11",
           "levels": [
-            "Una zona è libera soltanto se è bianca in entrambi gli schemi della stessa cartellina. Puoi copiare i due tratteggi nel terzo rettangolo e poi leggere i numeri rimasti bianchi.",
-            "Le zone libere sono: Clara 2,3,5,6,7; Lukas 2,3,4,7; Sonia 2,3,5,7; Bruno 2,3,4,7,8. Per ogni timbro che Elias ti descrive, ignora i punti che cadono nelle zone coperte; confronta gli altri con la traccia effettiva.",
-            "Per Clara sono compatibili R1 e R2. Per Sonia sono compatibili R1, R2 e R4. Non scegliere ancora: chiedi a Elias i risultati di Lukas e Bruno. Ogni busta è stata usata una sola volta e tutte e quattro devono comparire."
+            "Una zona è libera solo se è bianca in entrambi gli schemi della stessa cartellina. Sovrapponi idealmente i due tratteggi.",
+            "Le zone libere sono 2,3,5,6,7 per Clara, 2,3,4,7 per Lukas, 2,3,5,7 per Sonia e 2,3,4,7,8 per Bruno. Per ciascun timbro confronta solo i punti che possono raggiungere il foglio.",
+            "Clara ammette R1 o R2. Sonia ammette R1, R2 o R4. Chiedi a Elias le possibilità di Lukas e Bruno. Ogni busta compare una volta sola."
           ]
         }
       ]
@@ -60,9 +61,9 @@
           "printedPage": 49,
           "clues": "E1, E3, E2",
           "levels": [
-            "Fatti descrivere da Mara la disposizione dei segni nel rettangolo sopravvissuto. Non cercare semplicemente un quadro con gli stessi segni: devono essere tutti negli stessi punti relativi.",
-            "Una rotazione di 180° scambia la prima colonna con la quinta, la seconda con la quarta, la prima riga con la quarta e la seconda con la terza. Applica la stessa trasformazione a tutti i segni. Prova anche l’orientamento originale.",
-            "Nella versione ruotata le posizioni (colonna, riga) sono: farfalla (4,4), graffio (2,3), tassello (5,1), doppio foro (2,1). Solo la tavola B contiene esattamente questi quattro segni. La veduta attuale è capovolta rispetto al ritratto."
+            "Fatti descrivere da Mara la disposizione dei quattro segni. La posizione di ciascuno conta quanto la sua forma.",
+            "Prova il rettangolo così com’è e poi ruotalo di mezzo giro. Nel secondo caso ogni coppia (c,r) diventa (6−c,5−r).",
+            "Dopo la rotazione ottieni farfalla (4,4), graffio (2,3), tassello (5,1) e doppio foro (2,1). Solo B ha tutti e quattro i segni nei punti giusti."
           ]
         }
       ],
@@ -74,9 +75,9 @@
           "printedPage": 51,
           "clues": "E4, E6, E5",
           "levels": [
-            "A ogni incrocio, la lettera a sinistra identifica il tratto orizzontale e quella in alto il verticale. Il tratto con il vuoto al centro è il più antico. Scrivi una freccia da quel timbro a quello continuo. I due esempi mostrano la stessa relazione, con i tratti orientati diversamente.",
-            "Dalle micrografie ricavi: R1 I→A→U e I→S; R2 I→S→A e I→U; R3 S→U→A e I→A; R4 I→A→S e I→U. Non fissare la posizione della lettera ancora libera senza il vincolo datato di Mara.",
-            "Dopo il confronto gli ordini sono R1 I–A–U–S; R2 I–S–A–U; R3 I–S–U–A; R4 I–A–S–U. Chiedi a Mara di applicare il regolamento, e usate il risultato della prima indagine per individuare la busta trattenuta."
+            "Leggi ogni incrocio separatamente. La lettera a sinistra indica il tratto orizzontale, quella in alto il verticale. Il tratto interrotto è il più antico.",
+            "Ricavi R1 I→A→U e I→S, R2 I→S→A e I→U, R3 S→U→A e I→A, R4 I→A→S e I→U. Per collocare l’ultimo timbro ti serve il vincolo datato di Mara.",
+            "Con Mara ottieni R1 I–A–U–S, R2 I–S–A–U, R3 I–S–U–A e R4 I–A–S–U. Applicate il regolamento ai due fogli della tavola identificata."
           ]
         }
       ],
@@ -88,9 +89,9 @@
           "printedPage": 53,
           "clues": "E7, E9, E8, F4",
           "levels": [
-            "Scrivi per ciascuna busta l’elenco delle zone con un punto nero. Per ogni cartellina confronta le zone esposte che ti comunica Mara: soltanto le zone esposte possono ricevere inchiostro.",
-            "Bruno è compatibile soltanto con R1. Lukas è compatibile con R2, R3 e R4. Chiedi a Mara le possibilità di Clara e Sonia. Inizia da chi ha una sola scelta, e cancella quella busta dalle altre righe.",
-            "L’unica assegnazione è Bruno R1, Clara R2, Sonia R4, Lukas R3. Incrociala con la busta trattenuta ricavata nell’indagine 2: chi possiede la cartellina che ha toccato R4 durante la colluttazione?"
+            "Confronta ogni timbro con le zone libere che ti indica Mara. Un punto coperto non può comparire sul foglio assorbente.",
+            "Bruno ammette soltanto R1. Lukas ammette R2, R3 e R4. Parti da Bruno e togli R1 dalle altre possibilità.",
+            "L’unico abbinamento possibile è Bruno R1, Clara R2, Lukas R3 e Sonia R4. Quale di queste buste era rimasta con Lindner durante l’aggressione?"
           ]
         }
       ]

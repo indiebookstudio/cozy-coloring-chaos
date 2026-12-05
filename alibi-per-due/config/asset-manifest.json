@@ -308,6 +308,15 @@
       "width": 1400,
       "height": 791,
       "bytes": 123268
+    },
+    "case_01_epilogue": {
+      "caseId": "01",
+      "role": "epilogue",
+      "sourceFile": "Caso_01_esterno.png",
+      "path": "/alibi-per-due/assets/shared/case-01-epilogue.webp",
+      "width": 1100,
+      "height": 733,
+      "bytes": 151374
     }
   }
 }

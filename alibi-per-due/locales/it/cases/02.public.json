@@ -4,7 +4,8 @@
   "setting": "Bagni di Pietra · 27 novembre",
   "sceneAssetId": "case_02_scene",
   "introParagraphs": [
-    "I Bagni di Pietra occupavano un intero isolato: sotto le vasche di marmo correvano gallerie di servizio, rampe e tubature costruite quando ancora si riscaldava l’acqua a carbone. Il martedì, dopo l’uscita degli ultimi clienti, il salone privato restava a disposizione di Victor Radek."
+    "Dopo l’uscita degli ultimi clienti, il salone privato dei Bagni di Pietra era di Victor Radek. Prestava denaro, accettava pegni e teneva le carte sotto chiave. Quella sera aveva convocato quattro clienti per chiudere i conti. A Mara ed Elias aveva dato un altro appuntamento. Alle 21:50 li avrebbe aspettati per affidare loro i documenti da portare al commissario. Quelle carte compromettevano anche lui.",
+    "Quando i due investigatori arrivano, Radek è già a terra. Sul tappeto c’è un fermacarte d’ottone. Nella mano della vittima, soltanto un lembo di carta. Nell’ala privata si sono appena concluse le prove dell’impianto idrico. Tutti ricordano le campanelle, ma non tutti hanno sentito lo stesso rumore."
   ],
   "hints": {
     "mara": {
@@ -16,9 +17,9 @@
           "printedPage": 24,
           "clues": "M1, M2, M3, M4",
           "levels": [
-            "Cerca ciò che ciascun testimone ha visto o sentito, senza usare l’interpretazione di Alma come fatto.",
-            "M3 e M4 descrivono lo stesso istante: la bandierina e lo scarico. M2 dice che tra la nota sullo scarico alto e il grido passò una sola campanella.",
-            "Prima prova: N. Colpo: SB. Prova immediatamente precedente: scarico A. Il rumore alla prima campanella era la chiave inglese caduta. Chiedi a Elias l’intervallo."
+            "Separa quello che Alma ha sentito da quello che pensa sia accaduto. Quale altro testimone riconosce quel rumore?",
+            "In M3 e M4 la bandierina e lo scarico descrivono lo stesso istante. In M2 passa una sola campanella fra la nota sullo scarico A e il grido.",
+            "La prima prova è sul circuito N. Il colpo coincide con SB e la prova immediatamente precedente termina in A. Alla prima campanella cade la chiave inglese. Chiedi a Elias gli orari delle prove."
           ]
         }
       ],
@@ -30,9 +31,9 @@
           "printedPage": 26,
           "clues": "M5, M6, M7",
           "levels": [
-            "Il tagliando con la firma del cliente attesta il ritiro. Quello annullato identifica la richiesta che Radek dovette controllare.",
-            "Per ciascun frammento confronta solo i tre segni leggibili: un punto deve corrispondere a un foro, un trattino a carta integra. M6 colloca la fascetta della richiesta respinta in L.",
-            "T è compatibile con 241 o 647. U è compatibile con 241 o 641. Comunica a Elias entrambe le coppie, non scegliere ancora. Il ritiro deve corrispondere a una griglia; Y deve stare in L."
+            "Guarda prima la firma e l’annullamento. I due tagliandi attestano operazioni diverse.",
+            "Un punto impone un foro e un trattino impone carta integra. Le posizioni illeggibili non contano. Usa M6 per collocare la fascetta della richiesta respinta.",
+            "Il ritiro T può essere 241 o 647. La richiesta annullata U può essere 241 o 641. Comunica entrambe le coppie a Elias: T va in una griglia e U va in L."
           ]
         }
       ],
@@ -44,9 +45,9 @@
           "printedPage": 28,
           "clues": "M8, M9, M10, M11, M12",
           "levels": [
-            "M8 impone per ciascuna persona un riscontro 1 e uno 2, in due luoghi diversi. Parti dai dettagli di A2 e B2.",
-            "Rolf = D1/A2; Alma = C1/B2; Dante = A1/D2; Hanna = B1/C2. La scala X non è utilizzabile. Y si apre solo da B verso P. Confronta il percorso diretto di ritorno da P con l’eventuale giro P–V–Q.",
-            "Da P: B richiede almeno 3 minuti, D almeno 3, A e C 1. Somma a ciascuno i 2 minuti da V a P, poi sottrai il totale dall’ora del secondo riscontro ricevuta da Elias. Le ultime ore sono Alma 21:41, Hanna 21:44, Dante 21:41, Rolf 21:41."
+            "Affianca un codice 1 a un codice 2 in un luogo diverso. Parti da chi puoi identificare con certezza in A2 e B2.",
+            "Rolf corrisponde a D1 e A2, Alma a C1 e B2, Dante ad A1 e D2 e Hanna a B1 e C2. Al ritorno X è chiusa e Y non si apre da P verso B.",
+            "Da V a P ci vogliono due minuti. Da P, B e D ne richiedono tre, A e C uno. Sottrai i tempi dagli orari di Elias per ottenere l’ultima partenza possibile dallo studio."
           ]
         }
       ]
@@ -60,9 +61,9 @@
           "printedPage": 25,
           "clues": "E1, E2, E3, E4",
           "levels": [
-            "Ragiona prima sui circuiti, poi sugli scarichi. La seconda e la terza prova hanno lo stesso circuito.",
-            "Prima e quarta hanno l’altro circuito. La quarta termina in A, quindi la prima termina in B. Prova entrambi i circuiti iniziali e i due ordini centrali.",
-            "Le sequenze sono NB–SA–SB–NA; NB–SB–SA–NA; SB–NA–NB–SA; SB–NB–NA–SA. Comunicale a Mara e filtra usando i suoi vincoli."
+            "Fissa prima il circuito della coppia centrale e poi distribuisci gli scarichi.",
+            "La seconda e la terza prova usano lo stesso circuito. Prima e quarta usano l’altro. La quarta termina in A, quindi la prima termina in B.",
+            "Prova NB–SA–SB–NA, NB–SB–SA–NA, SB–NA–NB–SA e SB–NB–NA–SA. Solo i riscontri di Mara dicono quale sequenza coincide con i rumori."
           ]
         }
       ],
@@ -74,9 +75,9 @@
           "printedPage": 27,
           "clues": "E5, E6, E7, E8",
           "levels": [
-            "Ogni numero può apparire una sola volta. P può iniziare con 2 o 6; prova separatamente le due possibilità.",
-            "Se P = 247, L deve essere 241, R deve essere 641 e Q resta 647. Se P = 647, Q deve essere 641, R = 241 e L = 247.",
-            "Le assegnazioni P/Q/L/R sono 247/647/241/641 oppure 647/641/247/241. Usa le due liste di Mara per scegliere l’assegnazione e distinguere la restituzione dalla fascetta dello studio."
+            "Assegna quattro numeri diversi. Comincia dalle due possibilità di P.",
+            "Con P a 247, L è 241, R è 641 e Q è 647. Con P a 647, Q è 641, R è 241 e L è 247.",
+            "Passa a Mara entrambe le sequenze P/Q/L/R: 247/647/241/641 e 647/641/247/241. Usa ciò che sa del tagliando annullato per scegliere e ciò che sa del ritiro per identificare la griglia."
           ]
         }
       ],
@@ -88,9 +89,9 @@
           "printedPage": 29,
           "clues": "E9, E10",
           "levels": [
-            "Prima scambia con Mara identità e vincoli. Per l’andata cerca il percorso più rapido verso V senza imporre la griglia dell’uscita.",
-            "Da A e C si raggiunge V via P in 3 minuti. Da B e D si raggiunge V via Q in 2 minuti (Y non è più veloce). Aggiungi i minuti al primo riscontro.",
-            "Prime ore possibili: Alma 21:39, Hanna 21:41, Dante 21:39, Rolf 21:42. Chiedi a Mara le ultime ore e confronta le finestre con l’intervallo del delitto. Verifica un percorso effettivamente possibile prima di accusare."
+            "L’uscita dallo studio e il tragitto per raggiungerlo sono due problemi diversi. Non imporre all’andata la griglia del ritorno.",
+            "Da A e C si arriva a V in tre minuti passando da P. Da B e D se ne impiegano due via Q. Aggiungi i tempi all’ora del primo riscontro.",
+            "Le prime ore possibili a V sono 21:39 per Alma e Dante, 21:41 per Hanna e 21:42 per Rolf. Incrociale con le ultime partenze di Mara e verifica almeno un tragitto che rispetti tutto."
           ]
         }
       ]

@@ -3,12 +3,12 @@ import { renderBackToMenuBar } from './CaseNavigation.js';
 import { renderCulpritCard } from './CulpritCard.js?v=4';
 import { renderCaseDiagrams, renderConvergenceDiagram } from './DeductionDiagram.js';
 
-function renderApprovedBlock(block) {
+function renderSolutionBlock(block, sectionTitle) {
   if (typeof block === 'string') {
     return el('p', { className: 'solution-prose', text: block });
   }
   const [header, ...rows] = block.rows;
-  return el('div', { className: 'solution-table-wrap' }, [
+  return el('div', { className: 'solution-table-wrap', role: 'region', 'aria-label': sectionTitle, tabindex: 0 }, [
     el('table', { className: 'solution-table' }, [
       el('thead', {}, el('tr', {}, header.map((text) => el('th', { scope: 'col', text })))),
       el('tbody', {}, rows.map((row) => el('tr', {}, row.map((text) => el('td', { text })))))
@@ -45,7 +45,7 @@ export function renderSolutionView({
         clues && el('p', { className: 'solution-clues', text: clues }),
         ...sections.map((section) => el('section', { className: 'solution-subsection' }, [
           el('h3', { text: section.title }),
-          ...section.blocks.map(renderApprovedBlock)
+          ...section.blocks.map((block) => renderSolutionBlock(block, section.title))
         ]))
       ])),
       sectionF,

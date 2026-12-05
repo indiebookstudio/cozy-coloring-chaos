@@ -4,7 +4,8 @@
   "setting": "Palazzo di Giustizia · Sette anni dopo",
   "sceneAssetId": "case_10_scene",
   "introParagraphs": [
-    "Sette anni prima, Mara Vale ed Elias Ward si erano incontrati per la prima volta davanti a un portone di questo palazzo. Centinaia di risparmiatori avevano perso tutto nel fallimento della Cassa Marittima. Il Fascicolo 108 era stato chiuso senza condanne: l’allegato decisivo era scomparso alla vigilia dell’udienza. Mara ricordava la donna con il libretto di risparmio tra le mani. Elias ricordava soprattutto la propria firma sul rapporto che non aveva portato a nulla."
+    "Sette anni fa, il fallimento della Cassa Marittima ha lasciato centinaia di risparmiatori senza nulla. Poco prima dell’udienza è scomparso l’allegato decisivo e il fascicolo 108 è stato chiuso senza condanne. Mara ricorda una donna con il libretto di risparmio tra le mani. Elias ricorda la sua firma in fondo al rapporto.",
+    "Quella sera l’archivista capo Corrado Salvi li chiama dal Palazzo di Giustizia. Ha ritrovato l’originale e ha lasciato riscontri in due registri distinti. Quando Mara ed Elias raggiungono la Sala dei Sigilli, Corrado è morto accanto alla scrivania. Il timbro d’ottone è a terra. La cartella 108 è vuota."
   ],
   "hints": {
     "mara": {
@@ -16,9 +17,9 @@
           "printedPage": 120,
           "clues": "M1, M2, M3",
           "levels": [
-            "Parti soltanto da P, non da tutte le lettere. Una freccia può essere seguita solo nel verso indicato.",
-            "Unisci le frecce di Elias alle tue. P conduce a L; da L partono due rami. Segui ciascuno fino a un allegato.",
-            "P conduce a L, poi M o N. Attraverso M raggiungi A, attraverso N raggiungi C. Chiedi a Elias quale dei due è raggiungibile anche da V."
+            "Parti da P, la fonte certificata. Una freccia si segue soltanto nel verso indicato.",
+            "Unisci le tue frecce a quelle di Elias. P conduce a L. Da L si aprono due rami.",
+            "Da P raggiungi A attraverso L e M, oppure C attraverso L e N. Chiedi a Elias quale allegato può raggiungere senza passare per quegli intermedi."
           ]
         }
       ],
@@ -30,9 +31,9 @@
           "printedPage": 122,
           "clues": "M4, M5, M6, M7",
           "levels": [
-            "Una regola va verificata su tutte le pratiche, anche quelle rifiutate. SÌ nella colonna R non significa automaticamente autorizzata.",
-            "La pratica 01 ha solo R. La 03 ha solo G. Confronta questi due casi con gli esiti autentici di Elias.",
-            "01 e 03 sono entrambe rifiutate: la regola I e la IV sono false. Chiedi l’esito di 02, che ha solo U: deve essere autorizzata."
+            "Una regola autentica deve riprodurre sia le autorizzazioni sia i rifiuti. Prova prima i casi con un solo requisito presente.",
+            "La 01 ha solo R e la 03 solo G. Confronta gli esiti che le regole prevedono con quelli riportati da Elias.",
+            "I e IV falliscono rispettivamente alla 01 e alla 03. Per distinguere le altre due chiedi l’esito autentico della 02, che ha solo U."
           ]
         }
       ],
@@ -44,9 +45,9 @@
           "printedPage": 124,
           "clues": "M8, M9, M10",
           "levels": [
-            "Le pieghe dipendono dall’allegato, non dalla forma del simbolo. Usa la riga dell’allegato trovato nell’Indagine 1.",
-            "Per C piega sinistra sopra destra. Ottieni due pile, dal basso: 3, 2 e 4, 1. La seconda piega porta la pila destra sopra la sinistra, ribaltandola.",
-            "La pila finale dal basso è 3, 2, 1, 4. In cima il pannello 4. Il triangolo appartiene a Livia e Paola. Chiedi i candidati B."
+            "La striscia A segue le istruzioni dell’allegato autenticato. Per ora ignora i simboli dei candidati.",
+            "Per C piega sinistra sopra destra. Le pile, dal basso, sono (3, 2) e (4, 1). Ora ribalta la pila destra sopra la sinistra.",
+            "La pila finale è 3, 2, 1, 4 dal basso. Leggi il triangolo sul pannello 4 e annota i due candidati. Chiedi a Elias i suoi due nomi."
           ]
         }
       ]
@@ -60,9 +61,9 @@
           "printedPage": 121,
           "clues": "E1, E2, E3",
           "levels": [
-            "La fonte V è indipendente da P. Non confondere i documenti intermedi con le quattro versioni A–D.",
-            "Da V vai a R. Cerca nel complesso delle due schede le due frecce che partono da R.",
-            "V–R–Q–B e V–R–T–C. Insieme a Mara ottieni C, con due percorsi senza intermedi in comune. U e W si citano senza una fonte."
+            "V è una fonte indipendente da P. Segui le frecce fino a un allegato A–D.",
+            "Da V arrivi a R. Cerca nelle due schede le due uscite di R, poi continua nel verso indicato.",
+            "I percorsi sono V–R–Q–B e V–R–T–C. Confrontali con quelli di Mara. U e W si citano fra loro, ma nessuna fonte certificata li raggiunge."
           ]
         }
       ],
@@ -74,9 +75,9 @@
           "printedPage": 123,
           "clues": "E4, E5",
           "levels": [
-            "Prendi una regola alla volta. Se un esito previsto differisce dall’esito autentico, la regola non è quella giusta.",
-            "La pratica 02 ha solo U ed è autorizzata; elimina la II. Le pratiche 01 e 03 eliminano rispettivamente I e IV.",
-            "Resta III: R e G insieme, oppure U. Per il mandato R è presente, G e U no: non era autorizzato."
+            "Prendi una regola e prova tutte e cinque le pratiche. Basta un esito diverso da quello certificato per scartarla.",
+            "La pratica 02 ha solo U ed è autorizzata. Questo esclude II. Confronta anche 01 e 03 per decidere fra I, III e IV.",
+            "Resta III: R e G insieme, oppure U. Il mandato contestato ha solo R e quindi non soddisfa nessuna delle due condizioni."
           ]
         }
       ],
@@ -88,9 +89,9 @@
           "printedPage": 125,
           "clues": "E6, E7, E8, E9",
           "levels": [
-            "La striscia B segue la regola autentica. Conta il pannello in cima, non quello che rimane fisicamente sul tavolo.",
-            "Per III piega destra sopra sinistra due volte. Dopo la prima piega le pile dal basso sono 1, 4 e 2, 3. La seconda ribalta la pila destra sulla sinistra.",
-            "La pila finale dal basso è 1, 4, 3, 2. In cima il pannello 2. La croce appartiene a Livia e Alberto. Livia è il solo nome comune."
+            "La striscia B segue la regola autentica. Conta il pannello che finisce in cima. Ogni piega inverte l’ordine della pila mobile.",
+            "Per III piega destra sopra sinistra due volte. Dopo la prima piega le pile, dal basso, sono (1, 4) e (2, 3).",
+            "Ottieni 1, 4, 3, 2 dal basso. Sul pannello 2 cerca chi ha la croce. Confronta i due nomi con i candidati che troverà Mara."
           ]
         }
       ]

@@ -9,60 +9,60 @@
   "caseLabel": "Caso",
   "ui": {
     "loading": "Apertura del fascicolo riservato…",
-    "loadingSolution": "Decifrazione della soluzione in corso…",
+    "loadingSolution": "Apertura della soluzione.",
     "noscript": "Attiva JavaScript nel browser per consultare gli aiuti, la soluzione e l'epilogo di questo caso.",
     "errorTitle": "Fascicolo non disponibile",
     "errorLoad": "Impossibile caricare i documenti del caso. Verifica la connessione e riprova.",
     "retryBtn": "Riprova",
-    "footerNote": "ALIBI PER DUE · Fascicolo digitale riservato ai lettori del libro",
+    "footerNote": "ALIBI PER DUE · Fascicolo dei lettori",
     "backToCaseMenu": "Torna al menu del caso",
     "backToTop": "Torna all'inizio"
   },
   "menu": {
     "dossierTag": "Fascicolo investigativo",
     "introHeading": "Il caso",
-    "actionsHeading": "Scegli cosa aprire",
+    "actionsHeading": "Consulta il fascicolo",
     "mara": {
       "badge": "Pagine pari",
       "title": "Aiuti per Mara",
-      "subtitle": "Testimonianze, persone e contraddizioni."
+      "subtitle": "Apri gli aiuti delle pagine pari."
     },
     "elias": {
       "badge": "Pagine dispari",
       "title": "Aiuti per Elias",
-      "subtitle": "Tracce, tempi e prove."
+      "subtitle": "Apri gli aiuti delle pagine dispari."
     },
     "solution": {
       "badge": "Fascicolo riservato",
-      "title": "Soluzione / Epilogo",
+      "title": "Soluzione ed epilogo",
       "subtitle": "Da aprire dopo aver completato il verbale di accusa."
     }
   },
   "hints": {
     "maraSectionTitle": "Aiuti per Mara",
-    "maraSectionSubtitle": "Testimonianze, persone e contraddizioni",
-    "maraInstructions": "Apri un livello alla volta solo se siete bloccati. Gli aiuti di Mara non rivelano ciò che deve ricavare Elias.",
+    "maraSectionSubtitle": "Pagine pari",
+    "maraInstructions": "Se vi bloccate, apri un aiuto alla volta e confrontati a voce con chi gioca con te.",
     "eliasSectionTitle": "Aiuti per Elias",
-    "eliasSectionSubtitle": "Tracce, tempi e prove",
-    "eliasInstructions": "Apri un livello alla volta solo se siete bloccati. Gli aiuti di Elias non rivelano ciò che deve ricavare Mara.",
+    "eliasSectionSubtitle": "Pagine dispari",
+    "eliasInstructions": "Se vi bloccate, apri un aiuto alla volta e confrontati a voce con chi gioca con te.",
     "phase1Title": "Indagine 1",
     "phase2Title": "Indagine 2",
     "showHint": "Mostra aiuto",
     "hideHint": "Nascondi aiuto",
-    "cluesLabel": "Indizi:",
+    "cluesLabel": "Indizi",
     "pageLabel": "Pag.",
     "levelNames": {
-      "1": "Livello 1 · Orientamento iniziale",
-      "2": "Livello 2 · Suggerimento sul procedimento",
-      "3": "Livello 3 · Aiuto più esplicito"
+      "1": "Livello 1 · Da dove partire",
+      "2": "Livello 2 · Come procedere",
+      "3": "Livello 3 · Il passaggio decisivo"
     },
     "phase3Title": "Indagine 3"
   },
   "spoiler": {
     "badge": "Protezione anti-spoiler",
-    "title": "Attenzione: stai per scoprire il colpevole.",
-    "body": "«Avete completato il verbale di accusa? Proseguendo scoprirete la soluzione completa del caso.»",
-    "backBtn": "Torna all'indagine",
+    "title": "Aprire la soluzione?",
+    "body": "Avete completato il verbale di accusa? Qui trovate il nome del colpevole e tutti i passaggi dell’indagine.",
+    "backBtn": "Torna al caso",
     "revealBtn": "Rivela la soluzione"
   },
   "solution": {
@@ -88,7 +88,7 @@
     }
   },
   "epilogue": {
-    "badge": "Epilogo narrativo",
+    "badge": "Epilogo",
     "backToSolutionBtn": "Torna alla soluzione",
     "backToMenuBtn": "Torna al menu del caso"
   },

@@ -4,7 +4,8 @@
   "setting": "Teatro del Porto · 12 novembre",
   "sceneAssetId": "case_01_scene",
   "introParagraphs": [
-    "Scegli il tuo investigatore per aprire gli aiuti progressivi della tua indagine, un livello alla volta, senza svelare le pagine del partner. Soluzione completa ed epilogo restano protetti da conferma esplicita."
+    "Dopo l’incendio al deposito del porto, tredici famiglie sono rimaste senza stipendio. Leonard Voss ha organizzato uno spettacolo di beneficenza e deve ancora approvare i rimborsi. Alcune ricevute non quadrano. Due documenti riguardano il deposito e potrebbero cambiare il corso dell’inchiesta.",
+    "Voss convoca i quattro volontari uno alla volta. A Mara ed Elias dà appuntamento verso le nove e venticinque per consegnare loro le carte. Quando arrivano, il custode Nino li conduce nello studio. Voss è a terra. Nella mano stringe un frammento di metallo. Sul tavolo un registratore a bobine gira ancora."
   ],
   "investigatorMenu": {
     "mara": {
@@ -33,9 +34,9 @@
           "printedPage": 12,
           "clues": "M1, M2, M3, M4",
           "levels": [
-            "Tratta G–S come un blocco inseparabile: Silas entra immediatamente dopo Gideon. June deve precedere Iris, ma non per forza di una sola posizione. Prova a collocare il blocco all’inizio, al centro e alla fine.",
-            "Con M1–M2 sono compatibili G–S–J–I, J–G–S–I e J–I–G–S. Chiedi a Elias l’ora reale della firma di Gideon e gli intervalli delle visite. La firma dimostra che Gideon non era nello studio in quell’istante.",
-            "M1–M2 non danno una sequenza unica. Se hai ricevuto da Elias la correzione dell’orologio, le 21:08 del foyer diventano 21:04. La prima visita era in corso: scarta G–S–J–I. Restano J–G–S–I e J–I–G–S. Per identificare i possibili assassini, incrocia il numero della visita fatale comunicato da Elias."
+            "Tieni Gideon e Silas insieme, in quest’ordine. June precede Iris, anche se fra loro possono esserci altri colloqui.",
+            "M1 e M2 ammettono G–S–J–I, J–G–S–I e J–I–G–S. Chiedi a Elias l’ora reale della firma di Gideon e l’intervallo della prima visita.",
+            "Se Elias ti ha dato lo scarto del quadrante, confronta le 21:04 reali con la prima visita. La firma di Gideon elimina G–S–J–I. In ciascuna delle altre sequenze identifica chi era nella visita fatale."
           ]
         }
       ],
@@ -47,9 +48,9 @@
           "printedPage": 14,
           "clues": "M5, M6, M7",
           "levels": [
-            "Non usare il preventivo come se fosse sempre la somma pagata. Per ogni documento chiediti: quale prestazione è stata eseguita per lo spettacolo, quale è stata annullata, quale somma è stata restituita o riguarda un altro contratto?",
-            "Per la stampa resta la prima tiratura più l’impaginazione. Per il rinfresco considera il cibo e solo metà delle bevande. Dalle 3.000 L dell’audio elimina sia la cauzione restituita sia la penale estranea. Per il trasporto l’andata e ritorno costituiscono un solo servizio; il ritiro sud non è avvenuto. Usa poi i quattro vincoli di M7 con i netti di Elias: la persona che ha ricevuto un assegno non è necessariamente quella che ha ricevuto il più alto dei due.",
-            "Spese ammesse: June 1.800 L; Iris 2.000 L; Silas 2.100 L; Gideon 2.600 L. Chiedi a Elias i netti per codice. June deve essere il codice con assegno e netto minore di Iris; Iris è uno dei due codici con restituzione. Fra le ultime due assegnazioni, scegli quella in cui Gideon supera Silas di meno di 2.000 L."
+            "Nel preventivo compaiono anche voci che non spettano al comitato. Distingui la prestazione eseguita, la restituzione e ciò che riguarda un altro contratto.",
+            "Per la stampa conta la prima tiratura più l’impaginazione. Per il rinfresco, il cibo e metà delle bevande. Dalle 3.000 L dell’audio togli cauzione e penale. Nel trasporto conta un solo servizio per andata e ritorno ed escludi il ritiro sud.",
+            "Le spese ammesse sono 1.800 L per June, 2.000 per Iris, 2.100 per Silas e 2.600 per Gideon. Chiedi a Elias i netti per pratica. Usa l’assegno di June, la restituzione di Iris e la differenza fra Gideon e Silas per attribuirli."
           ]
         }
       ],
@@ -61,9 +62,9 @@
           "printedPage": 16,
           "clues": "M8, M9, M10, F2, M11, M12",
           "levels": [
-            "Disegna quattro caselle, una per volontario. Inserisci i numeri iniziali, poi quelli finali che ricavi incrociando M11 con i reperti di Elias. Un singolo scambio inverte due numeri; uno dei quattro volontari conserva il proprio numero.",
-            "Se la persona che conserva il proprio numero avesse partecipato a entrambi gli scambi, per riottenerlo dovrebbe scambiare di nuovo con la stessa persona: tutte le assegnazioni tornerebbero iniziali. Non è così. Prova quindi soltanto le tre coppie possibili fra le altre persone, come primo scambio, e determina quale secondo scambio produce la situazione finale.",
-            "Con i numeri interni comunicati da Elias, June conserva 12; Iris finisce con 19, Gideon con 14, Silas con 17. Le sequenze possibili sono: Iris–Gideon poi Iris–Silas; Iris–Silas poi Gideon–Silas; Gideon–Silas poi Iris–Gideon. Correggi le ore del foyer: 21:11 e 21:18 reali. Usa la quietanza di Elias e le sequenze delle visite per scegliere fra le tre ipotesi; non basta riconoscere il possessore finale."
+            "Disegna quattro caselle, una per volontario. Metti a confronto le cartelline iniziali e quelle del sequestro, usando i numeri interni di Elias.",
+            "June ha lo stesso numero all’inizio e alla fine. Se avesse scambiato due volte per riprenderlo, tutti avrebbero riavuto le cartelline iniziali. Prova il primo scambio fra le tre coppie rimaste.",
+            "June conserva la 12. Iris finisce con la 19, Gideon con la 14 e Silas con la 17. Prova Iris–Gideon poi Iris–Silas, Iris–Silas poi Gideon–Silas e Gideon–Silas poi Iris–Gideon. Colloca i due scambi alle 21:11 e 21:18 reali e confrontali con la quietanza e la visita fatale."
           ]
         }
       ]
@@ -77,9 +78,9 @@
           "printedPage": 13,
           "clues": "E1, E2, E3",
           "levels": [
-            "Le due chiamate del porto distano dieci minuti. Cerca due coppie di squilli che abbiano questa stessa distanza. Non usare ancora gli altri squilli per fissare l’ora reale.",
-            "Le coppie sono 05:40–15:40 e 09:10–19:10. Solo una ha il primo squillo all’interno della prima visita, secondo il fatto che deve comunicarti Mara. Dopo aver scelto, usa la corrispondenza fra quel tempo e le 21:03 per trasformare ogni punto del nastro in ora del giorno.",
-            "La coppia giusta è 05:40–15:40. Il nastro iniziò alle 20:57:20. Visite: 21:02–21:05; 21:07–21:10; 21:13:20–21:17; 21:19–21:20. Il colpo delle 18:40 corrisponde alle 21:16, terza visita. La seconda chiamata esterna è alle 21:13 reali; il quadrante segnava 21:17, quindi anticipa di quattro minuti. Comunica questi dati a Mara."
+            "Le chiamate del porto distano dieci minuti. Cerca sul nastro le due coppie di squilli che rispettano questa distanza.",
+            "Le coppie sono 05:40–15:40 e 09:10–19:10. Solo una comincia durante la prima visita. Chiedi a Mara in quale colloquio è arrivata la prima chiamata esterna.",
+            "La coppia è 05:40–15:40 e il nastro è partito alle 20:57:20. I colloqui sono 21:02–21:05, 21:07–21:10, 21:13:20–21:17 e 21:19–21:20. Il colpo delle 18:40 sul nastro cade alle 21:16, nella terza visita. La seconda chiamata è alle 21:13 reali e sul quadrante sono le 21:17."
           ]
         }
       ],
@@ -91,9 +92,9 @@
           "printedPage": 15,
           "clues": "E4, E5",
           "levels": [
-            "Cerca un tratto del registro con un solo importo mancante e due fondi residui noti. Puoi cominciare dalla fine anziché dall’inizio. Le restituzioni aumentano il fondo; anticipi e saldi lo diminuiscono.",
-            "Dal fondo di 14.800 L fino al fondo di 13.100 L ci sono due entrate note e una sola uscita ignota: P20. Poi usa la distinta dei due assegni per trovare P17. Infine il tratto da 17.400 a 14.800 L contiene solo P17 e P19. Calcola i quattro netti prima di abbinare i nomi.",
-            "Saldi: P20 = 2.400 L; P17 = 800 L; P19 = 1.800 L. Netti: P17 = 1.800 L; P18 = 2.000 L; P19 = 2.700 L; P20 = 4.400 L. La firma di June su un assegno e il confronto con Iris restringono le possibilità; usa i vincoli di Mara per identificare definitivamente i quattro titolari e confrontare le spese ammesse."
+            "Cerca un tratto con due fondi residui noti e una sola voce mancante. Le restituzioni entrano nel fondo, anticipi e saldi escono.",
+            "Fra 14.800 L e 13.100 L entrano due restituzioni ed esce solo P20. Usa poi la distinta degli assegni per P17 e il tratto da 17.400 a 14.800 L per P19.",
+            "I saldi sono P20 2.400 L, P17 800 L e P19 1.800 L. I netti P17, P18, P19 e P20 sono 1.800, 2.000, 2.700 e 4.400 L. Comunicali a Mara per abbinare i nomi."
           ]
         }
       ],
@@ -105,9 +106,9 @@
           "printedPage": 17,
           "clues": "E6, E7, E8, E9, E10",
           "levels": [
-            "Il frammento identifica un numero interno, non un nome. Determina se il delitto avviene prima, fra o dopo gli scambi. Ricorda che durante una visita il visitatore conserva la propria cartellina.",
-            "Cerca nel registro dell’indagine 2 il solo pagamento a saldo di 2.400 L. Non confonderlo con l’anticipo dello stesso importo. Il titolare, identificato insieme a Mara, è uno dei due partecipanti al secondo scambio. Scarta le ricostruzioni in cui non compare in quel secondo scambio.",
-            "R2 corrisponde alla cartellina 14. Il saldo di 2.400 L è quello della pratica P20; chiedi a Mara il nome associato a P20. Deve essere parte del secondo scambio, ma questo non significa che abbia commesso il delitto. Fra le ipotesi rimaste, cerca quella in cui il possessore della 14 durante il colpo può essere il terzo visitatore. Per il movente confronta L-6 e L-8 con i due verbali posseduti da Mara."
+            "Il fermaglio porta a un numero interno. Prima di attribuirlo a qualcuno, colloca il colpo rispetto ai due scambi.",
+            "Cerca l’unico saldo di 2.400 L. Nel registro c’è anche un anticipo dello stesso importo. Solo il titolare del saldo partecipa al secondo scambio secondo la quietanza.",
+            "R2 corrisponde alla cartellina 14. Il saldo è della pratica P20. Chiedi a Mara chi ne è il titolare e controlla chi poteva avere la 14 durante il terzo colloquio. Per capire che cosa Voss voleva consegnare, confronta poi L-6 e L-8 con i verbali."
           ]
         }
       ]

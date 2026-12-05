@@ -4,7 +4,8 @@
   "setting": "Osservatorio di Monte Alto · Una notte d’autunno",
   "sceneAssetId": "case_06_scene",
   "introParagraphs": [
-    "La montagna scompariva già al tramonto. Dalla strada non si vedeva più l’osservatorio, soltanto il cerchio della cupola contro un cielo di nuvole. Vera Solis dirigeva Monte Alto da ventidue anni. Il Ministero aveva annunciato che avrebbe chiuso la struttura, a meno che la commissione non convalidasse una scoperta originale di grande interesse. Il 14 ottobre l’osservatorio aveva annunciato un piccolo corpo celeste in movimento, battezzato provvisoriamente Solis-4. I giornali lo chiamavano già una cometa. La direttrice aveva però chiesto di sospendere il decreto di finanziamento. Da un archivio di osservazioni indipendenti era emersa una pista che poteva cambiare il nome di chi aveva scoperto per primo quell’oggetto. La stessa commissione avrebbe riesaminato il rapporto scientifico e le spese dell’istituto."
+    "Il 14 ottobre l’osservatorio di Monte Alto ha annunciato Solis-4. I giornali parlano già di una cometa e il Ministero attende la convalida della scoperta per decidere il futuro dell’istituto. La direttrice Vera Solis, però, ha chiesto di sospendere il decreto. Nell’archivio della valle ha trovato una segnalazione che potrebbe cambiare il nome dello scopritore.",
+    "Quando Mara ed Elias arrivano a Monte Alto, la neve sta per chiudere la strada. Vera è a terra nel laboratorio di proiezione. Sullo schermo trema ancora la luce di una lanterna. Del portatelai che ha mostrato poco prima al fotografo non c’è traccia."
   ],
   "hints": {
     "mara": {
@@ -16,9 +17,9 @@
           "printedPage": 72,
           "clues": "M1, M2",
           "levels": [
-            "Confronta le coordinate delle due stelle fisse a e b. Che cosa cambia allo stesso modo in entrambe? Non confrontare ancora le tracce con la terza lastra.",
-            "Le stelle si spostano di +2 in x e −1 in y. Sottrai quindi 2 alle x della lastra 2 e aggiungi 1 alle y. Q torna nella posizione iniziale; R non si è mai mosso sul vetro.",
-            "P passa da (3; 3) a (4; 4) nel riferimento della lastra 1. S passa da (5; 5) a (6; 6). Entrambe sono ancora possibili: comunica a Elias le coordinate per verificare la terza esposizione."
+            "Prendi le stelle fisse a e b come riferimenti. Misura lo spostamento fra la prima e la seconda lastra per entrambe.",
+            "Le due stelle si spostano di (+2; −1). Per riportare la seconda lastra alla prima, sottrai 2 a x e aggiungi 1 a y. Cerca una traccia ferma sul cielo e una ferma sul vetro.",
+            "P passa da (3; 3) a (4; 4) e S da (5; 5) a (6; 6). Comunica a Elias entrambe le coppie. Serve la terza esposizione per scegliere."
           ]
         }
       ],
@@ -30,9 +31,9 @@
           "printedPage": 74,
           "clues": "M4, M6, M5",
           "levels": [
-            "Non confrontare direttamente i valori di densità delle diverse lastre. Devi confrontare il corpo con le stelle nella sua stessa banda.",
-            "Per il blu ordina le stelle B, A, D, C; per il rosso C, B, A, D. Cerca poi le due stelle fra cui cade il valore del corpo in ogni banda.",
-            "Blu: A–D (25 < 37 < 48). Rosso: A–D (36 < 50 < 60). Comunica a Elias gli ordini completi delle stelle, i due intervalli e la posizione (2; 2)."
+            "Confronta l’intensità del corpo con quella delle stelle nella stessa banda. Il valore assoluto può cambiare da una lastra all’altra.",
+            "L’ordine delle stelle è B–A–D–C nel blu e C–B–A–D nel rosso. Cerca dove si colloca il corpo in ciascuno dei due ordini.",
+            "Il corpo cade tra A e D in entrambe le bande: 25 < 37 < 48 nel blu e 36 < 50 < 60 nel rosso. Comunica a Elias il risultato insieme alla posizione (2; 2)."
           ]
         }
       ],
@@ -44,9 +45,9 @@
           "printedPage": 76,
           "clues": "M7, M9, M8",
           "levels": [
-            "Non cercare il varco più vicino alla tacca. Il centro dell’ombra, il centro della guida e la sorgente luminosa appartengono alla stessa retta.",
-            "Parti dalla lanterna L, ottenuta dal plico A, e con un righello raggiungi la tacca 8 sullo schermo.",
-            "La retta passa per le guide di Dario (2; 2) e Miriam (4; 4). Non puoi scegliere tra loro senza la distanza ricavata da Elias."
+            "Disegna una sola retta tra la lanterna attiva e il centro dell’ombra. Cerca le guide attraversate dalla retta, anche lontano dallo schermo.",
+            "Dal plico selezionato ricavi la lanterna L. Uniscila con il righello alla tacca 8.",
+            "Sulla retta trovi due guide: (2; 2) e (4; 4). Comunica a Elias i due varchi e chiedigli quale distanza richiede l’altezza dell’ombra."
           ]
         }
       ]
@@ -60,9 +61,9 @@
           "printedPage": 73,
           "clues": "E1, E2",
           "levels": [
-            "La terza lastra non ha la stessa origine delle altre. Usa la prima come riferimento, non la seconda.",
-            "Rispetto alla prima lastra, a e b sulla terza si sono spostate di (−1; +2). Aggiungi 1 alla x e sottrai 2 alla y di ciascuna traccia.",
-            "P diventa (5; 5), coerente con (3; 3), (4; 4). S diventa (9; 1), incoerente con (5; 5), (6; 6). P si muove di (+1; +1) per intervallo; un intervallo prima della lastra 1 era in (2; 2)."
+            "Riporta la terza esposizione al riferimento della prima usando le due stelle fisse.",
+            "Sulla terza lastra le due stelle si sono spostate di (−1; +2). Correggi ogni traccia aggiungendo 1 a x e sottraendo 2 a y.",
+            "P termina in (5; 5), con lo stesso passo (+1; +1) delle prime due lastre. S finisce in (9; 1) e cambia passo. Risali di un intervallo da P (3; 3) per trovare (2; 2)."
           ]
         }
       ],
@@ -74,9 +75,9 @@
           "printedPage": 75,
           "clues": "E4, E5",
           "levels": [
-            "Prima elimina il plico con la posizione sbagliata. Per gli altri non guardare la densità isolata: identifica l’intervallo tra le stelle.",
-            "Per A e C, X è blu e Y è rosso; per B e D è il contrario. B ha il giusto intervallo blu, ma nel rosso è B–A. C ha il giusto intervallo rosso ma nel blu è B–A.",
-            "Solo A soddisfa posizione (2; 2), blu A–D e rosso A–D. È la segnalazione di Ada Neri. La lanterna è L e il portatelai è alto 2 dm."
+            "Confronta la posizione prevista con quelle dei plichi. Per riconoscere le bande, ordina le quattro stelle in X e Y.",
+            "X è blu in A e C. Y è blu in B e D. B ha il giusto intervallo nel blu, ma non nel rosso. C fallisce nel blu.",
+            "Solo A rispetta posizione (2; 2) e intervallo A–D in entrambe le bande. È la segnalazione di Ada Neri. Individua nel registro la lanterna L e l’altezza del telaio, 2 dm."
           ]
         }
       ],
@@ -88,9 +89,9 @@
           "printedPage": 77,
           "clues": "E7, E10, E8, E9, F3",
           "levels": [
-            "La misura 4 dm è l’altezza dell’ombra, non quella del telaio. Recupera l’altezza reale dal plico scelto.",
-            "Il telaio è alto 2 dm e l’ombra 4 dm. Applica la proporzione: 4 = 2 × 8 ÷ distanza. Oppure: un raddoppio dell’altezza indica metà della distanza dello schermo.",
-            "La distanza è 4 unità. Sono compatibili Miriam e Camilla. Incrocia con i due nomi di Mara: resta Miriam. Controlla F1–F3 e la ricevuta di consegna E10 per motivare l’accusa."
+            "Distingui i 4 dm dell’ombra dall’altezza reale del telaio. Recupera quest’ultima dal plico.",
+            "Il telaio da 2 dm proietta un’ombra da 4 dm su uno schermo distante 8 unità. Se l’altezza raddoppia, a quale distanza si trova il telaio?",
+            "La distanza è 4 unità. Due varchi la rispettano. Incrociali con la retta di Mara e usa F1–F3 per collegare quel passaggio all’aggressione."
           ]
         }
       ]

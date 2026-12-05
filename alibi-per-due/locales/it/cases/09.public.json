@@ -4,7 +4,8 @@
   "setting": "Orologeria Krenn · La notte prima della firma",
   "sceneAssetId": "case_09_scene",
   "introParagraphs": [
-    "La piazza del campanile era deserta. Dietro la vetrina dell’orologeria Krenn, quaranta anni di lavoro ticchettavano ancora. Anselm Krenn aveva costruito la propria fama sul Calibro K-9, un movimento sottile come nessun altro. Nei cataloghi figurava un solo nome. Nessuno ricordava Franz Zeller, che aveva lavorato al primo prototipo."
+    "Dietro la vetrina dell’orologeria Krenn, quarant’anni di lavoro ticchettano ancora. Nei cataloghi del Calibro K-9 figura il nome di Anselm Krenn. Franz Zeller, che contribuì al primo prototipo, è scomparso dalla storia dell’officina. Alla vigilia della vendita del marchio e del nuovo K-10, Anselm ritrova le carte originali di Franz e chiede al notaio di sospendere la firma.",
+    "Quando Mara ed Elias arrivano, l’apprendista Filippo li porta nello studio. Anselm è morto accanto al banco. Il carillon tace e sul feltro si vede lo spazio lasciato dalla cassetta di prova. Sul blocco c’è una frase rimasta a metà: «Il nome non è un prezzo»."
   ],
   "hints": {
     "mara": {
@@ -16,9 +17,9 @@
           "printedPage": 108,
           "clues": "M1, M2, M3",
           "levels": [
-            "Considera il rapporto fra denti delle ruote che si toccano. Le due ruote sullo stesso asse non cambiano la velocità.",
-            "Moltiplica 4 per a/b e poi per c/d. La ruota folle non modifica il risultato numerico.",
-            "A e C producono 8 giri; B e D ne producono 6. Comunica A e C a Elias."
+            "Segui le coppie che ingranano fra loro. Le ruote solidali sullo stesso asse compiono lo stesso numero di giri.",
+            "Parti dai quattro giri iniziali. Moltiplica per a/b e poi per c/d. I denti della ruota folle si semplificano nel calcolo.",
+            "A e C producono otto giri, B e D sei. Comunica a Elias i due movimenti compatibili con il collaudo."
           ]
         }
       ],
@@ -30,9 +31,9 @@
           "printedPage": 110,
           "clues": "M4, M5, M6",
           "levels": [
-            "Le note possono essere tutte più alte o più basse. Guarda quanto sale o scende il suono.",
-            "Sottrai ogni nota dalla successiva: il primo salto vale +2. Mantieni i segni.",
-            "Gli intervalli sono +2, −1, +2, −3. I e III li rispettano. Chiedi a Elias il ritmo."
+            "Confronta quanto sale o scende il suono. La melodia può iniziare da una nota diversa.",
+            "Sottrai ogni nota dalla successiva, conservando il segno. Il primo salto è +2.",
+            "Gli intervalli sono +2, −1, +2, −3. Corrispondono a I e III. Chiedi a Elias quali cilindri rispettano il ritmo."
           ]
         }
       ],
@@ -44,9 +45,9 @@
           "printedPage": 112,
           "clues": "M7, F4, M8, M9",
           "levels": [
-            "Il movimento C richiede due fori S. Cerca le posizioni nella tabella M8.",
-            "I fori S sono 3 e 6. Per ciascun estrattore sottrai al 3 la posizione del suo primo dente S; controlla anche il secondo.",
-            "Gli spostamenti S sono Davide 2, Marta 1, Irene 2, Hugo 1. Non scegliere prima del confronto con Elias."
+            "Una volta noto il movimento, leggi in M8 i fori della guida superiore. Poi confronta i denti S dei quattro estrattori.",
+            "I fori S sono 3 e 6. Per ciascun utensile trovi lo spostamento sottraendo dal 3 la prima tacca S. Verifica che il secondo dente vada sul 6.",
+            "La guida superiore richiede +2 per Davide, +1 per Marta, +2 per Irene e +1 per Hugo. Per scegliere serve la fila inferiore di Elias."
           ]
         }
       ]
@@ -60,9 +61,9 @@
           "printedPage": 109,
           "clues": "E1, E2, E3",
           "levels": [
-            "Un asse comune non inverte il verso. Conta solo i contatti fra ruote diverse.",
-            "Nei movimenti A e D la ruota folle aggiunge un contatto. B e C hanno due contatti.",
-            "B e C mantengono il verso. Con il risultato di Mara rimane C."
+            "Una coppia di ruote a contatto inverte il verso. Due ruote sullo stesso asse ruotano insieme.",
+            "La ruota folle aggiunge un contatto in A e D. In B e C i contatti sono due.",
+            "B e C mantengono il verso orario. Chiedi a Mara quale dei due compie anche gli otto giri richiesti."
           ]
         }
       ],
@@ -74,9 +75,9 @@
           "printedPage": 111,
           "clues": "E4, E5, E6",
           "levels": [
-            "Le righe indicano altezza; le colonne indicano il momento dell’attacco. Non confonderle.",
-            "Le distanze originali sono 1, 2, 1, 2. Ogni cilindro può moltiplicarle tutte per lo stesso fattore.",
-            "II ha distanze 1, 2, 1, 2; III ha 2, 4, 2, 4. Entrambi hanno il ritmo corretto. Con Mara resta III."
+            "Leggi le colonne degli attacchi, non le righe delle altezze. Conta la distanza fra una nota e la successiva.",
+            "Il ritmo originale ha distanze 1, 2, 1, 2. Ogni cilindro può aumentare tutte le distanze con lo stesso fattore.",
+            "II riproduce 1, 2, 1, 2. III riproduce 2, 4, 2, 4. Quale dei due conserva anche gli intervalli di Mara?"
           ]
         }
       ],
@@ -88,9 +89,9 @@
           "printedPage": 113,
           "clues": "E7, E8, E9, E10, F1, F4",
           "levels": [
-            "Il cilindro III dà i due fori I. Usa le posizioni I degli estrattori di Mara.",
-            "I fori I sono 6 e 8. Gli spostamenti I sono Davide 3, Marta 0, Irene 2, Hugo 3.",
-            "Solo Irene ha lo stesso spostamento S e I: 2. I quattro denti si trovano a S 3 e 6, I 6 e 8."
+            "Il cilindro montato fissa i due fori I. Usa i denti I dei quattro utensili e controlla ciascuna coppia.",
+            "I fori I sono 6 e 8. Servono +3 per Davide, 0 per Marta, +2 per Irene e +3 per Hugo.",
+            "Chiedi a Mara gli spostamenti per la guida superiore. L’utensile è rigido: occorre lo stesso spostamento per far entrare tutti e quattro i denti."
           ]
         }
       ]

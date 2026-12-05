@@ -136,8 +136,11 @@ export function validateAllLocales() {
         const pub = readJson(pubPath);
         validateAgainstReference(refPub, pub, `${locale}/cases/${id}.public.json`, errors);
         for (const inv of ['mara', 'elias']) {
-          for (const ph of ['phase1', 'phase2']) {
+          for (const ph of ['phase1', 'phase2', 'phase3']) {
             const groups = pub?.hints?.[inv]?.[ph] || [];
+            if (groups.length === 0) {
+              errors.push(`[${locale}] Case ${id} ${inv}.${ph} has no hints`);
+            }
             for (const g of groups) {
               if (!Array.isArray(g.levels) || g.levels.length !== 3) {
                 errors.push(`[${locale}] Case ${id} ${inv}.${ph} must have exactly 3 progressive levels`);
@@ -152,10 +155,9 @@ export function validateAllLocales() {
       } else {
         const sec = readJson(secPath);
         validateAgainstReference(refSec, sec, `${locale}/cases/${id}.secret.json`, errors);
-      }
-
-      if (!fs.existsSync(solDataPath)) {
-        errors.push(`Missing shared puzzle data: data/cases/${id}.solution.json`);
+        if (!sec.steps && !fs.existsSync(solDataPath)) {
+          errors.push(`Missing shared puzzle data: data/cases/${id}.solution.json`);
+        }
       }
 
       if (editionRoute?.code) {

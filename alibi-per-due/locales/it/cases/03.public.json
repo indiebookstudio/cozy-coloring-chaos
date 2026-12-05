@@ -4,7 +4,8 @@
   "setting": "Notturno 412 · La notte prima dell’udienza",
   "sceneAssetId": "case_03_scene",
   "introParagraphs": [
-    "Cinque anni prima, una campata del Viadotto San Marco era crollata durante il turno di lavoro. Undici operai erano morti. Il tribunale aveva archiviato l’inchiesta come una fatalità: il documento tecnico che avrebbe potuto dimostrare la responsabilità dell’impresa non era mai arrivato al giudice. L’ingegnere Emil Brandt aveva firmato il collaudo del viadotto. Da settimane chiedeva accesso ai vecchi archivi. Due giorni prima aveva scritto a Mara: «All’udienza di domani porterò qualcosa che non riguarda soltanto il crollo. Qualcuno ha fatto sparire una prova dopo la tragedia. Voglio consegnarvi gli originali perché non spariscano di nuovo.»"
+    "Cinque anni fa, il crollo di una campata del Viadotto San Marco ha ucciso undici operai. Il verbale che poteva provare le responsabilità dell’impresa non è mai arrivato al giudice. Ora il processo sta per riaprirsi ed Emil Brandt, l’ingegnere che firmò il collaudo, ha promesso a Mara di consegnarle gli originali.",
+    "I testimoni viaggiano nella carrozza 4 del Notturno 412. A Ponte Grigio il treno inverte la marcia. Dopo la ripartenza un guasto lascia il corridoio quasi al buio. Poco prima di Passo Corvo, due addetti danno l’allarme. Mara ed Elias trovano Brandt a terra nello scompartimento 3. Il portafoglio è intatto. Dalla valigetta manca il fascicolo destinato al giudice."
   ],
   "hints": {
     "mara": {
@@ -16,9 +17,9 @@
           "printedPage": 36,
           "clues": "M1, M2, M3, M4",
           "levels": [
-            "Il grido e il foglio teso collocano M1 durante l’aggressione. M4 riguarda una copia calpestata in precedenza, il cui margine fu staccato da Brandt: non sono due tracce della stessa aggressione.",
-            "Anita ha visto il petto di fronte e una R rovesciata nella stessa immagine. Chiedi a Elias come si spiega la lettera rovesciata. Rudi indica il lato della locomotiva, non un piede anatomico.",
-            "Trasmetti: scarpa sul lato della locomotiva, scarpe affiancate, bottoni visti insieme a una R rovesciata. Il riflesso e la manovra di Ponte Grigio devono essere ricostruiti da Elias."
+            "Lo strappo al grido e il foglio pestato durante il tè appartengono allo stesso momento? Comincia separando M1 da M4.",
+            "Anita vede insieme i bottoni e una R rovesciata. Chiedi a Elias dove si trova la targhetta. Rudi parla del lato della locomotiva, non di destra o sinistra.",
+            "Comunica a Elias che le scarpe erano affiancate e che il foglio era sotto quella verso la locomotiva. Dal riflesso e dalla manovra ricaverete quale piede fosse."
           ]
         }
       ],
@@ -30,9 +31,9 @@
           "printedPage": 38,
           "clues": "M5, M6, M7",
           "levels": [
-            "Tratta P–S come un blocco di due caselle consecutive. Prova a farlo partire nei quattro punti possibili.",
-            "Per ogni posizione del blocco, colloca V dopo S; poi colloca C e A negli spazi restanti, con C prima di A. Non usare supposizioni basate sul nome degli atti.",
-            "Le sei sequenze possibili sono CPSVA, CPSAV, CAPSV, PSCVA, PSCAV, PSVCA. Chiedi a Elias i suoi ordini possibili per individuare quella autentica."
+            "Tieni P e S unite, in quest’ordine. Sposta la coppia lungo il registro.",
+            "In ogni riga metti V dopo S, poi inserisci C e A negli spazi rimasti. C precede sempre A.",
+            "Mara può ottenere CPSVA, CPSAV, CAPSV, PSCVA, PSCAV e PSVCA. Confronta tutte e sei le sequenze con quelle di Elias."
           ]
         }
       ],
@@ -44,9 +45,9 @@
           "printedPage": 40,
           "clues": "M8, M9",
           "levels": [
-            "La finestra 3×3 può partire in una delle tre prime righe e delle tre prime colonne di ciascuna griglia 5×5. Il segno ? non vincola la cella.",
-            "Non cercare singoli segni isolati. Scegli un possibile angolo superiore sinistro e confronta tutte le celle leggibili; una sola differenza basta per scartare quella posizione.",
-            "Nei tuoi rilievi R1 coincide con Julian DX, a partire dalla riga 2, colonna 3; R2 coincide con Otto SX, riga 3, colonna 3. Comunica a Elias queste possibilità e confrontale con i suoi risultati, il piede e il numero 65 autentico."
+            "Appoggia idealmente la finestra 3×3 sull’impronta 5×5. L’angolo in alto a sinistra può trovarsi nelle prime tre righe e colonne.",
+            "Per ogni posizione confronta tutte le celle leggibili. Ignora soltanto il punto interrogativo e scarta la posizione appena trovi un segno diverso.",
+            "R1 corrisponde alla destra di Julian dalla riga 2, colonna 3. R2 alla sinistra di Otto dalla riga 3, colonna 3. Annota entrambe le corrispondenze e chiedi a Elias le sue."
           ]
         }
       ]
@@ -60,9 +61,9 @@
           "printedPage": 37,
           "clues": "E1, E2, E3",
           "levels": [
-            "Le estremità I e II restano fisse anche se il treno cambia senso. Ricostruisci la posizione della locomotiva dopo la manovra.",
-            "La targhetta è visibile dal corridoio solo nello specchio. Se Mara conferma che i bottoni erano nella stessa immagine riflessa, la persona guardava verso lo specchio, cioè il finestrino.",
-            "Dopo Ponte Grigio la locomotiva è sul lato II. Guardando il finestrino il lato II è la destra anatomica. Se Mara conferma che il foglio era sul lato locomotiva, la traccia pertinente è del piede destro."
+            "Le estremità I e II sono fisse rispetto alla carrozza. Cerca dove si aggancia la locomotiva dopo la manovra.",
+            "Dal corridoio la R è visibile soltanto nello specchio. Se i bottoni erano nella stessa immagine, il petto della persona era rivolto verso il finestrino.",
+            "La locomotiva è verso II. Guardando il finestrino, II si trova a destra. Se Mara conferma che il foglio era da quel lato, cercate un’impronta del piede destro."
           ]
         }
       ],
@@ -74,9 +75,9 @@
           "printedPage": 39,
           "clues": "E4, E5, E6, E7",
           "levels": [
-            "S può essere 63 o 65; A può essere 62 o 65. Scarta la coppia 65/65: due atti non possono avere lo stesso numero.",
-            "In ogni combinazione, V deve occupare la casella libera più a destra, perché C e P lo precedono. Scambia C e P nelle altre due caselle libere: avrai due ordini per ogni coppia ammessa.",
-            "I tuoi sei ordini sono CPSVA, PCSVA, CAPVS, PACVS, CASPV e PASCV. Soltanto uno deve essere presente anche nella lista di Mara. Il compenso al portatore del verbale suggerisce il motivo della sottrazione."
+            "S può essere 63 o 65 e A può essere 62 o 65. Elimina la coppia 65/65 perché due atti non possono occupare lo stesso posto.",
+            "Per ogni coppia rimasta, C e P precedono V. V va dunque nell’ultima casella libera. Scambia C e P nelle altre due.",
+            "Elias ottiene CPSVA, PCSVA, CAPVS, PACVS, CASPV e PASCV. Cerca l’unico ordine che compare anche nella lista di Mara. Poi rileggi la ricevuta del compenso."
           ]
         }
       ],
@@ -88,9 +89,9 @@
           "printedPage": 41,
           "clues": "E8, E9",
           "levels": [
-            "Fatti descrivere i frammenti da Mara prima del confronto. Mantieni l’orientamento della punta in alto.",
-            "Confronta ciascuna finestra trascritta con le nove posizioni possibili di entrambe le scarpe di Nora e di Tessa. Non scartare subito la scarpa sinistra: ti serve per confrontare le alternative.",
-            "Nei tuoi rilievi R1 coincide con Tessa SX, riga 3, colonna 1; R2 con Nora DX, riga 1, colonna 2. Chiedi a Mara i suoi riscontri. Soltanto dopo usa il reperto del prospetto autentico e il piede ricavato nell’indagine 1."
+            "Chiedi a Mara di descrivere entrambi i frammenti. Tieni la punta delle impronte in alto.",
+            "Prova la finestra nelle nove posizioni su ciascuna scarpa. Cerca tutte le coincidenze, anche sulle sinistre.",
+            "R1 coincide con la sinistra di Tessa dalla riga 3, colonna 1. R2 coincide con la destra di Nora dalla riga 1, colonna 2. Incrocia questi risultati con quelli di Mara, il prospetto autentico e il piede osservato."
           ]
         }
       ]

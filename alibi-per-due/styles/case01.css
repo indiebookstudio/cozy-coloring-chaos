@@ -273,6 +273,10 @@ a:focus-visible,
   color: var(--text-ivory);
 }
 
+.c01-brief + .c01-brief {
+  padding-top: 0;
+}
+
 @media (min-width: 640px) {
   .c01-brief {
     padding: 18px 22px 20px;
@@ -375,12 +379,6 @@ a:focus-visible,
   display: grid;
   grid-template-columns: 1fr;
   gap: 12px;
-}
-
-@media (min-width: 620px) {
-  .c01-spoiler-grid {
-    grid-template-columns: 1fr 1fr;
-  }
 }
 
 .c01-spoiler-entry {
@@ -1447,6 +1445,16 @@ a:focus-visible,
 }
 
 /* Epilogue */
+.c01-epilogue-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 340px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
 .c01-epilogue-prose p {
   margin: 0 0 14px;
   max-width: 68ch;

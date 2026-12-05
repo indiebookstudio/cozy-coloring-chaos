@@ -4,7 +4,8 @@
   "setting": "Grand Hotel Aurora · Una notte di neve",
   "sceneAssetId": "case_05_scene",
   "introParagraphs": [
-    "In inverno il Grand Hotel Aurora chiudeva le persiane sul lago. Quella sera di gennaio, invece, erano accese quattro camere e una suite. Beatrice Morel aveva affittato l’albergo per un incontro che non voleva tenere in città, lontano dai giornalisti e dai salotti letterari. Dieci anni prima le Edizioni Morel avevano pubblicato Lettere dall’inverno, un romanzo firmato A. Verner. Raccontava di una madre che attraversava un confine durante la guerra, con una valigia troppo piccola per la vita che stava lasciando. Era diventato il libro più venduto della casa editrice. Nessuno, fuori da una cerchia ristrettissima, aveva mai conosciuto l’autore."
+    "Quella notte, nel Grand Hotel Aurora, sono accese quattro camere e una suite. Beatrice Morel ha convocato quattro persone legate a Lettere dall’inverno, il romanzo che ha fatto la fortuna della sua casa editrice. Da dieci anni il nome dietro la firma A. Verner è un segreto. Ora dai conti è sparito anche il denaro accantonato per chi lo ha scritto.",
+    "Beatrice ha chiesto a Mara ed Elias di verificare le carte prima della vendita della casa editrice. Quando arrivano, la trovano accanto allo scrittoio della suite. La lampada è caduta e il ricevitore pende dal tavolo. Nella mano di Beatrice c’è una striscia di carta lacerata."
   ],
   "hints": {
     "mara": {
@@ -16,9 +17,9 @@
           "printedPage": 60,
           "clues": "M1, M4, M2, M3",
           "levels": [
-            "Non ordinare le strisce in base alle lettere A–F: sono etichette del repertorio. Cerca parole sovrapposte. Il frammento A lega due oggetti in modo che nessun altro lascito possa inserirsi fra loro.",
-            "Quaderno e chiave costituiscono un solo blocco Q–C. Le fotografie F e il medaglione M sono gli altri due blocchi. Disponi i tre blocchi in tutti gli ordini: QCFM, QCMF, FQCM, FMQC, MQCF, MFQC.",
-            "Il nome segue sempre i quattro oggetti, e la chiusura è NON LASCIARE CHE LO VENDANO. Chiedi a Elias i due vincoli: la sola successione compatibile è Q–C–F–M. Ricopia tutte e cinque le frasi con TI LASCIO ripetuto."
+            "Le lettere A–F servono a catalogare i frammenti. Cerca parole che compaiono alla fine di una striscia e all’inizio di un’altra.",
+            "I frammenti D e A tengono insieme quaderno e chiave. Sposta quel blocco intero, lasciando liberi fotografie e medaglione.",
+            "Le successioni sono QCFM, QCMF, FQCM, FMQC, MQCF e MFQC. Nome e frase finale seguono sempre i quattro oggetti. Chiedi a Elias quale ordine è compatibile con i ricordi."
           ]
         }
       ],
@@ -30,9 +31,9 @@
           "printedPage": 62,
           "clues": "M5, M8, M6, M7",
           "levels": [
-            "Non basta che due documenti portino lo stesso titolo: per la cessione servono le due firme sullo stesso originale. Non confondere una firma per procura con la firma personale di Irena.",
-            "Incrocia i numeri: la cessione n. 41 ha soltanto la firma di Irena, la n. 42 solo quella di Beatrice. Il mandato 17 è scaduto alla morte. Confronta le date delle designazioni con il 12 marzo e controlla la firma della revoca.",
-            "La designazione 23 è valida; la 29 è tardiva e la revoca 31 non reca la firma dell’autrice. Rimane in vigore la destinazione alla figlia. Formula: DIRITTI ALLA FIGLIA."
+            "Per una cessione valida servono entrambe le firme sullo stesso originale. Controlla chi ha firmato ciascun foglio.",
+            "Il n. 41 reca solo la firma di Irena, il n. 42 solo quella di Beatrice. Il mandato 17 cessa il 12 marzo. Verifica ora data e firma delle altre disposizioni.",
+            "La disposizione 23 è valida. La 29 è tardiva e la revoca 31 è firmata per procura. Comunica a Elias la formula DIRITTI ALLA FIGLIA."
           ]
         }
       ],
@@ -44,9 +45,9 @@
           "printedPage": 64,
           "clues": "M9, M12, M10, M11",
           "levels": [
-            "Prima scambiate i rilievi. Il testo è un’unica sequenza, formula seguita da dedica. Nessuna riga vuota; in ciascuna riga entra il massimo numero possibile di parole intere. La prima riga del modulo da 17 termina con ALLA.",
-            "Non occorre trascrivere ogni cella: segna il punto in cui la prossima parola non entra. Sul modulo da 17, la riga 3 finisce con TI ma la 5 con LE. Sul modulo da 21, la riga 3 finisce con CHIAVE e la 5 con LASCIO.",
-            "Né Elena né Greta soddisfano i due rilievi (riga 3 TI, riga 5 IL). Chiedi a Elias le sue due ricostruzioni: il colpevole è il proprietario dell’unico modulo che soddisfa entrambe le prove."
+            "Scrivi prima la formula, poi la dedica, in un’unica sequenza. Non lasciare righe vuote. La prima del modulo da 17 finisce con ALLA.",
+            "Conta lettere e spazi. Vai a capo soltanto quando la parola seguente non entra per intero. Cerca le terminazioni delle righe 3 e 5.",
+            "Sul modulo da 17 trovi TI e LE. Su quello da 21 trovi CHIAVE e LASCIO. Confronta il tuo rilievo con quello di Elias e chiedigli quali parole ottiene dai suoi moduli."
           ]
         }
       ]
@@ -60,9 +61,9 @@
           "printedPage": 61,
           "clues": "E1, E4, E2, E3",
           "levels": [
-            "Identifica le «cose» descritte senza nome: ciò che apre una porta è la chiave; ciò che mostra i visi della famiglia sono le fotografie. E1 stabilisce il loro ordine.",
-            "E2 dice che le fotografie non possono essere l’ultimo oggetto prima del nome. Chiedi a Mara la coppia inseparabile. Dopo aver trattato quaderno e chiave come blocco, ricava quale oggetto resta dopo le fotografie.",
-            "L’unico ordine è quaderno, chiave, fotografie, medaglione; poi nome e frase finale. Irena Vance è A. Verner. La trascrizione deve conservare ogni TI LASCIO."
+            "Quale oggetto apre una porta? Quale permette di vedere i volti della famiglia? E1 dice quale dei due viene prima.",
+            "Le fotografie non sono l’ultimo lascito prima del nome. Fatti dire da Mara quali due oggetti formano un blocco inseparabile.",
+            "L’ordine è quaderno, chiave, fotografie, medaglione. Il nome e la frase finale vengono dopo. Usa la ricevuta per identificare A. Verner e conserva ogni TI LASCIO nella trascrizione."
           ]
         }
       ],
@@ -74,9 +75,9 @@
           "printedPage": 63,
           "clues": "E5, E8, E6, E7",
           "levels": [
-            "I titoli nel registro non bastano a rendere validi gli atti. Chiedi a Mara le firme, la data della morte e l’ordine in cui il contratto impone di esaminare le disposizioni.",
-            "La cessione manca di un originale con entrambe le firme, il mandato cessa al decesso. Il deposito 29 è del 18 marzo, successivo al decesso. La revoca 31 fu depositata prima, ma è priva della firma personale necessaria.",
-            "La 23 resta valida, quindi DIRITTI ALLA FIGLIA è la formula da usare. Il conto transitorio fu alimentato dopo il decesso con il mandato ormai cessato. Felix e Greta erano abilitati: il dato contabile non dimostra chi ha commesso l’omicidio."
+            "I titoli nel registro identificano i documenti. Per stabilire l’effetto di ciascuno, chiedi a Mara le firme e la data della morte.",
+            "Il deposito 29 è del 18 marzo. La revoca 31 è anteriore alla morte, ma serve la firma personale di Irena. Verifica anche se esista una cessione valida.",
+            "La 23 resta in vigore e la formula è DIRITTI ALLA FIGLIA. Nel rendiconto cerca che cosa è accaduto dopo il 12 marzo e chi poteva operare sul conto."
           ]
         }
       ],
@@ -88,9 +89,9 @@
           "printedPage": 65,
           "clues": "E9, E12, E10, E11, F1, F4",
           "levels": [
-            "Fatti dare il rilievo di Mara e il testo completo. Non usare il 26 o il 22 come numero di parole: sono i posti per lettere e spazi. La parola successiva deve entrare per intero, con lo spazio che la precede.",
-            "Nel modulo da 26 la riga 3 finisce con LASCIO e la riga 5 con IL. Nel modulo da 22 la riga 3 finisce con TI e la riga 5 con IL. Entrambi sono compatibili con il tuo frammento, ma solo uno con quello di Mara.",
-            "Solo la scheda da 22 posti, quella di Felix, ha entrambe le terminazioni. I fatti F1–F4 escludono scambi e attribuiscono la scheda strappata alla persona presente alla colluttazione."
+            "Fatti leggere da Mara l’intero testo. Nelle larghezze 26 e 22 vanno contati sia i caratteri sia gli spazi.",
+            "Sul modulo da 26 le righe 3 e 5 finiscono con LASCIO e IL. Su quello da 22 finiscono con TI e IL. Il tuo frammento, da solo, ammette entrambi.",
+            "Chiedi a Mara quali parole finiscono sulla riga 3 delle due schede candidate. Poi leggi F1–F4 per capire perché il foglio apparteneva proprio alla persona presente nella suite."
           ]
         }
       ]

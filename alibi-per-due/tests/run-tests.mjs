@@ -76,10 +76,7 @@ test('Permanent IT code is 8-char cryptographic readable code and has 10 padded 
 
 // 3. Noindex, no-referrer, zero analytics, zero spoilers in HTML shells
 test('All 10 HTML entry shells have noindex, no-referrer, zero analytics, and zero culprit spoilers', () => {
-  const culprits = [
-    'Iris Bell', 'Alma Dorner', 'Julian Weber', 'Bruno Falk', 'Elena Vance',
-    'Oskar Holm', 'Cesare Conti', 'Silvia Corvi', 'Davide Orsi', 'Livia Valenti'
-  ];
+  const culprits = Object.keys(itEdition.cases).map((id) => readItalianCase(id, 'secret').culprit.name);
   for (let i = 1; i <= 10; i++) {
     const id = String(i).padStart(2, '0');
     const htmlPath = path.join(BASE_DIR, 'it', itEdition.code, `${id}.html`);
@@ -134,43 +131,61 @@ test('All ready editions pass strict i18n completeness validation', () => {
   assert.strictEqual(errors.length, 0, errors.join('; '));
 });
 
-// 7. Cross-investigator spoiler isolation in public.json hints
-test('Mara and Elias public hints never leak hidden results across investigators', () => {
-  const c3 = JSON.parse(fs.readFileSync(path.join(BASE_DIR, 'locales', 'it', 'cases', '03.public.json'), 'utf8'));
-  const c3MaraText = c3.hints.mara.phase1.map((g) => g.levels.join(' ')).join(' ');
-  assert(!c3MaraText.includes('23:02'), 'Case 03 Mara hint leaked Elias exact time 23:02');
+function readItalianCase(id, visibility) {
+  const file = path.join(BASE_DIR, 'locales', 'it', 'cases', `${id}.${visibility}.json`);
+  return JSON.parse(fs.readFileSync(file, 'utf8'));
+}
 
-  const c4 = JSON.parse(fs.readFileSync(path.join(BASE_DIR, 'locales', 'it', 'cases', '04.public.json'), 'utf8'));
-  const c4MaraP2Text = c4.hints.mara.phase2.map((g) => g.levels.join(' ')).join(' ');
-  assert(!c4MaraP2Text.includes('1947'), 'Case 04 Mara hint leaked Elias year 1947');
-  assert(!c4MaraP2Text.includes('1945'), 'Case 04 Mara hint leaked Elias year 1945');
+test('Italian hints and solutions are complete and free of production notes', () => {
+  const manifest = JSON.parse(fs.readFileSync(path.join(BASE_DIR, 'config', 'asset-manifest.json'), 'utf8'));
+  const productionNote = /\b(?:gemini|chatgpt|antigravity|claude|playtest|feedback|todo)\b|nota di collaudo|collaudo formale|revisione editoriale|difficolt[àa] percepita|manoscritto precedente/i;
 
-  const c9 = JSON.parse(fs.readFileSync(path.join(BASE_DIR, 'locales', 'it', 'cases', '09.public.json'), 'utf8'));
-  const c9MaraP1Text = c9.hints.mara.phase1.map((g) => g.levels[0] + ' ' + g.levels[1]).join(' ');
-  assert(!c9MaraP1Text.includes('solo Davide e Marta'), 'Case 09 Mara L1/L2 leaked 21:00 suspects');
+  for (const id of Object.keys(itEdition.cases)) {
+    const brief = readItalianCase(id, 'public');
+    const solution = readItalianCase(id, 'secret');
+    assert(!productionNote.test(JSON.stringify([brief, solution])), `Editorial residue in case ${id}`);
+    assert(!JSON.stringify(brief).includes(solution.culprit.name), `Verdict leaked in public data for case ${id}`);
+    assert.equal(manifest.assets[brief.sceneAssetId]?.caseId, id);
+    assert.equal(manifest.assets[`case_${id}_culprit`]?.role, 'culprit');
+    assert.equal(manifest.assets[solution.epilogue.assetId]?.role, 'epilogue');
+    for (const role of ['mara', 'elias']) {
+      const hints = Object.values(brief.hints[role]).flat();
+      assert.equal(hints.length, 3, `Missing ${role} investigation in case ${id}`);
+      assert(hints.every(({ levels }) => levels.length === 3 && levels.every((text) => text.trim())), `Missing hint in case ${id}`);
+    }
+    for (const step of solution.steps ?? []) {
+      for (const { blocks } of step.sections) {
+        for (const block of blocks) {
+          if (typeof block === 'string') continue;
+          assert(block.rows.length > 1, `Table without data in case ${id}`);
+          assert(block.rows.every((row) => row.length === block.rows[0].length), `Broken table in case ${id}`);
+        }
+      }
+    }
+  }
 });
 
-// 8. Mathematical & puzzle consistency checks on solution data
-test('Puzzle math checks (Cases 02, 03, 06, 07, 08, 09, 10) hold strictly', () => {
-  const s02 = JSON.parse(fs.readFileSync(path.join(BASE_DIR, 'data', 'cases', '02.solution.json'), 'utf8'));
-  assert.strictEqual(s02.diagrams.balance.bags.find((b) => b.blood).weightG, 45);
+test('Published solution tables agree with the decisive results of the final edition', () => {
+  const findRows = (id, heading) => readItalianCase(id, 'secret').steps
+    .flatMap(({ sections }) => sections.flatMap(({ blocks }) => blocks))
+    .find((block) => block.rows?.[0]?.[0] === heading).rows.slice(1);
 
-  const s06 = JSON.parse(fs.readFileSync(path.join(BASE_DIR, 'data', 'cases', '06.solution.json'), 'utf8'));
-  assert.strictEqual(s06.diagrams.power.totalWatts - s06.diagrams.power.domeWatts - s06.diagrams.power.sirenWatts, 670);
-
-  const s07 = JSON.parse(fs.readFileSync(path.join(BASE_DIR, 'data', 'cases', '07.solution.json'), 'utf8'));
-  const b1950 = s07.diagrams.wine.barrels.find((b) => b.year === 1950);
-  assert.strictEqual(b1950.harvest - b1950.shipped - b1950.loss, 120);
-  assert.strictEqual(b1950.measured - b1950.theoretical, 60);
-
-  const s08 = JSON.parse(fs.readFileSync(path.join(BASE_DIR, 'data', 'cases', '08.solution.json'), 'utf8'));
-  const badSeal = s08.diagrams.tide.seals.filter((s) => !s.valid);
-  assert.strictEqual(badSeal.length, 1);
-  assert.strictEqual(badSeal[0].code, '485-9');
-
-  const s10 = JSON.parse(fs.readFileSync(path.join(BASE_DIR, 'data', 'cases', '10.solution.json'), 'utf8'));
-  const visits = s10.diagrams.elevator.moves.filter((m) => m.floor === -1);
-  assert.deepStrictEqual(visits.map((v) => v.fromFloor), [1, 3]);
+  const transfers = findRows('02', 'Cliente');
+  assert.deepStrictEqual(transfers.filter((row) => row[3] < '21:44' && row[4] >= '21:42').map((row) => row[0]), ['Hanna']);
+  assert.deepStrictEqual(findRows('03', 'Numero')[0].slice(1), ['C', 'P', 'S', 'V', 'A']);
+  assert.equal(findRows('03', 'Reperto')[0][2], 'Julian · riga 2, colonna 3');
+  assert.equal(findRows('04', 'Persona').find((row) => row[2] === 'R4')[0], 'Sonia');
+  assert.deepStrictEqual(findRows('05', 'Scheda').filter((row) => row[2] === 'TI' && row[3] === 'IL').map((row) => row[0]), ['Felix']);
+  assert.deepStrictEqual(findRows('06', 'Varco').filter((row) => row[1] === 'Sì' && row[3] === '4 dm').map((row) => row[0]), ['Miriam']);
+  assert.equal(findRows('07', 'Lotto').reduce((total, row) => total + Number(row[1]), 0), 190);
+  assert.deepStrictEqual(findRows('07', 'Carafino').filter((row) => row[1] === '480 mg' && row[2] === '8 mg').map((row) => row[0]), ['Nadia']);
+  assert.deepStrictEqual(findRows('08', 'Partita').filter((row) => row.slice(1, 5).reduce((total, n) => total + Number(n), 0) === 7).map((row) => row[0]), ['C']);
+  assert.equal(findRows('08', 'Sportello').find((row) => row[1] === '4')[0], '3 · Agnese');
+  assert.deepStrictEqual(findRows('09', 'Utensile').filter((row) => row[3] === row[4]).map((row) => row[0]), ['Irene']);
+  const folds = findRows('10', 'Striscia');
+  assert.deepStrictEqual(folds.map((row) => row[3]), ['3, 2, 1, 4', '1, 4, 3, 2']);
+  const candidates = folds.map((row) => row[4].split(' · ')[2].split(' o '));
+  assert.deepStrictEqual(candidates[0].filter((name) => candidates[1].includes(name)), ['Livia']);
 });
 
 // 9. Local HTTP server route check

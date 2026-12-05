@@ -26,8 +26,9 @@ def main():
         if source_name.name == destination.name:
             continue
 
-        source_dir = edition_assets if len(source_name.parts) > 1 or source_name.stem.startswith("Apertura_") else figures
-        with Image.open(source_dir / source_name) as opened:
+        edition_source = edition_assets / source_name
+        source = edition_source if edition_source.is_file() else figures / source_name
+        with Image.open(source) as opened:
             picture = ImageOps.exif_transpose(opened).convert("RGB")
         max_width = 800 if asset["role"] in {"culprit", "investigator"} else 1400
         if picture.width > max_width:

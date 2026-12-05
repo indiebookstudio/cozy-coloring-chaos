@@ -4,7 +4,8 @@
   "setting": "Magazzino Doganale 4 · Una notte di nebbia",
   "sceneAssetId": "case_08_scene",
   "introParagraphs": [
-    "Nel porto la nebbia cancellava le gru prima ancora delle navi. Dal Magazzino 4 partivano medicinali, stoffe, caffè e ricambi; sulla carta ogni carico aveva un nome, una destinazione, un valore. Per Arturo Bardi, ispettore della Dogana, contava anche chi lo aspettava dall’altra parte del mare. Un’infermiera dell’ospedale di San Luca gli aveva scritto: alcuni flaconi venduti come penicillina non contenevano il principio attivo dichiarato. Bardi aveva ritrovato una traccia nei registri del porto e disposto un controllo su quattro partite di merci. Ciascuna comprendeva sei casse dichiarate. Una venticinquesima cassa, senza numero di manifesto, era comparsa al momento dell’ispezione. Bardi convocò quattro operatori e invitò Mara ed Elias a raggiungerlo prima della spedizione del mattino. «Non voglio soltanto sapere da dove viene quell’acqua», disse a Mara. «Voglio sapere chi ha già guadagnato sulla sua assenza.» Quando Gino, il guardiano, aprì il locale d’ispezione agli investigatori, il corpo di Bardi era accanto al banco. La cassa non dichiarata era aperta: tra la paglia, file di fiale. Una parte del cartellino di spedizione era rimasta nella mano dell’ispettore; il resto era scomparso."
+    "Nella nebbia del porto arrivano a malapena i rumori delle gru. Una lettera dall’ospedale di San Luca ha spinto l’ispettore Arturo Bardi a fermare quattro partite di merci. Alcuni flaconi venduti come penicillina non contengono il principio attivo dichiarato. Sui manifesti risultano ventiquattro casse, ma al Magazzino Doganale 4 ne trovano venticinque.",
+    "Bardi convoca quattro operatori e chiede a Mara ed Elias di arrivare prima della spedizione del mattino. Quando il guardiano Gino apre il locale d’ispezione, Bardi è a terra accanto al banco. La cassa priva di numero è aperta, piena di fiale. Nella mano dell’ispettore è rimasta metà di un cartellino."
   ],
   "hints": {
     "mara": {
@@ -16,9 +17,9 @@
           "printedPage": 96,
           "clues": "M1, M3, M2, F1, F2",
           "levels": [
-            "Non sommare le altezze della fotografia. Un cumulo alto tre può nascondere una pila alta uno o due. Il posto vuoto vale zero.",
-            "Per ogni posto, prendi il minore fra l’altezza frontale della sua colonna e quella laterale della sua fila. Ogni massimo osservato deve essere effettivamente raggiunto.",
-            "Per A il posto F2 vale 1; R2 è vuoto; R1 deve valere 3. F1 non può superare 2. Per raggiungere 6 serve F1=2. Per C il fronte e il fianco impongono F1=3, F2=2, R1=2: il totale è 7."
+            "Le sagome mostrano massimi. Una pila alta tre può nasconderne un’altra. Tratta un posto vuoto come zero.",
+            "Ogni posto può raggiungere al massimo il minore dei due limiti dati dalle viste. Controlla anche che ciascun massimo osservato sia raggiunto da almeno una pila.",
+            "In A, F2 vale 1, R2 è vuoto e R1 vale 3. F1 deve valere 2 per arrivare a sei casse. Per C usa lo stesso metodo. Chiedi a Elias le sue configurazioni."
           ]
         }
       ],
@@ -30,9 +31,9 @@
           "printedPage": 98,
           "clues": "M4, M6, M5",
           "levels": [
-            "Per ciascun sinistro chiediti separatamente: la consegna integrale è provata? L’indennizzo è stato riscosso e non annullato?",
-            "Una ricevuta priva di timbro autentico può essere sostituita da due copie indipendenti valide. Un accredito con restituzione non prova denaro trattenuto.",
-            "H2 non passa la via della ricevuta timbrata, ma le due copie attestano entrambe la consegna. L’accredito è assente, tuttavia chiedi a Elias se vi sia una compensazione accettata e uno storno."
+            "Per ciascun sinistro cerca due prove distinte: consegna integrale e indennizzo trattenuto.",
+            "Alla ricevuta con firma e timbro autentici possono sostituirsi due copie indipendenti. Distingui poi un accredito mai restituito da uno rimborsato.",
+            "Per H2 le due copie attestano la consegna. L’accredito manca. Chiedi a Elias se il registro indica una compensazione accettata e se è stata stornata."
           ]
         }
       ],
@@ -44,9 +45,9 @@
           "printedPage": 100,
           "clues": "M7, M9, M8, F3",
           "levels": [
-            "A–D sono le impostazioni del selettore, non gli sportelli. Prendi la riga C e segui ogni numero attraverso i quattro scambi.",
-            "Per C si incrociano 1–2, 3–4 e 1–3. Il quarto scambio 2–4 è rettilineo. Parti da 1, 2, 3, 4 e mantieni il numero se non appartiene alla coppia.",
-            "Le linee intermedie per sportelli 1, 2, 3, 4 sono rispettivamente 2, 3, 4, 1. Se Elias ti comunica la linea 4, lo sportello è il 3."
+            "A–D identificano le impostazioni del selettore. Gli sportelli sono numerati da 1 a 4. Usa la riga della partita che avete trovato.",
+            "In C avvengono gli incroci 1–2, 3–4 e 1–3. Il 2–4 è rettilineo. Parti da ogni sportello e aggiorna la linea uno scambio alla volta.",
+            "Gli sportelli 1, 2, 3 e 4 portano rispettivamente alle linee 2, 3, 4 e 1. Fatti dire da Elias quale linea conduce alla vaschetta osservata."
           ]
         }
       ]
@@ -60,9 +61,9 @@
           "printedPage": 97,
           "clues": "E1, E3, E2, F1, F2",
           "levels": [
-            "La sagoma F non è la prima colonna: è il massimo dei due posti della fila frontale. R è la fila retrostante.",
-            "In B F1 è vuoto e in D R1 è vuoto. Comunica a Mara prima le altezze F, poi R. Usa anche i massimi frontali.",
-            "B ha tre posti occupati alti al massimo 2; per fare almeno 6 devono essere tutti 2. D: F1=3, F2=2, R1=0, R2=1. Entrambi fanno 6; la partita extra è C."
+            "Nella vista laterale, F e R sono le altezze massime delle file frontale e posteriore. Non sono i nomi delle colonne.",
+            "In B il posto F1 è vuoto. In D è vuoto R1. Incrocia questi zeri con i massimi di ciascuna fila e con i massimi frontali di Mara.",
+            "B ha tre pile alte due. D ha altezze 3, 2, 0 e 1. Entrambi fanno sei. Comunica i due totali a Mara e confrontali con i suoi."
           ]
         }
       ],
@@ -74,9 +75,9 @@
           "printedPage": 99,
           "clues": "E4, E6, E5",
           "levels": [
-            "Non basta una sola delle due prove. Per l’invio G servono consegna integrale e indennizzo effettivo trattenuto nella stessa pratica.",
-            "H1 non ha la firma autenticata e manca la copia dell’ospedale. H3 ha ricevuta valida, ma verifica la restituzione. H4 non ha compensazione.",
-            "H2 è consegnato integralmente grazie alle due copie, e la compensazione accettata non è stata restituita né stornata. È la sola pratica che soddisfa entrambi i requisiti. Il selettore è G."
+            "In una stessa pratica devi trovare consegna integrale e liquidazione rimasta al beneficiario. Cerca separatamente le due condizioni.",
+            "H1 ha una sola copia valida. H3 ha la ricevuta, ma l’indennizzo è stato restituito. H4 non ha accredito né compensazione.",
+            "Per H2, chiedi a Mara se la consegna è provata. Il registro conferma che la compensazione è stata accettata e mai stornata. Applicate la regola di Bardi per scegliere il selettore."
           ]
         }
       ],
@@ -88,9 +89,9 @@
           "printedPage": 101,
           "clues": "E7, E10, E8, E9",
           "levels": [
-            "Parti dalla vaschetta 1. In un incrocio il numero torna al compagno della coppia; in un rettilineo non cambia. Leggi da destra a sinistra.",
-            "Nella riga G il 2–4 non cambia 1. Lo scambio 1–3 lo riporta a 3. Lo scambio 3–4 lo riporta a 4; il 1–2 non cambia 4.",
-            "La linea di ingresso della seconda sezione è 4. Chiedi a Mara quale sportello finisce lì. Il percorso deve tornare alla vaschetta 1 se lo percorrete in avanti."
+            "Parti dalla vaschetta 1 e risali da destra a sinistra. A un incrocio passa all’altro numero della coppia. Su un tratto rettilineo conserva il numero.",
+            "Con G, il 2–4 lascia invariato 1. L’incrocio 1–3 ti riporta a 3 e il 3–4 a 4. Il 1–2 lascia invariato 4.",
+            "L’ingresso della seconda sezione è sulla linea 4. Chiedi a Mara quale sportello arriva fin lì. Ripercorrete poi entrambe le sezioni in avanti."
           ]
         }
       ]

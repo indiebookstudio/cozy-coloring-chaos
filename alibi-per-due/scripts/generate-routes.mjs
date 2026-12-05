@@ -94,7 +94,7 @@ function loadOrCreateRoutes() {
 }
 
 function renderEntryHtml({ locale, caseId, loadingLabel, noscriptLabel }) {
-  const assetVersion = locale === 'it' ? '4' : ASSET_VERSION;
+  const assetVersion = locale === 'it' ? '5' : ASSET_VERSION;
   return `<!DOCTYPE html>
 <html lang="${locale}">
 <head>

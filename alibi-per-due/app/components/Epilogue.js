@@ -9,7 +9,7 @@ export function renderEpilogueView({
   onBackToMenu
 }) {
   const asset = assets[epilogue.assetId];
-  const alt = t('alt.epilogueImageTemplate', { title: epilogue.title });
+  const alt = epilogue.imageAlt || t('alt.epilogueImageTemplate', { title: epilogue.title });
 
   const sheet = el('article', { className: 'ivory-sheet' }, [
     el('p', { className: 'section-kicker', text: `${t('caseLabel')} ${casePublic.caseId} · ${t('epilogue.badge')}` }),

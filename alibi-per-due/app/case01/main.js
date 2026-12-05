@@ -11,7 +11,7 @@ import {
 const BASE_PATH = '/alibi-per-due';
 const LOCALE = 'it';
 const CASE_ID = '01';
-const ASSET_V = '2.3';
+const ASSET_V = '2.4';
 
 const VIEWS = {
   MENU: 'menu',
@@ -143,8 +143,8 @@ async function boot() {
       ? 'Aprire la soluzione completa?'
       : 'Aprire l’epilogo «Il nome sbagliato»?';
     const bodyText = isSolution
-      ? 'Questa sezione rivela l’identità del colpevole, i calcoli completi, le tabelle, i diagrammi e tutte le sette parti della soluzione. Apri solo dopo aver completato il verbale.'
-      : 'L’epilogo narrativo rivela la confessione e l’esito del caso. Conferma di voler leggere il racconto conclusivo.';
+      ? 'Avete completato il verbale di accusa? Qui trovate il nome del colpevole e tutti i passaggi dell’indagine.'
+      : 'L’epilogo racconta che cosa è accaduto dopo l’accusa e rivela l’esito dell’indagine.';
     const confirmLabel = isSolution
       ? 'Conferma e apri la soluzione'
       : 'Conferma e apri l’epilogo';
@@ -169,6 +169,8 @@ async function boot() {
         confirmBtn.textContent = 'Apertura in corso…';
         try {
           await ensureSecretLoaded();
+          state.loadingSpoiler = false;
+          if (activeDialog !== dialog) return;
           if (isSolution) {
             state.solutionUnlocked = true;
             state.view = VIEWS.SOLUTION;
@@ -176,7 +178,6 @@ async function boot() {
             state.epilogueUnlocked = true;
             state.view = VIEWS.EPILOGUE;
           }
-          state.loadingSpoiler = false;
           closeModal(false);
           setHashForView(state.view);
           render();
@@ -265,7 +266,7 @@ async function boot() {
           decoding: 'async'
         })
       ]),
-      el('p', { className: 'c01-brief', text: casePublic.introParagraphs[0] })
+      ...casePublic.introParagraphs.map((text) => el('p', { className: 'c01-brief', text }))
     ]);
 
     const roleChoices = el('section', { className: 'c01-section', 'aria-labelledby': 'c01-roles-heading' }, [
@@ -317,7 +318,7 @@ async function boot() {
     ]);
 
     const spoilerSection = el('section', { className: 'c01-section c01-spoiler-zone', 'aria-labelledby': 'c01-spoiler-heading' }, [
-      el('h2', { id: 'c01-spoiler-heading', className: 'c01-section-heading', text: 'Fine dell’indagine · Sezioni con conferma' }),
+      el('h2', { id: 'c01-spoiler-heading', className: 'c01-section-heading', text: 'Fine dell’indagine' }),
       el('div', { className: 'c01-spoiler-grid' }, [
         el('button', {
           type: 'button',
@@ -325,17 +326,8 @@ async function boot() {
           onClick: (e) => openConfirmDialog({ kind: 'solution', triggerEl: e.currentTarget })
         }, [
           el('span', { className: 'c01-spoiler-tag', text: 'Fascicolo riservato' }),
-          el('span', { className: 'c01-spoiler-title', text: 'Soluzione completa' }),
-          el('span', { className: 'c01-spoiler-desc', text: 'Tutti i sette passaggi, tabelle e diagrammi. Richiede conferma esplicita.' })
-        ]),
-        el('button', {
-          type: 'button',
-          className: 'c01-spoiler-entry',
-          onClick: (e) => openConfirmDialog({ kind: 'epilogue', triggerEl: e.currentTarget })
-        }, [
-          el('span', { className: 'c01-spoiler-tag', text: 'Epilogo narrativo' }),
-          el('span', { className: 'c01-spoiler-title', text: 'Epilogo · Il nome sbagliato' }),
-          el('span', { className: 'c01-spoiler-desc', text: 'Racconto conclusivo integrale. Accesso separato con conferma esplicita.' })
+          el('span', { className: 'c01-spoiler-title', text: 'Soluzione ed epilogo' }),
+          el('span', { className: 'c01-spoiler-desc', text: 'Aprite il fascicolo dopo aver completato il verbale di accusa.' })
         ])
       ])
     ]);
@@ -783,8 +775,9 @@ async function boot() {
   }
 
   function renderEpilogueView() {
-    const { casePublic, caseSecret } = state;
+    const { casePublic, caseSecret, assets } = state;
     const ep = caseSecret.epilogue;
+    const image = assets[ep.assetId];
 
     const topNav = el('nav', { className: 'c01-nav-row', 'aria-label': 'Navigazione epilogo' }, [
       el('button', {
@@ -812,6 +805,13 @@ async function boot() {
       el('p', { className: 'c01-kicker', text: `CASO ${casePublic.caseId} · SPOILER · EPILOGO` }),
       el('h1', { className: 'c01-sheet-h1', text: ep.title }),
       el('p', { className: 'c01-sheet-sub', text: ep.subtitle }),
+      el('img', {
+        className: 'c01-epilogue-image',
+        src: image.path,
+        width: image.width,
+        height: image.height,
+        alt: 'Il Teatro del Porto al termine della serata'
+      }),
       el('div', { className: 'c01-epilogue-prose' }, ep.paragraphs.map((p) => el('p', { text: p }))),
       el('div', { className: 'c01-epilogue-actions' }, [
         el('button', {

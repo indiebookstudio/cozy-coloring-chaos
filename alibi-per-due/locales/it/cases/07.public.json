@@ -4,7 +4,8 @@
   "setting": "Tenuta Valbruna · Una sera di vendemmia",
   "sceneAssetId": "case_07_scene",
   "introParagraphs": [
-    "Nella cantina scavata sotto la collina si sentiva ancora l’odore della vendemmia. Lorenzo Valbruna aveva fatto incidere sulle botti i nomi delle annate, mai quelli di chi aveva vendemmiato. Eppure una parte di quel vino non era sua."
+    "In cantina si sente ancora l’odore della vendemmia. Dopo una gelata, il fratello di Lorenzo Valbruna aveva istituito una riserva di vino per le famiglie dei braccianti rimasti senza paga. Da quando Lorenzo ha preso in mano la tenuta, le famiglie non hanno più visto un rendiconto. Ora la banca minaccia di prendere i vigneti e quattro lotti ottenuti dalla riserva sono appena stati venduti all’asta.",
+    "Lorenzo ha chiesto a Mara ed Elias di raggiungerlo prima delle consegne dell’alba. Ettore li aspetta sulla soglia. Lorenzo è morto al tavolo delle degustazioni. Vicino alla mano ha un tappo di sughero. La bottiglietta che aveva preparato per gli investigatori è sparita."
   ],
   "hints": {
     "mara": {
@@ -16,9 +17,9 @@
           "printedPage": 84,
           "clues": "M1, M2",
           "levels": [
-            "Concentrati sul vino delle famiglie. Il vino della tenuta è stato aggiunto attraverso un’altra linea: non entra nei quattro conti dei contatori.",
-            "A+B è la differenza fra 190 e 90; C+D è ciò che resta. Le due linee ti danno altre due somme. Non sai ancora come dividere ciascuna coppia.",
-            "A+B=100; C+D=90; A+C=90; B+D=100. Chiedi a Elias la differenza B/D. Ricava le due quantità, ma prova entrambe le assegnazioni; le altre due vengono per sottrazione."
+            "Segui soltanto le letture della botte delle famiglie. Il vino della tenuta entra da un’altra linea.",
+            "Dopo A e B il contatore scende da 190 a 90. Questi due lotti ricevono quindi 100 L. Gli ultimi 90 L vanno a C e D. Ricava altre due somme dalle due linee.",
+            "A+B=100, C+D=90, A+C=90 e B+D=100. Chiedi a Elias di quanto differiscono B e D, poi prova entrambe le possibili assegnazioni."
           ]
         }
       ],
@@ -30,9 +31,9 @@
           "printedPage": 86,
           "clues": "M3, M5, M4",
           "levels": [
-            "Un’offerta per due lotti vale per entrambi, non due volte. La busta 12 non è ammessa, anche se il prezzo è allettante.",
-            "Somma tutte le singole, poi per ciascuna coppia aggiungi i prezzi dei due lotti non inclusi. Elias esamina le altre forme di assegnazione.",
-            "Il massimo fra una coppia e due singole è 1.320 (07 + 01 + 02). Chiedi a Elias se due coppie possono batterlo. Confronta la nuova assegnazione con il verbale, non soltanto i prezzi."
+            "Controlla prima i depositi. Il prezzo di una coppia vale per entrambi i lotti insieme. La busta 12 manca del deposito.",
+            "Confronta le quattro offerte singole con ciascuna coppia più le due singole rimaste fuori. Lascia a Elias il confronto con le coppie complementari.",
+            "Il tuo massimo è 1.320 con CD e le offerte singole per A e B (07 + 01 + 02). Chiedi a Elias se ha trovato un totale più alto. Poi confrontate i lotti assegnati, non solo il prezzo."
           ]
         }
       ],
@@ -44,9 +45,9 @@
           "printedPage": 88,
           "clues": "M6, M7, F4",
           "levels": [
-            "Distingui i mg presenti nel liquido recuperato dai mg per 100 mL. Il carafino non conteneva 100 mL.",
-            "Il volume del carafino è 150−100=50 mL. Gli zuccheri totali sono 400×150/100=600 mg. Sottrai i mg di zuccheri del lotto identificato nell’indagine 2.",
-            "Se avete scelto D, il campione apporta 360 mg. Restano 240 mg in 50 mL: per 100 mL sono 480 mg. Chiedi a Elias quali due carafini hanno quel valore."
+            "Trasforma la concentrazione in quantità prima di sottrarre. Ti servono i mg effettivi nei 150 mL della bacinella.",
+            "Il carafino contiene 50 mL. Nei 150 mL recuperati ci sono 600 mg di zuccheri. Sottrai la quantità nei 100 mL della controprova scelta.",
+            "Con D restano 240 mg in 50 mL, cioè 480 mg/100 mL. Cerca i carafini con quella misura e comunica a Elias entrambi i nomi."
           ]
         }
       ]
@@ -60,9 +61,9 @@
           "printedPage": 85,
           "clues": "E1, E3, E2",
           "levels": [
-            "La maggioranza significa più di metà del volume finale, non più di metà della riserva iniziale.",
-            "Chiedi a Mara B+D. Togli 20 alla somma e dividi per due: trovi la quantità minore. L’altra è maggiore di 20. Provale in entrambi i lotti.",
-            "Le ipotesi sono (A,B,C,D)=(60,40,30,60) o (40,60,50,40). La seconda richiede 40 L della tenuta in A, oltre il limite di 30. Confronta le quantità della prima con metà dei volumi."
+            "Per capire se un lotto è a maggioranza della riserva, confronta i suoi litri con metà del volume finale.",
+            "Fatti dare B+D. Sottrai 20 alla somma e dividi per due per trovare la quantità minore. L’altra è maggiore di 20.",
+            "Le ipotesi (A,B,C,D) sono (60,40,30,60) e (40,60,50,40). La seconda richiede 40 L della tenuta in A, oltre il limite di 30. Con la prima confronta ogni valore con metà del lotto."
           ]
         }
       ],
@@ -74,9 +75,9 @@
           "printedPage": 87,
           "clues": "E4",
           "levels": [
-            "L’offerta 07 ha un deposito valido. Non escluderla soltanto perché non compare nel verbale.",
-            "Prova le tre coppie complementari: AB+CD, AC+BD, AD+BC. Poi la terna ABC più D. Chiedi a Mara il massimo fra le altre forme.",
-            "AB+CD vale 800+570=1.370. Supera il massimo di Mara, 1.320. Il verbale assegnava C e D alle buste singole: sono i due lotti da incrociare con quelli della prima indagine."
+            "La busta 07 ha un deposito valido. Inseriscila nel confronto anche se il verbale la ignora.",
+            "Prova AB con CD, AC con BD e AD con BC. Controlla anche ABC più D e confronta i totali con quello di Mara.",
+            "AB e CD raggiungono 1.370, più di 1.320. Nel verbale C e D erano andati ad altri. Quale dei due lotti rispetta anche il criterio della prima indagine?"
           ]
         }
       ],
@@ -88,9 +89,9 @@
           "printedPage": 89,
           "clues": "E5, E8, E6, E7, F1, F4",
           "levels": [
-            "Usa il volume che Mara ha ricostruito. Non confrontare direttamente i valori della miscela e dei carafini.",
-            "I cloruri totali sono 8×150/100=12 mg. Sottrai quelli di 100 mL della controprova, poi dividi per il volume del carafino e moltiplica per 100.",
-            "La controprova D apporta 8 mg. Restano 4 mg in 50 mL, ossia 8 mg/100 mL. Cerca i due nomi con quel valore e trova l’unico nome comune con i due di Mara."
+            "Per confrontare i cloruri, esprimi prima in mg la quantità nell’intero liquido. I volumi sono quelli ricavati da Mara.",
+            "Nella bacinella ci sono 12 mg di cloruri. Sottrai il contributo dei 100 mL di controprova, poi riporta i mg rimanenti da 50 a 100 mL.",
+            "Con D rimangono 4 mg in 50 mL, cioè 8 mg/100 mL. I carafini con quel valore sono due. Incrocia i nomi con i due risultati di Mara."
           ]
         }
       ]
