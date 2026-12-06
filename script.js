@@ -2074,11 +2074,11 @@ function updateFreeSampleModalTranslations(t) {
 }
 
 /**
- * Helper to determine if a book should be visible for the current site language.
+ * International coloring titles remain visible for every edition preference.
  */
 function isBookVisibleForLanguage(book, lang) {
   const edition = window.CCCPreferences?.state.bookLanguage || 'all';
-  return edition === 'all' || book.langCode === edition;
+  return window.CCCCatalog.isVisible(book, edition);
 }
 
 window.isBookVisibleForLanguage = isBookVisibleForLanguage;

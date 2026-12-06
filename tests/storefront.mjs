@@ -50,7 +50,7 @@ try {
 const heroCtx={window:{BOOKS:catalog.books,CCCCatalog:catalog,CCCPreferences:{state:{uiLocale:'de',bookLanguage:'fr',marketplace:'es'}}},sessionStorage:{getItem:()=>null,setItem(){}},currentLanguage:'de'};
 const heroSource=read('campaign.js');vm.runInNewContext(heroSource.slice(0,heroSource.indexOf('// 7. CAROUSEL RUNTIME')),heroCtx);
 assert.equal(vm.runInNewContext('getResolvedPlannerId("de")',heroCtx),'jai-une-memoire-de-merde');
-assert.equal(vm.runInNewContext('getOrderForLocale("de").length',heroCtx),1);
+assert(vm.runInNewContext('getOrderForLocale("de").includes("02-lucas-agenda")',heroCtx));
 assert(vm.runInNewContext('resolveSlide("02-lucas-agenda","de").desktopAsset',heroCtx).includes('-fr-desktop'));
 heroCtx.window.CCCPreferences.state.bookLanguage='it';
 assert(vm.runInNewContext('resolveSlide("02-lucas-agenda","fr").desktopAsset',heroCtx).endsWith('02-lucas-agenda-desktop.webp'));
@@ -64,3 +64,16 @@ for(const ui of ['it','en','de','fr','es','nl','pl','sv','ja'])for(const edition
  for(const slide of slides){assert(slide.title&&slide.cta,`${ui}/${edition}`);assert(fs.existsSync(slide.desktopAsset),slide.desktopAsset);assert(fs.existsSync(slide.mobileAsset),slide.mobileAsset);}
 }
 console.log('PASS: all 45 interface/edition combinations resolve complete hero copy and existing desktop/mobile assets.');
+
+const international=catalog.books.filter(book=>['Isaac McClour','Lucia C. Marcos'].includes(book.author));
+assert.equal(international.length,11);
+for(const edition of ['en','it','fr','es','all']){
+ for(const book of international)assert(catalog.isVisible(book,edition),`${book.id}/${edition}`);
+ for(const book of catalog.books.filter(b=>!international.includes(b)))assert.equal(catalog.isVisible(book,edition),edition==='all'||book.langCode===edition);
+ heroCtx.window.CCCPreferences.state.bookLanguage=edition;
+ for(const locale of ['it','en','de','fr','es','nl','pl','sv','ja']){
+  const ids=vm.runInNewContext(`getOrderForLocale("${locale}")`,heroCtx);
+  for(const id of ['03-isaac-cozy','04-lucia-pixel','06-italian-girls','07-paws-duo','08-regali-internazionali'])assert(ids.includes(id),`${locale}/${edition}/${id}`);
+ }
+}
+console.log('PASS: all 11 international coloring books and their hero banners remain visible in every interface/edition combination.');

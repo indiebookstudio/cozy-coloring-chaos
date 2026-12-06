@@ -580,5 +580,7 @@ for (const book of CATALOG_BOOKS) {
  VERIFIED_AMAZON_OFFERS[book.id]=Object.fromEntries(markets.map(m=>[m,`https://www.amazon.${domains[m]}/dp/${book.asin}`]));
 }
 window.CCCCatalog = { books: CATALOG_BOOKS, offers: VERIFIED_AMAZON_OFFERS,
+ isInternational(book) { return ['Isaac McClour','Lucia C. Marcos'].includes(book.author); },
+ isVisible(book, edition = 'all') { return this.isInternational(book) || edition === 'all' || book.langCode === edition; },
  offer(book, market) { const offers=VERIFIED_AMAZON_OFFERS[book.id]||{}; const url=offers[market]||Object.values(offers)[0]||null; return {url, exact:!!offers[market], lulu:book.luluUrl||null}; }
 };

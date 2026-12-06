@@ -58,3 +58,7 @@ Screenshot fuori dal repository, nella cartella delle visualizzazioni di questa 
 ## Passo successivo
 
 Revisione visiva di Marco nell'anteprima locale. Prima di pubblicare: approvazione del risultato e, con sessione autorizzata, eventuale prova di consegna reale del sample e importazione TikTok reale. Nessun deploy automatico fa parte di questa consegna.
+
+## Correzione: libri internazionali
+
+Gli 11 titoli di Isaac McClour e Lucia C. Marcos restano visibili con qualsiasi paese, lingua dell'interfaccia e lingua dei libri. La stessa regola centralizzata in `catalog.js` vale per catalogo, conteggi e banner. La lingua dei libri continua a selezionare le edizioni dei titoli non internazionali; marketplace e lingua dell'interfaccia restano indipendenti. Nessuna traduzione o offerta commerciale aggiunta.

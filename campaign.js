@@ -736,7 +736,7 @@ function trackCampaignEvent(action, params) {
 // ============================================================================
 function getOrderForLocale(locale) {
   const editionLanguage=window.CCCPreferences?.state.bookLanguage || 'all';
-  const eligible = [...new Set([...(ELIGIBLE_SLIDES_BY_LOCALE[locale] || ELIGIBLE_SLIDES_BY_LOCALE.en),'02-lucas-agenda'])].filter(id=>{const base=SLIDE_DEFINITIONS.find(s=>s.id===id);return base.bookIds.some(bookId=>{const resolved=bookId==='planner-lucas'?getResolvedPlannerId(locale):bookId;const book=window.BOOKS.find(b=>b.id===resolved);return book && (editionLanguage==='all'||book.langCode===editionLanguage);});});
+  const eligible = [...new Set([...(ELIGIBLE_SLIDES_BY_LOCALE[locale] || ELIGIBLE_SLIDES_BY_LOCALE.en),'02-lucas-agenda'])].filter(id=>{const base=SLIDE_DEFINITIONS.find(s=>s.id===id);return base.bookIds.some(bookId=>{const resolved=bookId==='planner-lucas'?getResolvedPlannerId(locale):bookId;const book=window.BOOKS.find(b=>b.id===resolved);return book && window.CCCCatalog.isVisible(book,editionLanguage);});});
   const storageKey = 'ccc_xmas_2026_order_' + locale + '_' + editionLanguage;
   let savedOrder = null;
 
