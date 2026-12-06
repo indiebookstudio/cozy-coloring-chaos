@@ -48,577 +48,7 @@ let booksWithFanVideos = new Set(['cozy-terror']);
 // ============================================================================
 // ADD OR EDIT BOOKS HERE
 // ============================================================================
-const BOOKS = window.BOOKS = [
-  {
-    id: "the-horror-pixel-show",
-    title: "The Horror Pixel Show",
-    subtitle: "66 Nightmares to Color by Number | A Horror Mystery Mosaic Coloring Book | Diamond-Shaped Designs | Monsters, Creatures & Dark Fantasies",
-    author: "Lucia C. Marcos",
-    category: "pixel-art",
-    language: "English",
-    langCode: "en",
-    cover: "assets/books/The.Horror.Pixel.Show/Front.Cover.png",
-    samplePdf: "assets/books/The.Horror.Pixel.Show/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/The.Horror.Pixel.Show/Front.Cover.png",
-      "assets/books/The.Horror.Pixel.Show/2.png",
-      "assets/books/The.Horror.Pixel.Show/3.png",
-      "assets/books/The.Horror.Pixel.Show/4.png",
-      "assets/books/The.Horror.Pixel.Show/6.png",
-      "assets/books/The.Horror.Pixel.Show/7.png",
-      "assets/books/The.Horror.Pixel.Show/9.png",
-      "assets/books/The.Horror.Pixel.Show/10.png",
-      "assets/books/The.Horror.Pixel.Show/12.png",
-      "assets/books/The.Horror.Pixel.Show/13.png",
-      "assets/books/The.Horror.Pixel.Show/15.png",
-      "assets/books/The.Horror.Pixel.Show/Back.Cover.png"
-    ],
-    colored: [
-      "assets/books/The.Horror.Pixel.Show/Colored/8.png",
-      "assets/books/The.Horror.Pixel.Show/Colored/14.png",
-      "assets/books/The.Horror.Pixel.Show/Colored/23.png",
-      "assets/books/The.Horror.Pixel.Show/Colored/53.png",
-      "assets/books/The.Horror.Pixel.Show/Colored/89.png",
-      "assets/books/The.Horror.Pixel.Show/Colored/128.png",
-      "assets/books/The.Horror.Pixel.Show/Colored/164.png",
-      "assets/books/The.Horror.Pixel.Show/Colored/200.png"
-    ],
-    defaultMarket: "us",
-    asin: "B0HK8WDHM1",
-    isNew: true
-  },
-  {
-    id: "cozy-terror",
-    title: "Cozy Terror",
-    subtitle: "Bold & Terrifying Coloring Book | 48 Nightmares to Color, Dark & Cozy Horror for Adults and Teens",
-    author: "Isaac McClour",
-    category: "bold-and-easy",
-    language: "English",
-    langCode: "en",
-    cover: "assets/books/Cozy.Terror/Front.Cover.png",
-    samplePdf: "assets/books/Cozy.Terror/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/Cozy.Terror/Front.Cover.png",
-      "assets/books/Cozy.Terror/2.png",
-      "assets/books/Cozy.Terror/4.png",
-      "assets/books/Cozy.Terror/12.png",
-      "assets/books/Cozy.Terror/16.png",
-      "assets/books/Cozy.Terror/18.png",
-      "assets/books/Cozy.Terror/Back.Cover.png"
-    ],
-    colored: [
-      "assets/books/Cozy.Terror/Colored/01.jpeg",
-      "assets/books/Cozy.Terror/Colored/02.jpeg",
-      "assets/books/Cozy.Terror/Colored/03.jpeg",
-      "assets/books/Cozy.Terror/Colored/04.jpeg",
-      "assets/books/Cozy.Terror/Colored/05.jpeg",
-      "assets/books/Cozy.Terror/Colored/06.jpeg",
-      "assets/books/Cozy.Terror/Colored/07.jpeg"
-    ],
-    defaultMarket: "us",
-    asin: "B0HHKY6Q8V",
-    luluUrl: "https://www.lulu.com/shop/isaac-mcclour/cozy-terror-bold-terrifying-coloring-book/paperback/product-45ej677.html?q=cozy+terror&page=1&pageSize=4",
-    isNew: true
-  },
-  {
-    id: "the-cyberpunk-pixel-show",
-    title: "The Cyberpunk Pixel Show",
-    subtitle: "80 Cyber Dreams to Color by Number | A Relaxing Pixel Art Escape with Hidden Futuristic & Glamorous Visions to Reveal",
-    author: "Lucia C. Marcos",
-    category: "pixel-art",
-    language: "English",
-    langCode: "en",
-    cover: "assets/books/The.Cyberpunk.Pixel.Show/Front.Cover.png",
-    samplePdf: "assets/books/The.Cyberpunk.Pixel.Show/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/The.Cyberpunk.Pixel.Show/Front.Cover.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/2.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/3.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/4.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/6.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/7.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/9.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/10.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/12.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/13.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/15.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/Back.Cover.png"
-    ],
-    colored: [
-      "assets/books/The.Cyberpunk.Pixel.Show/Colored/26.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/Colored/50.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/Colored/113.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/Colored/116.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/Colored/134.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/Colored/149.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/Colored/173.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/Colored/221.png",
-      "assets/books/The.Cyberpunk.Pixel.Show/Colored/230.png"
-    ],
-    defaultMarket: "us",
-    asin: "B0HL9CQXQM",
-    isNew: true
-  },
-{
-    id: "the-black-sword",
-    title: "The Black Sword",
-    subtitle: "An Epic Dark Fantasy Story in 100 Color-by-Number Scenes | A Story-Driven Pixel Art Coloring Book | 4mm Circles | 24 Colors | Knights, Dragons & Forgotten Worlds",
-    author: "Lucia C. Marcos",
-    category: "pixel-art",
-    language: "English",
-    langCode: "en",
-    cover: "assets/books/The.Black.Sword/Front.Cover.png",
-    samplePdf: "assets/books/The.Black.Sword/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/The.Black.Sword/Front.Cover.png",
-      "assets/books/The.Black.Sword/2.png",
-      "assets/books/The.Black.Sword/3.png",
-      "assets/books/The.Black.Sword/4.png",
-      "assets/books/The.Black.Sword/6.png",
-      "assets/books/The.Black.Sword/7.png",
-      "assets/books/The.Black.Sword/9.png",
-      "assets/books/The.Black.Sword/10.png",
-      "assets/books/The.Black.Sword/12.png",
-      "assets/books/The.Black.Sword/13.png",
-      "assets/books/The.Black.Sword/15.png",
-      "assets/books/The.Black.Sword/Back.Cover.png"
-    ],
-    colored: [
-      "assets/books/The.Black.Sword/Colored/11.png",
-      "assets/books/The.Black.Sword/Colored/26.png",
-      "assets/books/The.Black.Sword/Colored/41.png",
-      "assets/books/The.Black.Sword/Colored/149.png",
-      "assets/books/The.Black.Sword/Colored/182.png"
-    ],
-    defaultMarket: "us",
-    asin: "B0HJ92FNRK",
-    isNew: true
-  },
-  {
-    id: "homer-in-circles",
-    title: "Homer in Circles",
-    subtitle: "A Monochromatic Greek Mythology Coloring Book | The Iliad & The Odyssey in 54 Monochromatic Circle-Art Illustrations | 1 Color",
-    author: "Lucia C. Marcos",
-    category: "pixel-art",
-    language: "English",
-    langCode: "en",
-    cover: "assets/books/Homer.In.Circles/Front.Cover.png",
-    samplePdf: "assets/books/Homer.In.Circles/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/Homer.In.Circles/Front.Cover.png",
-      "assets/books/Homer.In.Circles/2.png",
-      "assets/books/Homer.In.Circles/3.png",
-      "assets/books/Homer.In.Circles/4.png",
-      "assets/books/Homer.In.Circles/5.png",
-      "assets/books/Homer.In.Circles/6.png",
-      "assets/books/Homer.In.Circles/8.png",
-      "assets/books/Homer.In.Circles/9.png",
-      "assets/books/Homer.In.Circles/11.png",
-      "assets/books/Homer.In.Circles/Back.Cover.png"
-    ],
-    colored: [
-      "assets/books/Homer.In.Circles/Colored/7.png",
-      "assets/books/Homer.In.Circles/Colored/10.png",
-      "assets/books/Homer.In.Circles/Colored/16.png",
-      "assets/books/Homer.In.Circles/Colored/25.png",
-      "assets/books/Homer.In.Circles/Colored/31.png",
-      "assets/books/Homer.In.Circles/Colored/37.png",
-      "assets/books/Homer.In.Circles/Colored/73.png",
-      "assets/books/Homer.In.Circles/Colored/79.png",
-      "assets/books/Homer.In.Circles/Colored/136.png",
-      "assets/books/Homer.In.Circles/Colored/157.png",
-      "assets/books/Homer.In.Circles/Colored/160.png"
-    ],
-    defaultMarket: "us",
-    asin: "B0HLTC3NFM",
-    isNew: true
-  },
-  {
-    id: "cozy-and-doomed",
-    title: "Cozy & Doomed",
-    subtitle: "Comfy & Catastrophic Coloring Book | 50 Bold & Easy Cozy Disaster Scenes for Adults Who Love Cute Things, Dark Humor & Terrible Timing",
-    author: "Isaac McClour",
-    category: "bold-and-easy",
-    language: "English",
-    langCode: "en",
-    cover: "assets/books/Cozy.&.Doomed/Front.Cover.png",
-    samplePdf: "assets/books/Cozy.&.Doomed/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/Cozy.&.Doomed/Front.Cover.png",
-      "assets/books/Cozy.&.Doomed/2.png",
-      "assets/books/Cozy.&.Doomed/4.png",
-      "assets/books/Cozy.&.Doomed/8.png",
-      "assets/books/Cozy.&.Doomed/10.png",
-      "assets/books/Cozy.&.Doomed/56.png",
-      "assets/books/Cozy.&.Doomed/Back.Cover.png"
-    ],
-    colored: [
-      "assets/books/Cozy.&.Doomed/Colored/01.jpg",
-      "assets/books/Cozy.&.Doomed/Colored/02.jpg",
-      "assets/books/Cozy.&.Doomed/Colored/03.jpg",
-      "assets/books/Cozy.&.Doomed/Colored/04.jpg",
-      "assets/books/Cozy.&.Doomed/Colored/05.jpg",
-      "assets/books/Cozy.&.Doomed/Colored/06.jpg"
-    ],
-    defaultMarket: "us",
-    asin: "B0HN4ZCW9Z",
-    isNew: true
-  },
-  {
-    id: "innocent-paws",
-    title: "Innocent Paws",
-    subtitle: "A Cozy Murder Coloring Book | Darkly Humorous Murder Scenes in Cozy Everyday Settings for Adults and Teens",
-    author: "Isaac McClour",
-    category: "bold-and-easy",
-    language: "English",
-    langCode: "en",
-    cover: "assets/books/Innocent.Paws/Front.Cover.png",
-    samplePdf: "assets/books/Innocent.Paws/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/Innocent.Paws/Front.Cover.png",
-      "assets/books/Innocent.Paws/2.png",
-      "assets/books/Innocent.Paws/3.png",
-      "assets/books/Innocent.Paws/6.png",
-      "assets/books/Innocent.Paws/8.png",
-      "assets/books/Innocent.Paws/10.png",
-      "assets/books/Innocent.Paws/Back.Cover.png"
-    ],
-    colored: [
-      "assets/books/Innocent.Paws/Colored/01.jpeg",
-      "assets/books/Innocent.Paws/Colored/02.jpeg",
-      "assets/books/Innocent.Paws/Colored/03.jpeg",
-      "assets/books/Innocent.Paws/Colored/04.jpeg",
-      "assets/books/Innocent.Paws/Colored/05.jpeg",
-      "assets/books/Innocent.Paws/Colored/06.jpeg"
-    ],
-    defaultMarket: "us",
-    asin: "B0HFGBJW8Y"
-  },
-  {
-    id: "killer-paws",
-    title: "Killer Paws",
-    subtitle: "A Cozy Murder Coloring Book | Darkly Humorous Murder Scenes in Cozy Everyday Settings for Adults and Teens",
-    author: "Isaac McClour",
-    category: "bold-and-easy",
-    language: "English",
-    langCode: "en",
-    cover: "assets/books/Killer.Paws/Front.Cover.png",
-    samplePdf: "assets/books/Killer.Paws/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/Killer.Paws/Front.Cover.png",
-      "assets/books/Killer.Paws/2.png",
-      "assets/books/Killer.Paws/4.png",
-      "assets/books/Killer.Paws/8.png",
-      "assets/books/Killer.Paws/10.png",
-      "assets/books/Killer.Paws/12.png",
-      "assets/books/Killer.Paws/Back.Cover.png"
-    ],
-    colored: [
-      "assets/books/Killer.Paws/Colored/01.jpeg",
-      "assets/books/Killer.Paws/Colored/02.jpeg",
-      "assets/books/Killer.Paws/Colored/03.jpeg",
-      "assets/books/Killer.Paws/Colored/04.jpeg"
-    ],
-    defaultMarket: "us",
-    asin: "B0HGGQ3GZ8"
-  },
-  {
-    id: "impossible-worlds",
-    title: "Impossible Worlds",
-    subtitle: "Cozy & Easy Coloring Book | Adorable Animals, Absurd Places, and Wonderfully Impossible Surprises",
-    author: "Isaac McClour",
-    category: "bold-and-easy",
-    language: "English",
-    langCode: "en",
-    cover: "assets/books/Impossible.Worlds/Front.Cover.png",
-    samplePdf: "assets/books/Impossible.Worlds/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/Impossible.Worlds/Front.Cover.png",
-      "assets/books/Impossible.Worlds/2.png",
-      "assets/books/Impossible.Worlds/4.png",
-      "assets/books/Impossible.Worlds/8.png",
-      "assets/books/Impossible.Worlds/36.png",
-      "assets/books/Impossible.Worlds/90.png",
-      "assets/books/Impossible.Worlds/Back.Cover.png"
-    ],
-    colored: [
-      "assets/books/Impossible.Worlds/Colored/01.jpeg",
-      "assets/books/Impossible.Worlds/Colored/02.jpeg",
-      "assets/books/Impossible.Worlds/Colored/03.jpeg",
-      "assets/books/Impossible.Worlds/Colored/04.jpeg",
-      "assets/books/Impossible.Worlds/Colored/05.jpeg",
-      "assets/books/Impossible.Worlds/Colored/06.jpeg",
-      "assets/books/Impossible.Worlds/Colored/07.jpeg"
-    ],
-    defaultMarket: "us",
-    asin: "B0HFZZ2TMH"
-  },
-  {
-    id: "crazy-cozy",
-    title: "Crazy Cozy",
-    subtitle: "Bold & Easy Coloring Book | Adorable Objects, Ridiculous Personalities, and Wonderfully Absurd Situations",
-    author: "Isaac McClour",
-    category: "bold-and-easy",
-    language: "English",
-    langCode: "en",
-    cover: "assets/books/Crazy.Cozy/Front.Cover.png",
-    samplePdf: "assets/books/Crazy.Cozy/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/Crazy.Cozy/Front.Cover.png",
-      "assets/books/Crazy.Cozy/2.png",
-      "assets/books/Crazy.Cozy/4.png",
-      "assets/books/Crazy.Cozy/12.png",
-      "assets/books/Crazy.Cozy/18.png",
-      "assets/books/Crazy.Cozy/20.png",
-      "assets/books/Crazy.Cozy/Back.Cover.png"
-    ],
-    colored: [
-      "assets/books/Crazy.Cozy/Colored/01.jpeg",
-      "assets/books/Crazy.Cozy/Colored/02.jpeg",
-      "assets/books/Crazy.Cozy/Colored/03.jpeg",
-      "assets/books/Crazy.Cozy/Colored/04.jpeg",
-      "assets/books/Crazy.Cozy/Colored/05.jpeg",
-      "assets/books/Crazy.Cozy/Colored/06.jpeg",
-      "assets/books/Crazy.Cozy/Colored/07.jpeg",
-      "assets/books/Crazy.Cozy/Colored/08.jpeg"
-    ],
-    defaultMarket: "us",
-    asin: "B0HHZWYGNF",
-    luluUrl: "https://www.lulu.com/shop/isaac-mcclour/crazy-cozy/paperback/product-q67jpjz.html?page=1&pageSize=4",
-    isNew: true
-  },
-  {
-    id: "italian-girls",
-    title: "Italian Girls",
-    subtitle: "Cozy & Easy Coloring Book | Cute Italian Girls, Relaxing Coloring Pages, Italian Lifestyle, Fashion & Everyday Moments",
-    author: "Isaac McClour",
-    category: "bold-and-easy",
-    language: "English",
-    langCode: "en",
-    cover: "assets/books/Italian.Girls/Front.Cover.png",
-    samplePdf: "assets/books/Italian.Girls/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/Italian.Girls/Front.Cover.png",
-      "assets/books/Italian.Girls/2.png",
-      "assets/books/Italian.Girls/4.png",
-      "assets/books/Italian.Girls/8.png",
-      "assets/books/Italian.Girls/10.png",
-      "assets/books/Italian.Girls/14.png",
-      "assets/books/Italian.Girls/22.png",
-      "assets/books/Italian.Girls/Back.Cover.png"
-    ],
-    colored: [
-      "assets/books/Italian.Girls/Colored/01.jpeg",
-      "assets/books/Italian.Girls/Colored/02.jpeg",
-      "assets/books/Italian.Girls/Colored/03.jpeg",
-      "assets/books/Italian.Girls/Colored/04.jpeg",
-      "assets/books/Italian.Girls/Colored/05.jpeg",
-      "assets/books/Italian.Girls/Colored/06.jpeg",
-      "assets/books/Italian.Girls/Colored/07.jpeg",
-      "assets/books/Italian.Girls/Colored/08.jpeg"
-    ],
-    defaultMarket: "us",
-    asin: "B0HGJBKMGZ",
-    luluUrl: "https://www.lulu.com/shop/isaac-mcclour/italian-girls-cozy-easy-coloring-book/paperback/product-v8nqpnv.html?page=1&pageSize=4"
-  },
-  {
-    id: "non-rompetemi-i-coglioni",
-    title: "Non Rompetemi i Coglioni",
-    subtitle: "Il libro da colorare per sfogarsi senza finire nei guai | Libro antistress kawaii per adulti",
-    author: "Lucas C. Morica",
-    category: "humour",
-    language: "Italiano",
-    langCode: "it",
-    cover: "assets/books/Non.Rompetemi.I.Coglioni/Front.Cover.png",
-    samplePdf: "assets/books/Non.Rompetemi.I.Coglioni/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/Non.Rompetemi.I.Coglioni/Front.Cover.png",
-      "assets/books/Non.Rompetemi.I.Coglioni/4.png",
-      "assets/books/Non.Rompetemi.I.Coglioni/5.png",
-      "assets/books/Non.Rompetemi.I.Coglioni/6.png",
-      "assets/books/Non.Rompetemi.I.Coglioni/8.png",
-      "assets/books/Non.Rompetemi.I.Coglioni/10.png",
-      "assets/books/Non.Rompetemi.I.Coglioni/12.png",
-      "assets/books/Non.Rompetemi.I.Coglioni/14.png",
-      "assets/books/Non.Rompetemi.I.Coglioni/Back.Cover.png"
-    ],
-    colored: [
-      "assets/books/Non.Rompetemi.I.Coglioni/Colored/01.jpeg",
-      "assets/books/Non.Rompetemi.I.Coglioni/Colored/02.jpeg",
-      "assets/books/Non.Rompetemi.I.Coglioni/Colored/03.jpeg",
-      "assets/books/Non.Rompetemi.I.Coglioni/Colored/04.jpeg",
-      "assets/books/Non.Rompetemi.I.Coglioni/Colored/05.jpeg",
-      "assets/books/Non.Rompetemi.I.Coglioni/Colored/06.jpeg",
-      "assets/books/Non.Rompetemi.I.Coglioni/Colored/07.jpeg",
-      "assets/books/Non.Rompetemi.I.Coglioni/Colored/08.jpeg"
-    ],
-    defaultMarket: "it",
-    asin: "B0HF7WZBYD"
-  },
-  {
-    id: "non-mi-ricordo-mai-un-cazzo",
-    title: "Non mi ricordo mai un cazzo",
-    subtitle: "Per questo me lo scrivo | Il quaderno divertente e senza date per organizzare cose da fare, appuntamenti e password, per chi dimentica tutto",
-    author: "Lucas C. Morica",
-    category: "notebooks",
-    language: "Italiano",
-    langCode: "it",
-    onlyItalian: true,
-    cover: "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/Front.Cover.png",
-    samplePdf: "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/Front.Cover.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/2.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/3.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/4.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/5.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/16.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/21.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/34.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/37.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/43.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/51.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/59.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/71.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/78.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/79.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/87.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/94.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/99.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/110.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/117.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/119.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/127.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/134.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/IT/Back.Cover.png"
-    ],
-    defaultMarket: "it",
-    asin: "B0HLT3HR9Z",
-    isNew: true
-  },
-  {
-    id: "i-cant-remember-jack-shit",
-    title: "I Can't Remember Jack Shit",
-    subtitle: "So I write it down | A funny undated planner for to-dos, appointments & passwords | For people who forget everything",
-    author: "Lucas C. Morica",
-    category: "notebooks",
-    language: "English",
-    langCode: "en",
-    onlyEnglish: true,
-    cover: "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/Front.Cover.png",
-    samplePdf: "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/Front.Cover.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/2.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/3.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/4.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/5.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/16.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/21.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/34.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/37.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/43.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/51.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/59.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/71.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/78.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/79.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/87.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/94.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/99.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/110.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/117.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/119.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/127.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/134.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/EN/Back.Cover.png"
-    ],
-    defaultMarket: "us",
-    asin: "B0HM3HRQ93",
-    isNew: true
-  },
-  {
-    id: "jai-une-memoire-de-merde",
-    title: "J'ai une mémoire de merde",
-    subtitle: "Alors je note tout | Le carnet drôle et non daté pour organiser ses tâches, rendez-vous et mots de passe quand on oublie tout",
-    author: "Lucas C. Morica",
-    category: "notebooks",
-    language: "Français",
-    langCode: "fr",
-    onlyFrench: true,
-    cover: "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/Front.Cover.png",
-    samplePdf: "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/Front.Cover.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/2.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/3.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/4.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/5.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/16.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/21.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/34.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/37.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/43.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/51.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/59.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/71.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/78.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/79.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/87.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/94.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/99.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/110.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/117.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/119.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/127.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/134.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/FR/Back.Cover.png"
-    ],
-    defaultMarket: "fr",
-    asin: "B0HM3VTVHN",
-    isNew: true
-  },
-  {
-    id: "tengo-una-memoria-de-mierda",
-    title: "Tengo una memoria de mierda",
-    subtitle: "Por eso lo apunto todo | El cuaderno divertido y sin fechas para organizar tareas, citas y contraseñas cuando se te olvida todo",
-    author: "Lucas C. Morica",
-    category: "notebooks",
-    language: "Español",
-    langCode: "es",
-    onlySpanish: true,
-    cover: "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/Front.Cover.png",
-    samplePdf: "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/Sample/Free.Sample.pdf",
-    preview: [
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/Front.Cover.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/2.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/3.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/4.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/5.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/16.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/21.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/34.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/37.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/43.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/51.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/59.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/71.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/78.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/79.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/87.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/94.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/99.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/110.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/117.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/119.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/127.png",
-      "assets/books/Non.Mi.Ricordo.Mai.Un.Cazzo/ES/Back.Cover.png"
-    ],
-    defaultMarket: "es",
-    asin: "B0HM7M6WB1",
-    isNew: true
-  }
-];
+const BOOKS = window.BOOKS;
 
 // ============================================================================
 // COUNTRY DEFINITIONS & MAPPING FOR FREE SAMPLE FORM
@@ -728,7 +158,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     formErrorDesc: "Non siamo riusciti a inviare la mail in questo momento. Riprova più tardi.",
     formRetry: "Riprova",
     pdfAttachedViaEmail: "PDF allegato via email",
-    footerTagline: "Creato per chi ama i libri da colorare un po' fuori dagli schemi. ",
+    footerTagline: "Cozy Coloring Chaos",
     footerCopyright: "Tutti i diritti riservati.",
     followTikTok: "Seguici su TikTok",
     tiktokAria: "Segui @cozycoloringchaos su TikTok (apre una nuova scheda)",
@@ -783,7 +213,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     authorsPageTitle: "Incontra gli Autori | Cozy Coloring Chaos",
     authorsMetaDesc: "Scopri Isaac McClour, Lucia C. Marcos e Lucas C. Morica, i personaggi creativi dietro Cozy Coloring Chaos e tre universi editoriali distinti.",
     authorsHeroTitle: "Incontra gli Autori",
-    authorsHeroIntro: "Tre nomi. Tre voci molto diverse. Tre modi di guardare il mondo.",
+    authorsHeroIntro: "Isaac McClour · Lucia C. Marcos · Lucas C. Morica.",
     isaacTagline: "Cozy. Curioso. Un pizzico dark.",
     isaacBioP1: "Isaac McClour crea libri da colorare per chi ama i momenti di relax e intimità con un tocco inaspettato.",
     isaacBioP2: "Il suo lavoro trova l'umorismo nelle situazioni ordinarie, nei dettagli curiosi e nel lato magnificamente insolito della vita di tutti i giorni. Da gatti sospettosi a mondi impossibili, le illustrazioni di Isaac sono pensate per rilassare, divertire e sorprendere quanto basta per farti guardare due volte.",
@@ -904,7 +334,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     formErrorDesc: "We couldn't send the email right now. Please try again in a few moments.",
     formRetry: "Try Again",
     pdfAttachedViaEmail: "PDF attached via email",
-    footerTagline: "Made for people who like their coloring books a little weird. ",
+    footerTagline: "Cozy Coloring Chaos",
     footerCopyright: "All rights reserved.",
     followTikTok: "Follow on TikTok",
     tiktokAria: "Follow @cozycoloringchaos on TikTok (opens in a new tab)",
@@ -959,7 +389,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     authorsPageTitle: "Meet the Authors | Cozy Coloring Chaos",
     authorsMetaDesc: "Meet Isaac McClour, Lucia C. Marcos and Lucas C. Morica, the fictional creative personas behind Cozy Coloring Chaos and three distinct publishing worlds.",
     authorsHeroTitle: "Meet the Authors",
-    authorsHeroIntro: "Three names. Three very different voices. Three ways of looking at the world.",
+    authorsHeroIntro: "Isaac McClour · Lucia C. Marcos · Lucas C. Morica.",
     isaacTagline: "Cozy. Curious. A little bit dark.",
     isaacBioP1: "Isaac McClour creates coloring books for people who like their cozy moments with a twist.",
     isaacBioP2: "His work finds humor in ordinary situations, strange little details and the wonderfully unexpected side of everyday life. From suspicious cats to impossible worlds, Isaac's illustrations are designed to be relaxing, entertaining and just unusual enough to make you look twice.",
@@ -1080,7 +510,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     formErrorDesc: "Wir konnten die E-Mail derzeit nicht senden. Bitte versuche es später noch einmal.",
     formRetry: "Erneut versuchen",
     pdfAttachedViaEmail: "PDF im E-Mail-Anhang",
-    footerTagline: "Gemacht für alle, die Malbücher gerne ein wenig unkonventionell mögen. ",
+    footerTagline: "Cozy Coloring Chaos",
     footerCopyright: "Alle Rechte vorbehalten.",
     followTikTok: "Folge uns auf TikTok",
     tiktokAria: "Folge @cozycoloringchaos auf TikTok (öffnet in neuem Tab)",
@@ -1135,7 +565,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     authorsPageTitle: "Lerne die Autoren kennen | Cozy Coloring Chaos",
     authorsMetaDesc: "Lerne Isaac McClour, Lucia C. Marcos und Lucas C. Morica kennen, die kreativen Persönlichkeiten hinter Cozy Coloring Chaos und drei unverwechselbaren Verlagswelten.",
     authorsHeroTitle: "Lerne die Autoren kennen",
-    authorsHeroIntro: "Drei Namen. Drei sehr unterschiedliche Stimmen. Drei Arten, die Welt zu sehen.",
+    authorsHeroIntro: "Isaac McClour · Lucia C. Marcos · Lucas C. Morica.",
     isaacTagline: "Gemütlich. Neugierig. Ein bisschen düster.",
     isaacBioP1: "Isaac McClour kreiert Malbücher für alle, die ihre gemütlichen Momente gerne mit einer unerwarteten Wendung mögen.",
     isaacBioP2: "Seine Arbeiten finden Humor in alltäglichen Situationen, merkwürdigen kleinen Details und der wunderbar unerwarteten Seite des Alltags. Von verdächtigen Katzen bis hin zu unmöglichen Welten sind Isaacs Illustrationen darauf ausgelegt, zu entspannen, zu unterhalten und genau ungewöhnlich genug zu sein, um zweimal hinzusehen.",
@@ -1256,7 +686,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     formErrorDesc: "Impossible d'envoyer l'email pour le moment. Veuillez réessayer plus tard.",
     formRetry: "Réessayer",
     pdfAttachedViaEmail: "PDF en pièce jointe",
-    footerTagline: "Créé pour ceux qui aiment les livres de coloriage un brin décalés. ",
+    footerTagline: "Cozy Coloring Chaos",
     footerCopyright: "Tous droits réservés.",
     followTikTok: "Suivez-nous sur TikTok",
     tiktokAria: "Suivre @cozycoloringchaos sur TikTok (ouvre un nouvel onglet)",
@@ -1311,7 +741,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     authorsPageTitle: "Rencontrez les Auteurs | Cozy Coloring Chaos",
     authorsMetaDesc: "Découvrez Isaac McClour, Lucia C. Marcos et Lucas C. Morica, les personnalités créatives derrière Cozy Coloring Chaos et trois univers éditoriaux distincts.",
     authorsHeroTitle: "Rencontrez les Auteurs",
-    authorsHeroIntro: "Trois noms. Trois voix très différentes. Trois façons de voir le monde.",
+    authorsHeroIntro: "Isaac McClour · Lucia C. Marcos · Lucas C. Morica.",
     isaacTagline: "Cozy. Curieux. Un brin sombre.",
     isaacBioP1: "Isaac McClour crée des livres de coloriage pour ceux qui aiment leurs moments de détente avec une touche inattendue.",
     isaacBioP2: "Son travail trouve l'humour dans les situations ordinaires, les petits détails étranges et le côté merveilleusement inattendu du quotidien. Des chats suspects aux mondes impossibles, les illustrations d'Isaac sont conçues pour être relaxantes, divertissantes et juste assez insolites pour vous faire regarder à deux fois.",
@@ -1432,7 +862,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     formErrorDesc: "No se pudo enviar el correo en este momento. Inténtalo de nuevo más tarde.",
     formRetry: "Reintentar",
     pdfAttachedViaEmail: "PDF adjunto por email",
-    footerTagline: "Creado para quienes aman los libros para colorear un poco diferentes. ",
+    footerTagline: "Cozy Coloring Chaos",
     footerCopyright: "Todos los derechos reservados.",
     followTikTok: "Síguenos en TikTok",
     tiktokAria: "Seguir a @cozycoloringchaos en TikTok (abre en nueva pestaña)",
@@ -1487,7 +917,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     authorsPageTitle: "Conoce a los Autores | Cozy Coloring Chaos",
     authorsMetaDesc: "Conoce a Isaac McClour, Lucia C. Marcos y Lucas C. Morica, los personajes creativos detrás de Cozy Coloring Chaos y tres mundos editoriales distintos.",
     authorsHeroTitle: "Conoce a los Autores",
-    authorsHeroIntro: "Tres nombres. Tres voces muy diferentes. Tres formas de ver el mundo.",
+    authorsHeroIntro: "Isaac McClour · Lucia C. Marcos · Lucas C. Morica.",
     isaacTagline: "Acogedor. Curioso. Un poco oscuro.",
     isaacBioP1: "Isaac McClour crea libros para colorear para personas a quienes les gustan los momentos acogedores con un giro inesperado.",
     isaacBioP2: "Su trabajo encuentra humor en situaciones cotidianas, pequeños detalles extraños y el lado maravillosamente inesperado del día a día. Desde gatos sospechosos hasta mundos imposibles, las ilustraciones de Isaac están diseñadas para relajar, entretener y ser lo suficientemente inusuales como para hacerte mirar dos veces.",
@@ -1608,7 +1038,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     formErrorDesc: "We konden de e-mail op dit moment niet verzenden. Probeer het later opnieuw.",
     formRetry: "Opnieuw proberen",
     pdfAttachedViaEmail: "PDF als bijlage in e-mail",
-    footerTagline: "Gemaakt voor wie houdt van kleurboeken die net even anders zijn. ",
+    footerTagline: "Cozy Coloring Chaos",
     footerCopyright: "Alle rechten voorbehouden.",
     followTikTok: "Volg op TikTok",
     tiktokAria: "Volg @cozycoloringchaos op TikTok (opent in een nieuw tabblad)",
@@ -1663,7 +1093,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     authorsPageTitle: "Ontmoet de Auteurs | Cozy Coloring Chaos",
     authorsMetaDesc: "Ontmoet Isaac McClour, Lucia C. Marcos en Lucas C. Morica, de creatieve personages achter Cozy Coloring Chaos en drie verschillende uitgeefwerelden.",
     authorsHeroTitle: "Ontmoet de Auteurs",
-    authorsHeroIntro: "Drie namen. Drie heel verschillende stemmen. Drie manieren om naar de wereld te kijken.",
+    authorsHeroIntro: "Isaac McClour · Lucia C. Marcos · Lucas C. Morica.",
     isaacTagline: "Gezellig. Nieuwsgierig. Een beetje donker.",
     isaacBioP1: "Isaac McClour maakt kleurboeken voor mensen die houden van gezellige momenten met een verrassende twist.",
     isaacBioP2: "Zijn werk vindt humor in alledaagse situaties, vreemde kleine details en de wonderbaarlijk onverwachte kant van het dagelijks leven. Van verdachte katten tot onmogelijke werelden: Isaacs illustraties zijn ontworpen om te ontspannen, te vermaken en net ongewoon genoeg te zijn om je twee keer te laten kijken.",
@@ -1783,7 +1213,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     formErrorDesc: "Nie udało się teraz wysłać wiadomości e-mail. Spróbuj ponownie później.",
     formRetry: "Spróbuj ponownie",
     pdfAttachedViaEmail: "PDF załączony w mailu",
-    footerTagline: "Stworzone dla tych, którzy lubią kolorowanki z odrobiną szaleństwa. ",
+    footerTagline: "Cozy Coloring Chaos",
     footerCopyright: "Wszelkie prawa zastrzeżone.",
     followTikTok: "Obserwuj na TikToku",
     tiktokAria: "Obserwuj @cozycoloringchaos na TikToku (otwiera w nowej karcie)",
@@ -1838,7 +1268,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     authorsPageTitle: "Poznaj Autorów | Cozy Coloring Chaos",
     authorsMetaDesc: "Poznaj Isaaca McCloura, Lucię C. Marcos i Lucasa C. Moricę, fikcyjne postaci twórcze stojące za Cozy Coloring Chaos i trzema różnymi światami.",
     authorsHeroTitle: "Poznaj Autorów",
-    authorsHeroIntro: "Trzy nazwiska. Trzy bardzo różne głosy. Trzy spojrzenia na świat.",
+    authorsHeroIntro: "Isaac McClour · Lucia C. Marcos · Lucas C. Morica.",
     isaacTagline: "Przytulny. Ciekawski. Z nutą mroku.",
     isaacBioP1: "Isaac McClour tworzy kolorowanki dla tych, którzy lubią przytulne chwile z nieoczekiwanym twistem.",
     isaacBioP2: "Jego twórczość odnajduje humor w zwykłych sytuacjach, dziwnych detalach i cudownie nieoczekiwanych stronach codzienności. Od podejrzliwych kotów po niemożliwe światy – ilustracje Isaaca mają relaksować, bawić i być na tyle niezwykłe, by spojrzeć na nie drugi raz.",
@@ -1958,7 +1388,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     formErrorDesc: "Kunde inte skicka e-postmeddelandet just nu. Försök igen senare.",
     formRetry: "Försök igen",
     pdfAttachedViaEmail: "PDF bifogad i e-post",
-    footerTagline: "Skapat för dig som gillar målarböcker som sticker ut. ",
+    footerTagline: "Cozy Coloring Chaos",
     footerCopyright: "Alla rättigheter förbehållna.",
     followTikTok: "Följ på TikTok",
     tiktokAria: "Följ @cozycoloringchaos på TikTok (öppnas i ny flik)",
@@ -2013,7 +1443,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     authorsPageTitle: "Möt Författarna | Cozy Coloring Chaos",
     authorsMetaDesc: "Möt Isaac McClour, Lucia C. Marcos och Lucas C. Morica, de fiktiva kreativa personerna bakom Cozy Coloring Chaos och tre distinkta förlagsvärldar.",
     authorsHeroTitle: "Möt Författarna",
-    authorsHeroIntro: "Tre namn. Tre mycket olika röster. Tre sätt att se på världen.",
+    authorsHeroIntro: "Isaac McClour · Lucia C. Marcos · Lucas C. Morica.",
     isaacTagline: "Mysig. Nyfiken. Lite mörk.",
     isaacBioP1: "Isaac McClour skapar målarböcker för alla som gillar sina mysiga stunder med en oväntad twist.",
     isaacBioP2: "Hans arbete finner humor i vardagliga situationer, märkliga små detaljer och den underbart oväntade sidan av vardagen. Från misstänksamma katter till omöjliga världar är Isaacs illustrationer skapade för att vara avkopplande, underhållande och precis lagom ovanliga för att få dig att titta två gånger.",
@@ -2132,7 +1562,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     formErrorDesc: "現在メールを送信できませんでした。しばらくしてからもう一度お試しください。",
     formRetry: "再試行",
     pdfAttachedViaEmail: "PDF添付メール",
-    footerTagline: "ひと味違うユニークな塗り絵を楽しみたいあなたへ。",
+    footerTagline: "Cozy Coloring Chaos",
     footerCopyright: "無断転載を禁じます。",
     followTikTok: "TikTokでフォロー",
     tiktokAria: "TikTokで@cozycoloringchaosをフォロー（新しいタブで開く）",
@@ -2187,7 +1617,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     authorsPageTitle: "著者紹介 | Cozy Coloring Chaos",
     authorsMetaDesc: "Cozy Coloring Chaosの背後にある3つの個性、アイザック・マックルーア、ルシア・C・マルコス、ルーカス・C・モリカをご紹介します。",
     authorsHeroTitle: "著者紹介",
-    authorsHeroIntro: "3つの名前。3つのまったく異なる個性。3つの世界の見方。",
+    authorsHeroIntro: "Isaac McClour · Lucia C. Marcos · Lucas C. Morica.",
     isaacTagline: "コージー。好奇心旺盛。そしてちょっぴりダーク。",
     isaacBioP1: "アイザック・マックルーアは、心地よいひとときに少しのひねりを加えたい人々のための塗り絵を制作しています。",
     isaacBioP2: "彼の作品は、日常のありふれた場面や奇妙な細部、そして日々の暮らしの素晴らしく予想外な一面からユーモアを見出します。怪しげな猫たちからありえない世界まで、アイザックのイラストはリラックスでき、楽しく、思わず二度見してしまう絶妙なユニークさを備えています。",
@@ -2393,14 +1823,7 @@ function escapeHtml(str) {
  * Resolves the destination Amazon URL for a given book and marketplace key.
  */
 function getBookUrlForMarket(book, marketKey) {
-  if (book.amazonLinks && book.amazonLinks[marketKey]) {
-    return book.amazonLinks[marketKey];
-  }
-  const key = (marketKey === 'com') ? 'us' : marketKey;
-  if (book.asin && AMAZON_MARKETS[key]) {
-    return `https://www.${AMAZON_MARKETS[key].domain}/dp/${book.asin}`;
-  }
-  return book.amazonUrl || '#';
+  return window.CCCCatalog.offer(book, marketKey === 'com' ? 'us' : marketKey).url || '#';
 }
 
 /**
@@ -2428,11 +1851,12 @@ function handleImageError(imgElement, bookTitle) {
  */
 function updateInterfaceLanguage(lang) {
   currentLanguage = TRANSLATIONS[lang] ? lang : 'en';
+  window.CCCPreferences?.set('uiLocale', currentLanguage);
   const t = TRANSLATIONS[currentLanguage] || TRANSLATIONS.en;
 
   // Update default selected Amazon store for all books based on website language
   BOOKS.forEach((book) => {
-    selectedMarketState[book.id] = getDefaultMarketForLanguage(book, currentLanguage);
+    selectedMarketState[book.id] = window.CCCPreferences?.state.marketplace || getDefaultMarketForLanguage(book, currentLanguage);
   });
 
   // Update HTML tag lang
@@ -2653,20 +2077,10 @@ function updateFreeSampleModalTranslations(t) {
  * Helper to determine if a book should be visible for the current site language.
  */
 function isBookVisibleForLanguage(book, lang) {
-  if (book && book.onlyItalian && lang !== 'it') {
-    return false;
-  }
-  if (book && book.onlyEnglish && lang !== 'en') {
-    return false;
-  }
-  if (book && book.onlyFrench && lang !== 'fr') {
-    return false;
-  }
-  if (book && book.onlySpanish && lang !== 'es') {
-    return false;
-  }
-  return true;
+  const edition = window.CCCPreferences?.state.bookLanguage || 'all';
+  return edition === 'all' || book.langCode === edition;
 }
+
 window.isBookVisibleForLanguage = isBookVisibleForLanguage;
 
 /**
@@ -2675,6 +2089,7 @@ window.isBookVisibleForLanguage = isBookVisibleForLanguage;
 function updateFilterCounts() {
   const visibleBooks = BOOKS.filter(b => isBookVisibleForLanguage(b, currentLanguage));
   const countAll = visibleBooks.length;
+  for (const type of ['coloring','illustrated-coloring','reading']) { const count=document.getElementById('count-'+type); if(count) count.textContent=visibleBooks.filter(b=>isBookCategory(b,type)).length; }
   const countBoldAndEasy = visibleBooks.filter(b => isBookCategory(b, 'bold-and-easy')).length;
   const countPixelArt = visibleBooks.filter(b => isBookCategory(b, 'pixel-art')).length;
   const countHumour = visibleBooks.filter(b => isBookCategory(b, 'humour')).length;
@@ -2693,21 +2108,7 @@ function updateFilterCounts() {
   if (elNotebooks) elNotebooks.textContent = countNotebooks;
 
   const btnNotebooks = document.getElementById('filter-btn-notebooks');
-  if (btnNotebooks) {
-    if (countNotebooks > 0) {
-      btnNotebooks.style.display = 'inline-flex';
-    } else {
-      btnNotebooks.style.display = 'none';
-      if (currentBookFilter === 'notebooks') {
-        currentBookFilter = 'all';
-        document.querySelectorAll('.filter-btn').forEach(btn => {
-          const isAll = btn.getAttribute('data-filter') === 'all';
-          btn.classList.toggle('active', isAll);
-          btn.setAttribute('aria-selected', isAll ? 'true' : 'false');
-        });
-      }
-    }
-  }
+  if (btnNotebooks) btnNotebooks.style.display = 'inline-flex';
 }
 
 /**
@@ -2725,6 +2126,9 @@ function isBookCategory(book, targetCategory) {
   if (targetCategory === 'humour' || targetCategory === 'humor') {
     return book.category === 'humour' || book.category === 'humor';
   }
+  if (targetCategory === 'illustrated-coloring') return ['bold-and-easy','humour','humor'].includes(book.category);
+  if (targetCategory === 'coloring') return ['bold-and-easy','pixel-art','humour','humor'].includes(book.category);
+  if (targetCategory === 'reading') return book.category === 'reading';
   if (targetCategory === 'notebooks' || targetCategory === 'notebook') {
     return book.category === 'notebooks' || book.category === 'notebook';
   }
@@ -2837,56 +2241,7 @@ window.openSampleModal = function(bookId, mode = 'preview') {
     const buttonText = (typeof t.viewOn === 'function') ? t.viewOn(label) : `VIEW ON ${label.toUpperCase()}`;
     const ariaText = (typeof t.ariaViewMarket === 'function') ? t.ariaViewMarket(book.title, marketInfo.name) : `View ${book.title} on Amazon`;
 
-    const buyButtonsHtml = book.luluUrl ? `
-      <div class="buy-buttons-row" style="display: flex; gap: 0.6rem; width: 100%;">
-        <a 
-          href="${targetUrl}" 
-          target="_blank" 
-          rel="noopener noreferrer" 
-          class="btn-buy btn-buy-amazon" 
-          style="flex: 1;" 
-          aria-label="${ariaText}"
-        >
-          ${AMAZON_ICON_SVG}
-          <span class="btn-buy-text">Amazon</span>
-          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="7" y1="17" x2="17" y2="7"></line>
-            <polyline points="7 7 17 7 17 17"></polyline>
-          </svg>
-        </a>
-        <a 
-          href="${book.luluUrl}" 
-          target="_blank" 
-          rel="noopener noreferrer" 
-          class="btn-buy btn-buy-lulu" 
-          style="flex: 1;" 
-          aria-label="${(typeof t.ariaViewLulu === 'function') ? t.ariaViewLulu(book.title) : `View ${book.title} on Lulu`}"
-        >
-          ${LULU_ICON_SVG}
-          <span class="btn-buy-text">Lulu</span>
-          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="7" y1="17" x2="17" y2="7"></line>
-            <polyline points="7 7 17 7 17 17"></polyline>
-          </svg>
-        </a>
-      </div>
-    ` : `
-      <a 
-        href="${targetUrl}" 
-        target="_blank" 
-        rel="noopener noreferrer" 
-        class="btn-buy btn-buy-amazon" 
-        style="width: 100%;" 
-        aria-label="${ariaText}"
-      >
-        ${AMAZON_ICON_SVG}
-        <span class="btn-buy-text">${buttonText}</span>
-        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="7" y1="17" x2="17" y2="7"></line>
-          <polyline points="7 7 17 7 17 17"></polyline>
-        </svg>
-      </a>
-    `;
+    const buyButtonsHtml = window.CCCPurchase.render(book, marketKey, currentLanguage);
 
     footerEl.innerHTML = `
       <div style="display: flex; flex-direction: column; width: 100%; max-width: 380px; gap: 0.6rem; align-items: center;">
@@ -3689,6 +3044,7 @@ window.resetFreeSampleForm = function() {
     form.reset();
     form.style.display = 'block';
     form.querySelectorAll('.is-invalid').forEach(el => el.classList.remove('is-invalid'));
+    form.querySelectorAll('[aria-invalid]').forEach(el => el.removeAttribute('aria-invalid'));
   }
   if (bookStrip) {
     bookStrip.style.display = 'flex';
@@ -3696,6 +3052,9 @@ window.resetFreeSampleForm = function() {
   if (stateLoading) stateLoading.style.display = 'none';
   if (stateSuccess) stateSuccess.style.display = 'none';
   if (stateError) stateError.style.display = 'none';
+  if (document.getElementById('free-sample-modal')?.classList.contains('open')) {
+    document.getElementById('sample-firstname')?.focus();
+  }
 };
 
 /**
@@ -3717,6 +3076,16 @@ window.handleFreeSampleSubmit = async function(event) {
   const email = (emailInput ? emailInput.value : '').trim();
 
   // Basic validation
+  const invalidFields = [firstNameInput, lastNameInput, emailInput].filter(input => input && !input.checkValidity());
+  [firstNameInput, lastNameInput, emailInput].filter(Boolean).forEach(input => {
+    input.setAttribute('aria-invalid', String(invalidFields.includes(input)));
+    input.classList.toggle('is-invalid', invalidFields.includes(input));
+  });
+  if (invalidFields.length) {
+    invalidFields[0].focus();
+    invalidFields[0].reportValidity();
+    return;
+  }
   if (!firstName || !lastName || !email) {
     if (!firstName && firstNameInput) firstNameInput.classList.add('is-invalid');
     if (!lastName && lastNameInput) lastNameInput.classList.add('is-invalid');
@@ -3740,6 +3109,7 @@ window.handleFreeSampleSubmit = async function(event) {
   if (stateLoading) stateLoading.style.display = 'flex';
   if (stateError) stateError.style.display = 'none';
   if (stateSuccess) stateSuccess.style.display = 'none';
+  document.querySelector('#free-sample-modal .sample-modal-close')?.focus();
 
   // 1. Language Resolution
   const emailLangKey = window.selectedModalLang || currentLanguage || 'en';
@@ -3841,14 +3211,21 @@ window.handleFreeSampleSubmit = async function(event) {
         }
       }
 
+      const buyRow = document.getElementById('success-buy-row');
+      if (buyRow) buyRow.innerHTML = window.CCCPurchase.render(activeSampleBook, window.CCCPreferences?.state.marketplace || marketKey, currentLanguage);
+
       if (btnCloseSuccess) {
         btnCloseSuccess.textContent = activeT.formSuccessClose || "Torna al catalogo";
+        btnCloseSuccess.focus();
       }
     }
   } catch (err) {
     console.error('Error submitting sample form:', err);
     if (stateLoading) stateLoading.style.display = 'none';
-    if (stateError) stateError.style.display = 'flex';
+    if (stateError) {
+      stateError.style.display = 'flex';
+      stateError.querySelector('button')?.focus();
+    }
   }
 };
 
@@ -3933,7 +3310,8 @@ window.toggleMarketDropdown = function(bookId, event) {
  * Handles selecting an Amazon marketplace from the custom dropdown menu.
  */
 window.selectBookMarket = function(bookId, marketKey) {
-  selectedMarketState[bookId] = marketKey;
+  window.CCCPreferences?.set('marketplace', marketKey);
+  BOOKS.forEach(b => selectedMarketState[b.id] = marketKey);
   const book = BOOKS.find(b => b.id === bookId);
   if (!book) return;
 
@@ -4023,7 +3401,7 @@ function createBookCard(book, index) {
   const safeSubtitle = book.subtitle ? escapeHtml(book.subtitle) : '';
   const safeAuthor = book.author ? escapeHtml(book.author) : '';
   const safeLang = book.language ? escapeHtml(book.language) : '';
-  const safeCover = book.cover ? escapeHtml(book.cover) : '';
+  const safeCover = book.cover ? escapeHtml(book.cover.replace(/Front\.Cover\.png$/, 'Front.Cover.webp')) : '';
 
   const isComingSoon = !!book.isComingSoon;
   const isNew = !isComingSoon && !!book.isNew;
@@ -4136,159 +3514,7 @@ function createBookCard(book, index) {
     ? `<p class="book-subtitle">${safeSubtitle}</p>` 
     : '';
 
-  // Action Area: if coming soon, show notice + disabled button. Otherwise Amazon store dropdown + link.
-  let actionAreaHtml = '';
-  if (isComingSoon) {
-    actionAreaHtml = `
-      <div class="book-action-area coming-soon-action-area">
-        <div class="coming-soon-notice">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          <span>${escapeHtml(t.comingSoonNotice || 'In arrivo prossimamente su Amazon')}</span>
-        </div>
-        <button type="button" class="btn-buy is-disabled" disabled aria-disabled="true">
-          <span class="btn-buy-text">${escapeHtml(t.badgeComingSoon || 'Coming Soon')}</span>
-        </button>
-      </div>
-    `;
-  } else {
-    // Determine selected market based on state or website language
-    let initialMarketKey = selectedMarketState[book.id];
-    if (!initialMarketKey || !AMAZON_MARKETS[initialMarketKey]) {
-      initialMarketKey = getDefaultMarketForLanguage(book, currentLanguage);
-    }
-    selectedMarketState[book.id] = initialMarketKey;
-
-    const initialUrl = getBookUrlForMarket(book, initialMarketKey);
-    const initialMarketInfo = AMAZON_MARKETS[initialMarketKey] || { name: 'Amazon', flagCode: 'us', buttonLabel: 'Amazon' };
-    const buyButtonAria = (typeof t.ariaViewMarket === 'function') ? t.ariaViewMarket(safeTitle, initialMarketInfo.name) : `View ${safeTitle} on Amazon`;
-    const luluButtonAria = (typeof t.ariaViewLulu === 'function') ? t.ariaViewLulu(safeTitle) : `View ${safeTitle} on Lulu`;
-
-    // Custom Marketplace Dropdown Options with Flag Images
-    const marketOptionsHtml = Object.entries(AMAZON_MARKETS).map(([key, info]) => {
-      const isSelected = (key === initialMarketKey);
-      return `
-        <div class="market-option ${isSelected ? 'selected' : ''}" data-market-key="${key}" role="option" aria-selected="${isSelected ? 'true' : 'false'}" onclick="selectBookMarket('${escapeJs(book.id)}', '${key}')">
-          <img src="https://flagcdn.com/24x18/${info.flagCode || 'un'}.png" srcset="https://flagcdn.com/48x36/${info.flagCode || 'un'}.png 2x" alt="" width="18" height="14" class="market-flag-img" loading="eager">
-          <span class="market-option-name">${escapeHtml(info.name)}</span>
-          ${isSelected ? '<span class="market-option-check"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg></span>' : ''}
-        </div>
-      `;
-    }).join('');
-
-    const hasLulu = !!book.luluUrl;
-    const amazonDomainText = (initialMarketInfo.domain || 'amazon.com').toUpperCase();
-
-    const luluButtonHtml = hasLulu ? `
-      <a 
-        href="${book.luluUrl}" 
-        target="_blank" 
-        rel="noopener noreferrer" 
-        class="btn-buy btn-buy-lulu btn-buy-lulu-tall"
-        aria-label="${luluButtonAria}"
-      >
-        <div class="lulu-tall-inner">
-          ${LULU_ICON_SVG}
-          <span class="btn-buy-text">Lulu</span>
-          <span class="lulu-store-badge">
-            <span>${escapeHtml(t.storeLabel || 'Store')}</span>
-            <svg class="btn-icon-mini" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="7" y1="17" x2="17" y2="7"></line>
-              <polyline points="7 7 17 7 17 17"></polyline>
-            </svg>
-          </span>
-        </div>
-      </a>
-    ` : `
-      <div 
-        class="btn-buy btn-buy-lulu btn-buy-lulu-tall btn-buy-lulu-disabled" 
-        role="button" 
-        aria-disabled="true" 
-        tabindex="-1"
-        title="${escapeHtml(t.badgeComingSoon || 'Coming Soon')}"
-      >
-        <div class="lulu-tall-inner">
-          ${LULU_ICON_SVG}
-          <span class="btn-buy-text">Lulu</span>
-          <span class="lulu-store-badge lulu-badge-disabled">
-            <span>${escapeHtml(t.badgeComingSoon || 'Coming Soon')}</span>
-          </span>
-        </div>
-        <!-- Hover Overlay: Coming Soon -->
-        <div class="lulu-hover-overlay" aria-hidden="true">
-          <span class="lulu-hover-pill">
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="10"></circle>
-              <polyline points="12 6 12 12 16 14"></polyline>
-            </svg>
-            <span>${escapeHtml(t.badgeComingSoon || 'Coming Soon')}</span>
-          </span>
-        </div>
-      </div>
-    `;
-
-    actionAreaHtml = `
-      <div class="book-action-area book-action-area-dual">
-        <!-- Left Column: BUY ON AMAZON label + Amazon Store Selector + Amazon Buy Button -->
-        <div class="dual-store-col dual-store-amazon">
-          <div class="market-label-row">
-            <label for="market-native-select-${escapeHtml(book.id)}" class="market-label market-label-compact" title="${t.buyOnAmazon || 'BUY ON AMAZON'}">
-              <span>${t.buyOnAmazon || 'BUY ON AMAZON'}</span>
-            </label>
-          </div>
-          <div class="custom-market-select" id="custom-market-select-${escapeHtml(book.id)}">
-            <button 
-              type="button" 
-              class="market-trigger market-trigger-compact" 
-              onclick="toggleMarketDropdown('${escapeJs(book.id)}', event)"
-              aria-haspopup="listbox" 
-              aria-expanded="false" 
-              aria-label="${(typeof t.ariaSelectMarket === 'function') ? t.ariaSelectMarket(safeTitle) : `Select store for ${safeTitle}`}"
-            >
-              <span class="market-trigger-content">
-                <img src="https://flagcdn.com/24x18/${initialMarketInfo.flagCode || 'us'}.png" srcset="https://flagcdn.com/48x36/${initialMarketInfo.flagCode || 'us'}.png 2x" alt="" width="18" height="14" class="market-flag-img" loading="eager">
-                <span class="market-selected-name">${escapeHtml(initialMarketInfo.name)}</span>
-              </span>
-              <svg class="market-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </button>
-            <div class="market-dropdown-menu market-dropdown-menu-compact" id="market-dropdown-${escapeHtml(book.id)}" role="listbox" style="display: none;">
-              ${marketOptionsHtml}
-            </div>
-            <select id="market-native-select-${escapeHtml(book.id)}" class="sr-only-select" tabindex="-1" aria-hidden="true">
-              ${Object.entries(AMAZON_MARKETS).map(([key, info]) => `<option value="${key}" ${key === initialMarketKey ? 'selected' : ''}>${info.name}</option>`).join('')}
-            </select>
-          </div>
-
-          <a 
-            href="${initialUrl}" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            class="btn-buy btn-buy-amazon"
-            aria-label="${buyButtonAria}"
-          >
-            ${AMAZON_ICON_SVG}
-            <span class="btn-buy-text">${amazonDomainText}</span>
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="7" y1="17" x2="17" y2="7"></line>
-              <polyline points="7 7 17 7 17 17"></polyline>
-            </svg>
-          </a>
-        </div>
-
-        <!-- Right Column: BUY ON LULU label + Lulu Buy Button (Active or Coming Soon) -->
-        <div class="dual-store-col dual-store-lulu">
-          <div class="market-label-row">
-            <div class="market-label market-label-compact lulu-label-compact" title="${t.buyOnLulu || 'BUY ON LULU'}">
-              <span>${t.buyOnLulu || 'BUY ON LULU'}</span>
-            </div>
-          </div>
-
-          ${luluButtonHtml}
-        </div>
-      </div>
-    `;
-  }
+  const actionAreaHtml = `<div class="book-action-area">${window.CCCPurchase.render(book, window.CCCPreferences?.state.marketplace || getDefaultMarketForLanguage(book, currentLanguage), currentLanguage)}</div>`;
 
   return `
     <article class="book-card ${isComingSoon ? 'book-card-coming-soon' : ''}" role="listitem" id="card-${escapeHtml(book.id || index)}">
@@ -4303,7 +3529,7 @@ function createBookCard(book, index) {
       >
         <img 
           src="${safeCover}" 
-          alt="${safeTitle} - Coloring Book Cover by ${safeAuthor || 'Cozy Coloring Chaos'}"
+          alt="${safeTitle} — ${safeAuthor || 'Cozy Coloring Chaos'}"
           class="book-cover-img"
           loading="lazy"
           draggable="false"
@@ -4331,6 +3557,7 @@ function createBookCard(book, index) {
           ${videosChipHtml}
         </div>
         
+        <span class="edition-language">${safeLang}</span>
         ${authorHtml}
         ${subtitleHtml}
 
@@ -4894,7 +4121,7 @@ window.scrollToBookCard = scrollToBookCard;
  */
 function initApp() {
   // 1. Detect browser local language or saved preference
-  currentLanguage = detectInitialLanguage();
+  currentLanguage = window.CCCPreferences?.state.uiLocale || detectInitialLanguage();
 
   // 2. Set up event listeners
   attachEventListeners();
@@ -4908,7 +4135,7 @@ function initApp() {
   // 4. Check URL parameter or hash for initial category/author filter
   try {
     const urlParams = new URLSearchParams(window.location.search);
-    const filterParam = urlParams.get('category') || urlParams.get('filter') || urlParams.get('author') || (window.location.hash ? window.location.hash.replace('#', '') : null);
+    const filterParam = urlParams.get('category') || urlParams.get('filter') || urlParams.get('author');
     if (filterParam) {
       setBookFilter(filterParam);
     }
@@ -4940,6 +4167,11 @@ function initApp() {
     }
   } catch (e) {}
 
+  window.CCCPreferences?.subscribe(() => {
+    if (currentLanguage !== window.CCCPreferences.state.uiLocale) updateInterfaceLanguage(window.CCCPreferences.state.uiLocale);
+    BOOKS.forEach(b => selectedMarketState[b.id] = window.CCCPreferences.state.marketplace);
+    updateFilterCounts(); renderBooks();
+  });
   updateFooterYear();
 
   // 6. Check for books with community videos asynchronously and sync UI

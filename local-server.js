@@ -48,6 +48,7 @@ import fanVideosHandler from './api/fan-videos.js';
 import adminAuthHandler from './api/admin-auth.js';
 import adminVideosHandler from './api/admin-videos.js';
 import adminImportHandler from './api/admin-import.js';
+import { previewVideos } from './tests/preview-videos.js';
 
 const API_ROUTES = {
   '/api/send-free-sample': freeSampleHandler,
@@ -79,6 +80,15 @@ const MIME_TYPES = {
 const server = http.createServer(async (req, res) => {
   const parsedUrl = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
   const pathname = decodeURIComponent(parsedUrl.pathname);
+  if (await previewVideos(req, res, parsedUrl)) return;
+
+  // Explicit local-only UI simulation. Never invokes the email provider.
+  if (pathname === '/__preview/sample' && /^(localhost|127\.0\.0\.1)(:\d+)?$/.test(req.headers.host || '')) {
+    const simulatedError = parsedUrl.searchParams.get('result') === 'error';
+    res.writeHead(simulatedError ? 503 : 200, {'Content-Type':'application/json','Cache-Control':'no-store'});
+    res.end(JSON.stringify({success:!simulatedError, simulated:true}));
+    return;
+  }
 
   // 1. Route API endpoints (Edge Function adapter)
   const apiHandler = API_ROUTES[pathname];

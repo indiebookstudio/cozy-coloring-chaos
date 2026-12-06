@@ -1,147 +1,34 @@
-# Cozy Coloring Chaos — TikTok Landing Page
+# Cozy Coloring Chaos
 
-Sito web statico, moderno, responsive e ultra-leggero per il brand **Cozy Coloring Chaos**, progettato per la bio di TikTok e pronto per essere pubblicato gratuitamente su **GitHub Pages**.
+Vetrina statica multilingue: libri da colorare, quaderni/agende e libri-gioco.
 
----
+## Anteprima della riorganizzazione
 
-## Nuove Funzionalità Aggiunte
+La nuova interfaccia è locale, in attesa di revisione. Avviare con `npm start` e aprire l’indirizzo indicato dal server. Non pubblicare prima della revisione di Marco.
 
-1. **Selettore Lingua Interfaccia (in alto a destra)**:
-   - Rilevamento automatico della lingua del browser del visitatore (Italiano o Inglese).
-   - Pulsanti switch `[ IT | EN ]` per cambiare lingua manualmente (con salvataggio preferenza in `localStorage`).
-   - Traduzione istantanea di titoli, pulsanti, etichette dei negozi Amazon, autore e footer.
+- `preferences.js`: lingua del sito, lingua dei libri e marketplace salvati separatamente. I primi valori sono suggeriti dal paese IP tramite `https://api.country.is/`; se il servizio non risponde, si usa il paese della lingua del browser. Le scelte esplicite hanno sempre precedenza.
+- `studio.js`, `studio.css`, `design-system.css`: quattro ingressi per tipo di libro, traduzioni, componenti pubblici e interfaccia responsive. Il selettore lingua mobile resta collassato.
+- `catalog.js`: unica fonte pubblica delle edizioni e delle offerte Amazon verificate. Gli store senza offerta verificata sono dichiarati; il pulsante indica lo store effettivo. `purchase.js` è condiviso da schede, anteprime e conferme campione.
+- `script.js`: catalogo interattivo e finestre esistenti, con i medesimi identificativi per tutti i sample e video.
+- `campaign.js`: banner originali, con edizione del quaderno risolta dalla lingua dei libri e testi dalla lingua del sito.
+- `assets/editorial`: quattro allegati forniti da Marco, ottimizzati in due risoluzioni per categoria. Nessuna immagine generata sostituita è rimasta nel repository.
+- Le copie WebP delle copertine servono al catalogo; originali e PDF sono mantenuti per i flussi già pubblicati.
 
-2. **Filtro Libri per Lingua (al centro in alto)**:
-   - Visualizza **Tutti** (default), solo **Italiano** o solo **English** .
-   - Contatore dinamico dei libri presenti in catalogo per ciascuna lingua.
-   - Transizione fluida e reattiva con messaggi di stato.
+## Flussi da preservare
 
-3. **Link Diretto a TikTok (nel footer)**:
-   - Pulsante social scuro in stile TikTok con logo, animazione hover e link diretto a **[@cozycoloringchaos](https://www.tiktok.com/@cozycoloringchaos)**.
+Invio sample: endpoint, template, allegati e servizio Brevo in `api/send-free-sample.js` invariati. Non usare dati reali per prove automatiche.
 
-4. **Richiesta Free Sample PDF via Email **:
-   - Pulsante **"Free Sample"** su ogni scheda libro e all'interno del visualizzatore di anteprima.
-   - Modale con modulo di richiesta: **Nome**, **Cognome**, **Paese** (con autoselezione e dropdown bandiere per tutti i paesi principali) ed **Email**.
-   - Invio automatico di un'email HTML reattiva ed elegante con:
-     - **File PDF allegato direttamente** alla mail (da `assets/.../Sample/`).
-     - **Copertina del libro** in primo piano.
-     - **Pulsante Amazon personalizzato** per il marketplace del paese del destinatario.
-     - **Link cliccabile al sito vetrina** (`https://indiebookstudio.github.io/cozy-coloring-chaos/`).
-     - **CC automatico a `cozycoloringchaos@gmail.com`** per la raccolta lead.
-     - Oggetto: `[Titolo Libro] - Free Sample Download `.
+Video TikTok: logica admin, autenticazione, importazione e API invariati; nella pagina admin cambiano solo i riferimenti al catalogo condiviso. Non caricare o modificare video per un controllo visivo.
 
----
+Fascicoli dei lettori: mantenere integralmente la cartella dedicata e il suo registro di route permanenti. Nessun collegamento pubblico ai fascicoli, anche nella scheda commerciale del libro.
 
-## Libri Attualmente Configurati
+## Verifiche
 
-1. **Impossible Worlds**
-   - **Autore**: Isaac McClour
-   - **Lingua**: English (`langCode: "en"`)
-   - **ASIN**: `B0HFZZ2TMH`
-   - **Store iniziale**: Amazon.com 2. **Italian Girls**
-   - **Autore**: Isaac McClour
-   - **Lingua**: English (`langCode: "en"`)
-   - **ASIN**: `B0HGJBKMGZ`
-   - **Store iniziale**: Amazon.com 3. **Innocent Paws**
-   - **Autore**: Isaac McClour
-   - **Lingua**: English (`langCode: "en"`)
-   - **ASIN**: `B0HFGBJW8Y`
-   - **Store iniziale**: Amazon.com 4. **Killer Paws**
-   - **Autore**: Isaac McClour
-   - **Lingua**: English (`langCode: "en"`)
-   - **ASIN**: `B0HGGQ3GZ8`
-   - **Store iniziale**: Amazon.com 5. **Non Rompetemi i Coglioni**
-   - **Autore**: Lucas C. Morica
-   - **Lingua**: Italiano (`langCode: "it"`)
-   - **ASIN**: `B0HF7WZBYD`
-   - **Store iniziale**: Amazon.it ---
+- `npm run test:storefront`: preferenze, paese, integrità dei flussi rispetto alla versione pubblicata e richieste dei 16 sample con provider email simulato.
+- Anteprima campioni senza invii: `/?simulateSample=success` oppure `/?simulateSample=error`, solo localhost. Il banner dichiara sempre la simulazione.
+- Prova admin senza pubblicazioni: `/__preview/videos/start`, solo sul server locale. Login e servizi sono simulati in memoria; il pulsante «Termina test» elimina la sessione di prova. `tests/preview-videos.js` non è caricato dal sito pubblico.
+- Suite dei minisiti: vedere la documentazione della cartella dedicata.
 
-## Come Aggiungere un Nuovo Libro
+La documentazione tecnica storica in `ARCHITECTURE.md` descrive il servizio di invio esistente.
 
-Apri [**`script.js`**](script.js) e aggiungi un nuovo elemento all'array `BOOKS`:
-
-```javascript
-{
-  id: "mio-nuovo-libro",
-  title: "Titolo del Libro",
-  subtitle: "Sottotitolo del libro",
-  author: "Nome Autore",
-  language: "Italiano", // oppure "English"
-  langCode: "it",       // "it" per Italiano, "en" per Inglese
-  cover: "assets/NomeCartella/Front.Cover.png",
-  defaultMarket: "it",  // "it", "com", "uk", "de", ecc.
-  asin: "B0XXXXXXXX"
-}
-```
-
----
-
-## Architettura & Invio Free Sample (Sicurezza & Brevo)
-
-L'invio delle email avviene tramite un backend serverless sicuro che protegge la chiave API di Brevo:
-
-```text
-                    GITHUB PAGES
-                 (Frontend statico)
-                         │
-                         │ HTTPS POST
-                         ▼
-               SERVERLESS BACKEND (api/send-free-sample.js)
-                         │
-                         │ BREVO_API_KEY (Environment Variable)
-                         ▼
-                      BREVO
-                         │
-                         ▼
-               EMAIL + PDF ALLEGATO
-```
-
-### Sviluppo Locale
-
-1. Copia `.env.example` in `.env`:
-   ```bash
-   cp .env.example .env
-   ```
-2. Inserisci la tua chiave API Brevo in `.env`:
-   ```text
-   BREVO_API_KEY=xkeysib-tua-chiave-qui
-   ```
-3. Avvia il server locale:
-   ```bash
-   npm start
-   ```
-4. Apri `http://localhost:3000` nel browser.
-
-### Test Automatizzati
-
-Esegui la suite di test per validare metodi HTTP, CORS, honeypot anti-spam, validazione email e assenza di secret nel frontend:
-
-```bash
-npm test
-```
-
----
-
-## Deploy del Backend Serverless (es. Vercel)
-
-1. Importa questo repository su **[Vercel](https://vercel.com)**.
-2. Nelle impostazioni del progetto su Vercel:
-   - Vai in **Settings** > **Environment Variables**.
-   - Aggiungi la variabile:
-     - **Name**: `BREVO_API_KEY`
-     - **Value**: `la_tua_nuova_chiave_brevo`
-3. Al termine del deploy, copia l'URL generato da Vercel (es. `https://cozy-coloring-chaos.vercel.app`).
-4. Su GitHub Pages, il sito utilizzerà automaticamente l'endpoint backend serverless!
-
----
-
-## Pubblicazione su GitHub Pages
-
-1. Carica i file nel tuo repository GitHub:
-   ```bash
-   git add .
-   git commit -m "Configure secure Brevo serverless dispatch"
-   git push origin main
-   ```
-2. Vai in **Settings** > **Pages** > Seleziona branch **`main`** / cartella **`root`** > **Save**.
-3. Inserisci il link generato (`https://indiebookstudio.github.io/cozy-coloring-chaos/`) nella bio di TikTok!
+Il resoconto del collaudo, i riferimenti grafici e i limiti delle prove sono in [DESIGN.md](DESIGN.md).

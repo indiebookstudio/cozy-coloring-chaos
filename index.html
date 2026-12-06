@@ -48,6 +48,8 @@
 
   <link rel="stylesheet" href="style.css?v=5.7">
   <link rel="stylesheet" href="campaign.css?v=2.1">
+  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="design-system.css">
 </head>
 <body>
   <!-- Lively background ambient gradients -->
@@ -214,17 +216,19 @@
   <!-- ============================================
        HERO & SEASONAL CAMPAIGN SECTION
        ============================================ -->
-  <section class="site-hero-section">
-    <div class="site-hero-header">
-      <!-- Brand Title -->
-      <h1 class="brand-title">COZY COLORING CHAOS</h1>
-      
-      <!-- Brand Tagline -->
-      <p class="brand-subtitle" data-i18n="brandSubtitle">Colorare cozy. Umorismo nero. Splendido caos.</p>
-    </div>
-
-    <!-- Seasonal Christmas Hero Carousel (Christmas 2026 V2) -->
+  <header class="editorial-home restored-hero">
+    <div class="editorial-intro"><h1>COZY COLORING CHAOS</h1><p data-studio="intro"></p><a class="text-link" href="#catalog-heading" data-studio="explore"></a></div>
     <div id="seasonal-campaign-banner" class="seasonal-campaign-banner"></div>
+  </header>
+  <section class="shelf-paths editorial-collections" aria-label="Collections">
+    <a href="#catalog-heading" data-home-filter="illustrated-coloring"><img src="assets/editorial/illustrated-coloring-900.webp" srcset="assets/editorial/illustrated-coloring-450.webp 450w, assets/editorial/illustrated-coloring-900.webp 900w" sizes="(max-width:700px) calc(100vw - 40px),25vw" width="900" height="600" alt="Scena cozy e dark con una poltrona, un gatto e un mistero" loading="lazy"><strong data-studio="illustratedCollection">Libri da colorare</strong></a>
+    <a href="#catalog-heading" data-home-filter="pixel-art"><img src="assets/editorial/pixel-coloring-900.webp" srcset="assets/editorial/pixel-coloring-450.webp 450w, assets/editorial/pixel-coloring-900.webp 900w" sizes="(max-width:700px) calc(100vw - 40px),25vw" width="900" height="600" alt="Libri pixel art tra atmosfere cyberpunk e horror" loading="lazy"><strong data-studio="pixelCollection">Pixel art e color by number</strong></a>
+    <a href="#catalog-heading" data-home-filter="notebooks"><img src="assets/editorial/planners-900.webp" srcset="assets/editorial/planners-450.webp 450w, assets/editorial/planners-900.webp 900w" sizes="(max-width:700px) calc(100vw - 40px),25vw" width="900" height="600" alt="Agenda, appunti e un gatto su una scrivania" loading="lazy"><strong data-studio="planners"></strong></a>
+    <a href="#catalog-heading" data-home-filter="reading"><img src="assets/editorial/gamebooks-900.webp" srcset="assets/editorial/gamebooks-450.webp 450w, assets/editorial/gamebooks-900.webp 900w" sizes="(max-width:700px) calc(100vw - 40px),25vw" width="900" height="600" alt="Due investigatori tra indizi e giochi di logica" loading="lazy"><strong data-studio="reading"></strong></a>
+  </section>
+  <section class="alibi-spotlight">
+    <a href="#card-alibi-for-two" data-book-detail="alibi-for-two"><img src="assets/books/Alibi.Per.Due/cover.webp" width="1100" height="800" alt="Alibi per due — copertina originale" loading="lazy"></a>
+    <div><h2>Alibi per due</h2><p data-studio="alibiLine"></p><p>Lucas C. Morica · Italiano</p><a class="text-link" href="https://www.amazon.it/dp/B0HTYGJWXG" target="_blank" rel="noopener noreferrer">Amazon.it ↗</a></div>
   </section>
 
   <div class="site-wrapper">
@@ -233,33 +237,20 @@
          ============================================ -->
     <main class="main-content">
       <section class="catalog-section" id="catalog-heading" aria-label="Catalogo libri">
+        <div class="catalog-masthead"><div><span class="eyebrow" data-studio="catalogEyebrow"></span><h2 data-studio="catalog"></h2></div><p data-studio="catalogNote"></p></div>
 
         <!-- Book Category Filter Pills -->
         <div class="book-filters-container">
           <div class="book-filters" role="tablist" aria-label="Filtra libri per tipologia">
-            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
-              <span class="filter-text" data-i18n="filterAll">ALL BOOKS</span>
-              <span class="filter-count" id="count-all">11</span>
-            </button>
-            <button type="button" class="filter-btn" data-filter="bold-and-easy" role="tab" aria-selected="false">
-              <span class="filter-text" data-i18n="filterBoldAndEasy">BOLD AND EASY</span>
-              <span class="filter-count" id="count-bold-and-easy">6</span>
-            </button>
-            <button type="button" class="filter-btn" data-filter="pixel-art" role="tab" aria-selected="false">
-              <span class="filter-text" data-i18n="filterPixelArt">PIXEL ART</span>
-              <span class="filter-count" id="count-pixel-art">4</span>
-            </button>
-            <button type="button" class="filter-btn" data-filter="humour" role="tab" aria-selected="false">
-              <span class="filter-text" data-i18n="filterHumour">HUMOR</span>
-              <span class="filter-count" id="count-humour">1</span>
-            </button>
-            <button type="button" class="filter-btn" data-filter="notebooks" role="tab" aria-selected="false" id="filter-btn-notebooks">
-              <span class="filter-text" data-i18n="filterNotebooks">NOTEBOOKS & PLANNERS</span>
-              <span class="filter-count" id="count-notebooks">1</span>
-            </button>
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true"><span data-i18n="filterAll">Tutti</span><span class="filter-count" id="count-all"></span></button>
+            <button type="button" class="filter-btn" data-filter="illustrated-coloring" role="tab" aria-selected="false"><span data-studio="illustratedCollection"></span><span class="filter-count" id="count-illustrated-coloring"></span></button>
+            <button type="button" class="filter-btn" data-filter="pixel-art" role="tab" aria-selected="false"><span data-studio="pixelCollection"></span><span class="filter-count" id="count-pixel-art"></span></button>
+            <button type="button" class="filter-btn" data-filter="notebooks" id="filter-btn-notebooks" role="tab" aria-selected="false"><span data-studio="planners"></span><span class="filter-count" id="count-notebooks"></span></button>
+            <button type="button" class="filter-btn" data-filter="reading" role="tab" aria-selected="false"><span data-studio="reading"></span><span class="filter-count" id="count-reading"></span></button>
           </div>
         </div>
 
+        <div class="catalog-preferences"><label><span data-studio="editionLabel"></span><select id="edition-choice"><option value="all">Tutte / All</option><option value="en">English</option><option value="it">Italiano</option><option value="fr">Français</option><option value="es">Español</option></select></label><label><span data-studio="marketLabel"></span><select id="market-choice"></select></label><span class="preferences-note" data-studio="independent"></span></div>
         <!-- Book Search Bar -->
         <div class="book-search-container">
           <div class="book-search-wrapper" role="search">
@@ -675,9 +666,14 @@
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
   <!-- Dynamic Book Catalog Loader & Marketplace Handler -->
+  <script src="preferences.js"></script>
+  <script src="catalog.js"></script>
+  <script src="purchase.js"></script>
   <script src="script.js?v=5.3"></script>
 
   <!-- Seasonal Promotional Campaign System (Christmas 2026 V2) -->
-  <script src="campaign.js?v=2.1"></script>
+
+  <script src="campaign.js?v=3"></script>
+  <script src="studio.js"></script>
 </body>
 </html>

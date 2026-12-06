@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "start": "node local-server.js",
-    "test": "node test-endpoint.js"
+    "test": "node test-endpoint.js",
+    "test:storefront": "node tests/storefront.mjs"
   }
 }

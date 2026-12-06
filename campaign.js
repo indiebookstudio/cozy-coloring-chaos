@@ -156,35 +156,12 @@ const SLIDE_DEFINITIONS = [
 // ============================================================================
 // 2. PLANNER EDITIONS PER LOCALE
 // ============================================================================
-const PLANNER_EDITIONS = {
-  it: {
-    title: "Non mi ricordo mai un cazzo",
-    cardId: "card-non-mi-ricordo-mai-un-cazzo",
-    bookId: "non-mi-ricordo-mai-un-cazzo",
-    asin: "B0HLT3HR9Z"
-  },
-  en: {
-    title: "I Can't Remember Jack Shit",
-    cardId: "card-i-cant-remember-jack-shit",
-    bookId: "i-cant-remember-jack-shit",
-    asin: "B0HM3HRQ93"
-  },
-  fr: {
-    title: "J'ai une mémoire de merde",
-    cardId: "card-jai-une-memoire-de-merde",
-    bookId: "jai-une-memoire-de-merde",
-    asin: "B0HM3VTVHN"
-  },
-  es: {
-    title: "Tengo una memoria de mierda",
-    cardId: "card-tengo-una-memoria-de-mierda",
-    bookId: "tengo-una-memoria-de-mierda",
-    asin: "B0HM7M6WB1"
-  }
-};
+const PLANNER_EDITIONS = Object.fromEntries(Object.entries({it:'non-mi-ricordo-mai-un-cazzo',en:'i-cant-remember-jack-shit',fr:'jai-une-memoire-de-merde',es:'tengo-una-memoria-de-mierda'}).map(([locale,id])=>{const book=window.BOOKS.find(b=>b.id===id);return [locale,{title:book.title,cardId:'card-'+id,bookId:id}];}));
 
 function getResolvedPlannerId(locale) {
-  return PLANNER_EDITIONS[locale] ? PLANNER_EDITIONS[locale].bookId : null;
+  const selected=window.CCCPreferences?.state.bookLanguage;
+  const edition=selected && selected!=='all' ? selected : (PLANNER_EDITIONS[locale] ? locale : 'en');
+  return PLANNER_EDITIONS[edition]?.bookId || null;
 }
 window.getResolvedPlannerId = getResolvedPlannerId;
 
@@ -758,8 +735,9 @@ function trackCampaignEvent(action, params) {
 // 6. ORDER GENERATION & SLIDE RESOLUTION
 // ============================================================================
 function getOrderForLocale(locale) {
-  const eligible = ELIGIBLE_SLIDES_BY_LOCALE[locale] || ELIGIBLE_SLIDES_BY_LOCALE.en;
-  const storageKey = 'ccc_xmas_2026_order_' + locale;
+  const editionLanguage=window.CCCPreferences?.state.bookLanguage || 'all';
+  const eligible = [...new Set([...(ELIGIBLE_SLIDES_BY_LOCALE[locale] || ELIGIBLE_SLIDES_BY_LOCALE.en),'02-lucas-agenda'])].filter(id=>{const base=SLIDE_DEFINITIONS.find(s=>s.id===id);return base.bookIds.some(bookId=>{const resolved=bookId==='planner-lucas'?getResolvedPlannerId(locale):bookId;const book=window.BOOKS.find(b=>b.id===resolved);return book && (editionLanguage==='all'||book.langCode===editionLanguage);});});
+  const storageKey = 'ccc_xmas_2026_order_' + locale + '_' + editionLanguage;
   let savedOrder = null;
 
   try {
@@ -803,17 +781,20 @@ function resolveSlide(slideId, locale) {
   const base = SLIDE_DEFINITIONS.find(s => s.id === slideId);
   if (!base) return null;
 
-  const copy = (SLIDE_TRANSLATIONS[locale] && SLIDE_TRANSLATIONS[locale][slideId]) ||
+  let copy = (SLIDE_TRANSLATIONS[locale] && SLIDE_TRANSLATIONS[locale][slideId]) ||
                (SLIDE_TRANSLATIONS.it && SLIDE_TRANSLATIONS.it[slideId]);
 
-  let assets = base.assets.default;
-  if (base.assets[locale]) {
-    assets = base.assets[locale];
-  }
-
-  const edition = (slideId === '02-lucas-agenda') ? PLANNER_EDITIONS[locale] : null;
+  const plannerId=getResolvedPlannerId(locale);
+  const editionLocale=Object.keys(PLANNER_EDITIONS).find(key=>PLANNER_EDITIONS[key].bookId===plannerId) || locale;
+  const assets = base.assets[editionLocale] || base.assets.default;
+  const edition = (slideId === '02-lucas-agenda') ? PLANNER_EDITIONS[editionLocale] : null;
   const editionTitle = edition ? edition.title : '';
   const editionId = edition ? edition.bookId : null;
+  if(edition) {
+    const plannerCopy={it:['Quaderni e agende','Un quaderno senza date per appunti, impegni e password.','Sfoglia il quaderno'],en:['Notebooks & planners','An undated notebook for notes, appointments and passwords.','Explore the notebook'],de:['Notizbücher & Kalender','Ein undatiertes Notizbuch für Notizen, Termine und Passwörter.','Notizbuch ansehen'],fr:['Carnets et agendas','Un carnet non daté pour les notes, rendez-vous et mots de passe.','Découvrir le carnet'],es:['Cuadernos y agendas','Un cuaderno sin fechas para notas, citas y contraseñas.','Ver el cuaderno'],nl:['Notitieboeken & planners','Een ongedateerd notitieboek voor notities, afspraken en wachtwoorden.','Bekijk het notitieboek'],pl:['Notesy i planery','Niedatowany notes na notatki, spotkania i hasła.','Zobacz notes'],sv:['Anteckningsböcker & kalendrar','En odaterad anteckningsbok för anteckningar, möten och lösenord.','Se anteckningsboken'],ja:['ノートと手帳','メモ、予定、パスワードを書き留める日付なしのノート。','ノートを見る']}[locale] || [];
+    copy={eyebrow:plannerCopy[0],title:edition.title,body:plannerCopy[1],cta:plannerCopy[2],alt:edition.title};
+  }
+
   const altText = (copy.alt || base.alt || '').replace('{editionTitle}', editionTitle);
   const targetCardId = edition ? edition.cardId : base.fallbackCardId;
 
@@ -827,7 +808,7 @@ function resolveSlide(slideId, locale) {
     desktopAsset: assets.desktop,
     mobileAsset: assets.mobile,
     action: base.action,
-    bookIds: base.bookIds,
+    bookIds: base.bookIds.map(id=>id==='planner-lucas'?plannerId:id),
     targetCardId: targetCardId,
     editionTitle: editionTitle,
     editionId: editionId

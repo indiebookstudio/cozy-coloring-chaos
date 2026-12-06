@@ -722,7 +722,7 @@ window.openFanVideoModal = function(videoId) {
   if (modalBookBox && modalBookTitle && modalBookLink) {
     if (video.book_slug && video.book_slug !== 'unassigned') {
       modalBookTitle.textContent = bookTitle;
-      modalBookLink.href = `index.html#book-${video.book_slug}`;
+      modalBookLink.href = `index.html#card-${video.book_slug}`;
       modalBookBox.style.display = 'block';
     } else {
       modalBookBox.style.display = 'none';
