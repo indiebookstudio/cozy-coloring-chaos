@@ -795,6 +795,13 @@ function resolveSlide(slideId, locale) {
     copy={eyebrow:plannerCopy[0],title:edition.title,body:plannerCopy[1],cta:plannerCopy[2],alt:edition.title};
   }
 
+  if (!edition) {
+    // Product names and categories replace campaign slogans; the original artwork stays intact.
+    const labels={it:['Libri da colorare','Pixel art e color by number','Libri e quaderni','Vedi i libri','Vedi il libro'],en:['Coloring books','Pixel art & color by number','Books & notebooks','View the books','View the book'],de:['Malbücher','Pixelkunst & Malen nach Zahlen','Bücher & Notizbücher','Bücher ansehen','Buch ansehen'],fr:['Livres de coloriage','Pixel art et coloriage numéroté','Livres et carnets','Voir les livres','Voir le livre'],es:['Libros para colorear','Pixel art y colorear por números','Libros y cuadernos','Ver los libros','Ver el libro'],nl:['Kleurboeken','Pixelkunst & kleuren op nummer','Boeken & notitieboeken','Bekijk de boeken','Bekijk het boek'],pl:['Kolorowanki','Pixel art i kolorowanie po numerach','Książki i notesy','Zobacz książki','Zobacz książkę'],sv:['Målarböcker','Pixelkonst & måla efter nummer','Böcker & anteckningsböcker','Se böckerna','Se boken'],ja:['塗り絵の本','ピクセルアートと数字塗り絵','本とノート','本を見る','本を見る']}[locale];
+    const products=base.bookIds.map(id=>window.BOOKS.find(book=>book.id===(id==='planner-lucas'?plannerId:id))).filter(Boolean);
+    const single=products.length===1;
+    copy={...copy,title:single?products[0].title:slideId==='07-paws-duo'?'Innocent Paws & Killer Paws':labels[slideId==='04-lucia-pixel'?1:slideId==='01-regali'?2:0],body:single?`${products[0].language} · ${products[0].author}`:products.map(book=>book.title).join(' · '),cta:labels[single?4:3]};
+  }
   const altText = (copy.alt || base.alt || '').replace('{editionTitle}', editionTitle);
   const targetCardId = edition ? edition.cardId : base.fallbackCardId;
 

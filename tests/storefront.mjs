@@ -56,3 +56,11 @@ heroCtx.window.CCCPreferences.state.bookLanguage='it';
 assert(vm.runInNewContext('resolveSlide("02-lucas-agenda","fr").desktopAsset',heroCtx).endsWith('02-lucas-agenda-desktop.webp'));
 assert(!read('index.html').includes('data-home-filter="isaac'));assert(!read('studio.js').includes('Pixel art · Lucia'));
 console.log('PASS: original hero resolves book editions independently of interface language and marketplace; category entrances use book types.');
+
+for(const ui of ['it','en','de','fr','es','nl','pl','sv','ja'])for(const edition of ['all','en','it','fr','es']){
+ heroCtx.window.CCCPreferences.state.bookLanguage=edition;
+ const slides=vm.runInNewContext(`getOrderForLocale("${ui}").map(id=>resolveSlide(id,"${ui}"))`,heroCtx);
+ assert(slides.length,`${ui}/${edition}`);
+ for(const slide of slides){assert(slide.title&&slide.cta,`${ui}/${edition}`);assert(fs.existsSync(slide.desktopAsset),slide.desktopAsset);assert(fs.existsSync(slide.mobileAsset),slide.mobileAsset);}
+}
+console.log('PASS: all 45 interface/edition combinations resolve complete hero copy and existing desktop/mobile assets.');
