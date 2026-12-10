@@ -159,9 +159,7 @@ const SLIDE_DEFINITIONS = [
 const PLANNER_EDITIONS = Object.fromEntries(Object.entries({it:'non-mi-ricordo-mai-un-cazzo',en:'i-cant-remember-jack-shit',fr:'jai-une-memoire-de-merde',es:'tengo-una-memoria-de-mierda'}).map(([locale,id])=>{const book=window.BOOKS.find(b=>b.id===id);return [locale,{title:book.title,cardId:'card-'+id,bookId:id}];}));
 
 function getResolvedPlannerId(locale) {
-  const selected=window.CCCPreferences?.state.bookLanguage;
-  const edition=selected && selected!=='all' ? selected : (PLANNER_EDITIONS[locale] ? locale : 'en');
-  return PLANNER_EDITIONS[edition]?.bookId || null;
+  return (PLANNER_EDITIONS[locale] || PLANNER_EDITIONS.en).bookId;
 }
 window.getResolvedPlannerId = getResolvedPlannerId;
 
@@ -180,17 +178,6 @@ const ELIGIBLE_SLIDES_BY_LOCALE = {
   ja: ["03-isaac-cozy", "04-lucia-pixel", "06-italian-girls", "07-paws-duo", "08-regali-internazionali"]
 };
 
-const FIRST_SLIDE_WEIGHTS = {
-  it: { "01-regali": 0, "02-lucas-agenda": 1, "03-isaac-cozy": 0, "04-lucia-pixel": 1, "05-lucas-antistress": 1, "06-italian-girls": 2, "07-paws-duo": 2, "08-regali-internazionali": 2 },
-  en: { "02-lucas-agenda": 1, "03-isaac-cozy": 0, "04-lucia-pixel": 1, "06-italian-girls": 4, "07-paws-duo": 2, "08-regali-internazionali": 2 },
-  de: { "03-isaac-cozy": 0, "04-lucia-pixel": 1, "06-italian-girls": 2, "07-paws-duo": 2, "08-regali-internazionali": 2 },
-  fr: { "02-lucas-agenda": 1, "03-isaac-cozy": 0, "04-lucia-pixel": 1, "06-italian-girls": 2, "07-paws-duo": 2, "08-regali-internazionali": 2 },
-  es: { "02-lucas-agenda": 1, "03-isaac-cozy": 0, "04-lucia-pixel": 1, "06-italian-girls": 2, "07-paws-duo": 2, "08-regali-internazionali": 2 },
-  nl: { "03-isaac-cozy": 0, "04-lucia-pixel": 1, "06-italian-girls": 2, "07-paws-duo": 2, "08-regali-internazionali": 2 },
-  pl: { "03-isaac-cozy": 0, "04-lucia-pixel": 1, "06-italian-girls": 2, "07-paws-duo": 2, "08-regali-internazionali": 2 },
-  sv: { "03-isaac-cozy": 0, "04-lucia-pixel": 1, "06-italian-girls": 2, "07-paws-duo": 2, "08-regali-internazionali": 2 },
-  ja: { "03-isaac-cozy": 0, "04-lucia-pixel": 1, "06-italian-girls": 2, "07-paws-duo": 2, "08-regali-internazionali": 2 }
-};
 
 // ============================================================================
 // 4. TRANSLATIONS ACROSS ALL 9 LANGUAGES
@@ -677,21 +664,7 @@ window.getCampaignUiText = getCampaignUiText;
 // ============================================================================
 const memorySessionStore = {};
 
-function getSessionItem(key) {
-  try {
-    return sessionStorage.getItem(key);
-  } catch (e) {
-    return memorySessionStore[key] || null;
-  }
-}
 
-function setSessionItem(key, val) {
-  try {
-    sessionStorage.setItem(key, val);
-  } catch (e) {
-    memorySessionStore[key] = val;
-  }
-}
 
 function escapeHtml(str) {
   if (!str) return '';
@@ -703,14 +676,6 @@ function escapeHtml(str) {
     .replace(/'/g, '&#39;');
 }
 
-function shuffleArray(arr) {
-  const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
 
 function getActiveLanguage() {
   if (typeof currentLanguage !== 'undefined' && currentLanguage) {
@@ -735,46 +700,9 @@ function trackCampaignEvent(action, params) {
 // 6. ORDER GENERATION & SLIDE RESOLUTION
 // ============================================================================
 function getOrderForLocale(locale) {
-  const editionLanguage=window.CCCPreferences?.state.bookLanguage || 'all';
-  const eligible = [...new Set([...(ELIGIBLE_SLIDES_BY_LOCALE[locale] || ELIGIBLE_SLIDES_BY_LOCALE.en),'02-lucas-agenda'])].filter(id=>{const base=SLIDE_DEFINITIONS.find(s=>s.id===id);return base.bookIds.some(bookId=>{const resolved=bookId==='planner-lucas'?getResolvedPlannerId(locale):bookId;const book=window.BOOKS.find(b=>b.id===resolved);return book && window.CCCCatalog.isVisible(book,editionLanguage);});});
-  const storageKey = 'ccc_xmas_2026_order_' + locale + '_' + editionLanguage;
-  let savedOrder = null;
-
-  try {
-    const raw = getSessionItem(storageKey);
-    if (raw) savedOrder = JSON.parse(raw);
-  } catch (e) {}
-
-  if (Array.isArray(savedOrder) &&
-      savedOrder.length === eligible.length &&
-      savedOrder.every(id => eligible.includes(id)) &&
-      new Set(savedOrder).size === eligible.length) {
-    return savedOrder;
-  }
-
-  // Generate weighted first slide draw
-  const weights = FIRST_SLIDE_WEIGHTS[locale] || FIRST_SLIDE_WEIGHTS.en;
-  const totalWeight = eligible.reduce((sum, id) => sum + (weights[id] || 0), 0);
-  let rand = Math.random() * totalWeight;
-  let firstId = eligible.find(id => {
-    rand -= (weights[id] || 0);
-    return rand < 0;
-  });
-
-  if (!firstId) {
-    firstId = eligible.find(id => (weights[id] || 0) > 0) || eligible[0];
-  }
-
-  // Shuffle remaining eligible slides with Fisher-Yates
-  const remaining = eligible.filter(id => id !== firstId);
-  const shuffledRemaining = shuffleArray(remaining);
-  const newOrder = [firstId, ...shuffledRemaining];
-
-  try {
-    setSessionItem(storageKey, JSON.stringify(newOrder));
-  } catch (e) {}
-
-  return newOrder;
+  const opening = locale === 'it' ? '01-regali' : '08-regali-internazionali';
+  const slides = ELIGIBLE_SLIDES_BY_LOCALE[locale] || ELIGIBLE_SLIDES_BY_LOCALE.en;
+  return [...new Set([opening, ...slides, '02-lucas-agenda'])];
 }
 
 function resolveSlide(slideId, locale) {
@@ -801,6 +729,9 @@ function resolveSlide(slideId, locale) {
     const products=base.bookIds.map(id=>window.BOOKS.find(book=>book.id===(id==='planner-lucas'?plannerId:id))).filter(Boolean);
     const single=products.length===1;
     copy={...copy,title:single?products[0].title:slideId==='07-paws-duo'?'Innocent Paws & Killer Paws':labels[slideId==='04-lucia-pixel'?1:slideId==='01-regali'?2:0],body:single?`${products[0].language} · ${products[0].author}`:products.map(book=>book.title).join(' · '),cta:labels[single?4:3]};
+  }
+  if (slideId === '01-regali' && locale === 'it') {
+    copy = {...copy, title:'Libri da regalare', body:'Libri da colorare, pixel art e agende senza date.', cta:'Scopri la selezione'};
   }
   const altText = (copy.alt || base.alt || '').replace('{editionTitle}', editionTitle);
   const targetCardId = edition ? edition.cardId : base.fallbackCardId;
@@ -871,20 +802,6 @@ function renderSlideMarkup(slide, index, isActive) {
           onerror="handleHeroImageError(this, '${slide.id}')"
         >
       </picture>
-      <div class="hero-copy">
-        <p class="hero-kicker">${escapeHtml(slide.eyebrow)}</p>
-        <h2 class="hero-title">${escapeHtml(slide.title)}</h2>
-        <p class="hero-body">${escapeHtml(slide.body)}</p>
-        <a
-          href="#${slide.targetCardId}"
-          class="hero-cta-btn"
-          onclick="handleHeroCtaClick(event, ${index})"
-          aria-label="${escapeHtml(slide.cta)} - ${escapeHtml(slide.title)}"
-        >
-          <span>${escapeHtml(slide.cta)}</span>
-          <span class="hero-cta-arrow" aria-hidden="true">→</span>
-        </a>
-      </div>
     </article>
   `;
 }
@@ -911,15 +828,6 @@ function loadSlideAssets(slideEl) {
 }
 
 function updateCarouselPauseState() {
-  const pauseBtn = document.getElementById('hero-pause');
-  const t = getCampaignUiText(currentLocale);
-
-  if (pauseBtn) {
-    pauseBtn.textContent = isPaused ? '▶' : 'Ⅱ';
-    pauseBtn.setAttribute('aria-label', isPaused ? t.resume : t.pause);
-    pauseBtn.setAttribute('title', isPaused ? t.resume : t.pause);
-  }
-
   if (carouselTimer) {
     clearTimeout(carouselTimer);
     carouselTimer = null;
@@ -940,7 +848,6 @@ function showHeroSlide(targetIndex, isManual = true) {
 
   const slidesContainer = document.getElementById('hero-slides');
   const dotsContainer = document.getElementById('hero-dots');
-  const counterEl = document.getElementById('hero-counter');
   const announcerEl = document.getElementById('hero-announce');
 
   if (slidesContainer) {
@@ -963,12 +870,6 @@ function showHeroSlide(targetIndex, isManual = true) {
     });
   }
 
-  if (counterEl) {
-    const currentNum = String(currentIndex + 1).padStart(2, '0');
-    const totalNum = String(count).padStart(2, '0');
-    counterEl.textContent = `${currentNum} / ${totalNum}`;
-  }
-
   const activeSlide = arrangedSlides[currentIndex];
   if (activeSlide) {
     if (isManual) {
@@ -989,31 +890,6 @@ function showHeroSlide(targetIndex, isManual = true) {
   updateCarouselPauseState();
 }
 
-function handleHeroCtaClick(event, slideIndex) {
-  if (event) event.preventDefault();
-  const slide = arrangedSlides[slideIndex];
-  if (!slide) return;
-
-  trackCampaignEvent('campaign_slide_click', {
-    campaign: SEASONAL_CAMPAIGN.id,
-    slideId: slide.id,
-    uiLocale: currentLocale,
-    editionId: slide.editionId || null,
-    position: slideIndex + 1
-  });
-
-  if (slide.action === 'show-selection') {
-    if (typeof window.showGiftSelection === 'function') {
-      window.showGiftSelection(slide.bookIds);
-    }
-  } else if (slide.action === 'show-book') {
-    const bookId = (slide.bookIds && slide.bookIds[0]) || slide.id;
-    if (typeof window.scrollToBookCard === 'function') {
-      window.scrollToBookCard(bookId);
-    }
-  }
-}
-window.handleHeroCtaClick = handleHeroCtaClick;
 window.goToChristmasSlide = showHeroSlide;
 
 // ============================================================================
@@ -1042,9 +918,6 @@ function mountSeasonalHero() {
     return `<button type="button" class="hero-dot" data-index="${i}" aria-label="${escapeHtml(label)}" aria-current="${i === currentIndex}"></button>`;
   }).join('');
 
-  const currentNum = String(currentIndex + 1).padStart(2, '0');
-  const totalNum = String(arrangedSlides.length).padStart(2, '0');
-
   container.innerHTML = `
     <section
       class="hero-carousel"
@@ -1057,16 +930,8 @@ function mountSeasonalHero() {
       <div class="hero-slides" id="hero-slides">
         ${slidesHtml}
       </div>
-      <div class="hero-controls" role="group" aria-label="Controlli carosello">
-        <button type="button" class="hero-nav-btn" id="hero-prev" aria-label="${escapeHtml(t.prev)}">‹</button>
-        <div class="hero-dots" id="hero-dots" role="tablist" aria-label="Seleziona banner">
-          ${dotsHtml}
-        </div>
-        <button type="button" class="hero-nav-btn" id="hero-next" aria-label="${escapeHtml(t.next)}">›</button>
-        <button type="button" class="hero-pause-btn" id="hero-pause" aria-label="${escapeHtml(isPaused ? t.resume : t.pause)}">
-          ${isPaused ? '▶' : 'Ⅱ'}
-        </button>
-        <span class="hero-counter" id="hero-counter">${currentNum} / ${totalNum}</span>
+      <div class="hero-dots" id="hero-dots" role="group" aria-label="${escapeHtml(t.carouselAriaLabel)}">
+        ${dotsHtml}
       </div>
       <div class="sr-only" id="hero-announce" aria-live="polite"></div>
     </section>
@@ -1078,25 +943,10 @@ function mountSeasonalHero() {
 
 function attachHeroEvents() {
   const carousel = document.getElementById('christmas-hero-carousel');
-  const prevBtn = document.getElementById('hero-prev');
-  const nextBtn = document.getElementById('hero-next');
-  const pauseBtn = document.getElementById('hero-pause');
   const dotsContainer = document.getElementById('hero-dots');
 
   if (!carousel) return;
 
-  if (prevBtn) {
-    prevBtn.onclick = () => showHeroSlide(currentIndex - 1, true);
-  }
-  if (nextBtn) {
-    nextBtn.onclick = () => showHeroSlide(currentIndex + 1, true);
-  }
-  if (pauseBtn) {
-    pauseBtn.onclick = () => {
-      isPaused = !isPaused;
-      updateCarouselPauseState();
-    };
-  }
   if (dotsContainer) {
     dotsContainer.onclick = (e) => {
       const dot = e.target.closest('.hero-dot');
@@ -1206,9 +1056,6 @@ function updateCampaignTranslations(langCode) {
     return `<button type="button" class="hero-dot" data-index="${i}" aria-label="${escapeHtml(label)}" aria-current="${i === currentIndex}"></button>`;
   }).join('');
 
-  const currentNum = String(currentIndex + 1).padStart(2, '0');
-  const totalNum = String(arrangedSlides.length).padStart(2, '0');
-
   // Synchronous DOM replacement: removes old slide before any flash of wrong cover
   container.innerHTML = `
     <section
@@ -1222,16 +1069,8 @@ function updateCampaignTranslations(langCode) {
       <div class="hero-slides" id="hero-slides">
         ${slidesHtml}
       </div>
-      <div class="hero-controls" role="group" aria-label="Controlli carosello">
-        <button type="button" class="hero-nav-btn" id="hero-prev" aria-label="${escapeHtml(t.prev)}">‹</button>
-        <div class="hero-dots" id="hero-dots" role="tablist" aria-label="Seleziona banner">
-          ${dotsHtml}
-        </div>
-        <button type="button" class="hero-nav-btn" id="hero-next" aria-label="${escapeHtml(t.next)}">›</button>
-        <button type="button" class="hero-pause-btn" id="hero-pause" aria-label="${escapeHtml(isPaused ? t.resume : t.pause)}">
-          ${isPaused ? '▶' : 'Ⅱ'}
-        </button>
-        <span class="hero-counter" id="hero-counter">${currentNum} / ${totalNum}</span>
+      <div class="hero-dots" id="hero-dots" role="group" aria-label="${escapeHtml(t.carouselAriaLabel)}">
+        ${dotsHtml}
       </div>
       <div class="sr-only" id="hero-announce" aria-live="polite"></div>
     </section>

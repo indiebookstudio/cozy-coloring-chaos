@@ -11,6 +11,7 @@ import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
+const previewOnly = process.env.CCC_LOCAL_PREVIEW === '1';
 
 // 1. Simple .env parser for local environment
 function loadEnv() {
@@ -38,7 +39,7 @@ function loadEnv() {
   }
 }
 
-loadEnv();
+if (!previewOnly) loadEnv();
 
 const PORT = parseInt(process.env.PORT || '3000', 10);
 
@@ -80,6 +81,11 @@ const MIME_TYPES = {
 const server = http.createServer(async (req, res) => {
   const parsedUrl = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
   const pathname = decodeURIComponent(parsedUrl.pathname);
+  if (pathname.split(/[\/\\]/).some(segment => segment.startsWith('.'))) {
+    res.writeHead(404);
+    res.end();
+    return;
+  }
   if (await previewVideos(req, res, parsedUrl)) return;
 
   // Explicit local-only UI simulation. Never invokes the email provider.
@@ -93,6 +99,11 @@ const server = http.createServer(async (req, res) => {
   // 1. Route API endpoints (Edge Function adapter)
   const apiHandler = API_ROUTES[pathname];
   if (apiHandler) {
+    if (previewOnly) {
+      res.writeHead(503, {'Content-Type':'application/json'});
+      res.end(JSON.stringify({success:false, error:'Live integrations are disabled in local preview.'}));
+      return;
+    }
     try {
       const chunks = [];
       for await (const chunk of req) chunks.push(chunk);
@@ -162,7 +173,7 @@ const server = http.createServer(async (req, res) => {
   });
 });
 
-server.listen(PORT, () => {
+server.listen(PORT, previewOnly ? '127.0.0.1' : undefined, () => {
   console.log('====================================================');
   console.log(`🎨 Cozy Coloring Chaos local server running at:`);
   console.log(`👉 http://localhost:${PORT}`);

@@ -171,9 +171,6 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     emailCopiedBtn: "Copiato! ✓",
     emailOpenGmail: "Apri Gmail Web",
     emailOpenApp: "Apri Client Email",
-    navBooks: "Libri",
-    navAuthors: "Autori",
-    navFanVideos: "Fan Videos",
     fanVideosHeroTitle: "Fan Videos",
     fanVideosHeroSubtitle: "Unboxing, sfogliate, coloring e recensioni dalla nostra fantastica community.",
     fanVideosHeroCredits: "Tutti i crediti inclusi — segui questi fantastici creator.",
@@ -347,9 +344,6 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     emailCopiedBtn: "Copied! ✓",
     emailOpenGmail: "Open Gmail Web",
     emailOpenApp: "Open Mail App",
-    navBooks: "Books",
-    navAuthors: "Authors",
-    navFanVideos: "Fan Videos",
     fanVideosHeroTitle: "Fan Videos",
     fanVideosHeroSubtitle: "Unboxings, flip-throughs, coloring videos and reviews from our amazing community.",
     fanVideosHeroCredits: "Full credits included — go follow these awesome creators.",
@@ -522,9 +516,6 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     emailCopiedBtn: "Kopiert! ✓",
     emailOpenGmail: "Gmail Web öffnen",
     emailOpenApp: "E-Mail-App öffnen",
-    navBooks: "Bücher",
-    navAuthors: "Autoren",
-    navFanVideos: "Fan Videos",
     fanVideosHeroTitle: "Fan-Videos",
     fanVideosHeroSubtitle: "Unboxings, Durchblättern, Ausmalvideos und Rezensionen aus unserer Community.",
     fanVideosHeroCredits: "Alle Urheberrechte gewahrt – folgt diesen tollen Creatorn.",
@@ -698,9 +689,6 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     emailCopiedBtn: "Copié ! ✓",
     emailOpenGmail: "Ouvrir Gmail Web",
     emailOpenApp: "Ouvrir Client Email",
-    navBooks: "Livres",
-    navAuthors: "Auteurs",
-    navFanVideos: "Fan Videos",
     fanVideosHeroTitle: "Vidéos de Fans",
     fanVideosHeroSubtitle: "Unboxings, feuilletages, coloriages et avis de notre formidable communauté.",
     fanVideosHeroCredits: "Crédits complets inclus – suivez ces merveilleux créateurs.",
@@ -874,9 +862,6 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     emailCopiedBtn: "¡Copiado! ✓",
     emailOpenGmail: "Abrir Gmail Web",
     emailOpenApp: "Abrir App de Correo",
-    navBooks: "Libros",
-    navAuthors: "Autores",
-    navFanVideos: "Fan Videos",
     fanVideosHeroTitle: "Videos de Fans",
     fanVideosHeroSubtitle: "Unboxings, hojeadas, coloreados y reseñas de nuestra maravillosa comunidad.",
     fanVideosHeroCredits: "Créditos completos incluidos – sigue a estos fantásticos creadores.",
@@ -1050,9 +1035,6 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     emailCopiedBtn: "Gekopieerd! ✓",
     emailOpenGmail: "Open Gmail Web",
     emailOpenApp: "E-mailapp openen",
-    navBooks: "Boeken",
-    navAuthors: "Auteurs",
-    navFanVideos: "Fan Videos",
     fanVideosHeroTitle: "Fan Videos",
     fanVideosHeroSubtitle: "Unboxings, flip-throughs, kleurvideo's en recensies van onze geweldige community.",
     fanVideosHeroCredits: "Volledige credits vermeld – volg deze fantastische makers.",
@@ -1225,9 +1207,6 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     emailCopiedBtn: "Skopiowano! ✓",
     emailOpenGmail: "Otwórz Gmail Web",
     emailOpenApp: "Otwórz aplikację",
-    navBooks: "Książki",
-    navAuthors: "Autorzy",
-    navFanVideos: "Fan Videos",
     fanVideosHeroTitle: "Filmy Fanów",
     fanVideosHeroSubtitle: "Unboxingi, przeglądy, kolorowanie i recenzje od naszej wspaniałej społeczności.",
     fanVideosHeroCredits: "Wszelkie prawa i uznanie autorstwa – zaobserwuj tych fantastycznych twórców.",
@@ -1400,9 +1379,6 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     emailCopiedBtn: "Kopierad! ✓",
     emailOpenGmail: "Öppna Gmail Web",
     emailOpenApp: "Öppna e-postapp",
-    navBooks: "Böcker",
-    navAuthors: "Författare",
-    navFanVideos: "Fan Videos",
     fanVideosHeroTitle: "Fanvideor",
     fanVideosHeroSubtitle: "Uppackningar, bläddringar, färgläggningsvideor och recensioner från vår fantastiska gemenskap.",
     fanVideosHeroCredits: "Fullständiga krediter – följ dessa fantastiska skapare.",
@@ -1574,9 +1550,6 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     emailCopiedBtn: "コピー完了! ✓",
     emailOpenGmail: "Gmail Webを開く",
     emailOpenApp: "メールアプリを開く",
-    navBooks: "本",
-    navAuthors: "著者",
-    navFanVideos: "Fan Videos",
     fanVideosHeroTitle: "ファン動画",
     fanVideosHeroSubtitle: "コミュニティによる開封、パラパラめくり、ぬりえ、レビュー動画。",
     fanVideosHeroCredits: "すべてのクレジット明記 – 素晴らしいクリエイターをぜひフォローしてください。",
@@ -1851,7 +1824,6 @@ function handleImageError(imgElement, bookTitle) {
  */
 function updateInterfaceLanguage(lang) {
   currentLanguage = TRANSLATIONS[lang] ? lang : 'en';
-  window.CCCPreferences?.set('uiLocale', currentLanguage);
   const t = TRANSLATIONS[currentLanguage] || TRANSLATIONS.en;
 
   // Update default selected Amazon store for all books based on website language
@@ -1891,6 +1863,8 @@ function updateInterfaceLanguage(lang) {
     if (ogDesc) ogDesc.setAttribute('content', targetDesc);
     if (twitterDesc) twitterDesc.setAttribute('content', targetDesc);
   }
+
+  window.CCCPreferences?.localizeNavigation();
 
   // Update elements with data-i18n
   document.querySelectorAll('[data-i18n]').forEach((el) => {
@@ -2077,7 +2051,7 @@ function updateFreeSampleModalTranslations(t) {
  * International coloring titles remain visible for every edition preference.
  */
 function isBookVisibleForLanguage(book, lang) {
-  const edition = window.CCCPreferences?.state.bookLanguage || 'all';
+  const edition = ['en','it','fr','es'].includes(lang) ? lang : 'en';
   return window.CCCCatalog.isVisible(book, edition);
 }
 
@@ -2201,8 +2175,10 @@ window.openSampleModal = function(bookId, mode = 'preview') {
   document.querySelectorAll('.market-trigger').forEach(t => t.setAttribute('aria-expanded', 'false'));
   document.querySelectorAll('.book-card').forEach(c => c.classList.remove('has-open-dropdown'));
 
+  const isColoringBook = isBookCategory(book, 'coloring');
+  const hasColored = isColoringBook && Array.isArray(book.colored) && book.colored.length > 0;
   activePreviewBook = book;
-  activePreviewMode = (mode === 'colored' && Array.isArray(book.colored) && book.colored.length > 0)
+  activePreviewMode = (mode === 'colored' && hasColored)
     ? 'colored'
     : 'preview';
   currentPreviewIndex = 0;
@@ -2217,7 +2193,6 @@ window.openSampleModal = function(bookId, mode = 'preview') {
 
   if (titleEl) titleEl.textContent = book.title;
 
-  const hasColored = Array.isArray(book.colored) && book.colored.length > 0;
   const hasPreview = Array.isArray(book.preview) && book.preview.length > 0;
 
   if (tabsContainer) {
@@ -2231,22 +2206,10 @@ window.openSampleModal = function(bookId, mode = 'preview') {
   }
 
   if (footerEl) {
-    let marketKey = selectedMarketState[book.id];
-    if (!marketKey || !AMAZON_MARKETS[marketKey]) {
-      marketKey = getDefaultMarketForLanguage(book, currentLanguage);
-    }
-    const targetUrl = getBookUrlForMarket(book, marketKey);
-    const marketInfo = AMAZON_MARKETS[marketKey] || { name: 'Amazon', buttonLabel: 'Amazon' };
-    const label = marketInfo.buttonLabel || marketInfo.name;
-    const buttonText = (typeof t.viewOn === 'function') ? t.viewOn(label) : `VIEW ON ${label.toUpperCase()}`;
-    const ariaText = (typeof t.ariaViewMarket === 'function') ? t.ariaViewMarket(book.title, marketInfo.name) : `View ${book.title} on Amazon`;
-
-    const buyButtonsHtml = window.CCCPurchase.render(book, marketKey, currentLanguage);
-
     footerEl.innerHTML = `
       <div style="display: flex; flex-direction: column; width: 100%; max-width: 380px; gap: 0.6rem; align-items: center;">
-        ${buyButtonsHtml}
-        ${book.samplePdf ? `
+        <div id="preview-purchase">${renderMarketplacePurchase(book)}</div>
+        ${isColoringBook && book.samplePdf ? `
         <button 
           type="button" 
           class="chip-sample-btn" 
@@ -2267,8 +2230,56 @@ window.openSampleModal = function(bookId, mode = 'preview') {
     modal.classList.add('open');
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
+    if (document.body.classList.contains('storefront-page')) {
+      const url = new URL(location.href);
+      if (url.searchParams.get('modal') !== book.id) {
+        url.searchParams.delete('page');
+        url.searchParams.delete('mode');
+        if (activePreviewMode === 'colored') url.searchParams.set('mode', 'colored');
+        url.searchParams.set('modal', book.id);
+        history.replaceState(null, '', url);
+      }
+    }
   }
 };
+
+function renderMarketplacePurchase(book) {
+  const t = TRANSLATIONS[currentLanguage] || TRANSLATIONS.en;
+  const market = window.CCCPreferences?.state.marketplace || selectedMarketState[book.id] || getDefaultMarketForLanguage(book, currentLanguage);
+  const selector = window.CCCPreferences ? {markets: AMAZON_MARKETS, label: t.ariaSelectMarket(book.title)} : null;
+  return window.CCCPurchase.render(book, market, currentLanguage, selector);
+}
+
+const editionChoices = new Map();
+const editionFlags = {it: 'it', en: 'gb', fr: 'fr', es: 'es'};
+const editionPrompts = {
+  it: 'Disponibile nelle seguenti lingue:', en: 'Available in:', fr: 'Disponible en :', es: 'Disponible en:',
+  de: 'Verfügbar in:', nl: 'Beschikbaar in:', pl: 'Dostępne w:', sv: 'Tillgänglig på:', ja: '対応言語：'
+};
+
+function renderEditionButtons(book) {
+  const editions = window.CCCCatalog.editions(book);
+  if (editions.length < 2) return '';
+  const names = new Intl.DisplayNames([currentLanguage], {type:'language'});
+  const label = editionPrompts[currentLanguage] || editionPrompts.en;
+  return `<div class="book-editions" role="group" aria-label="${escapeHtml(label)}">
+    <span>${label}</span>
+    <div class="book-edition-options">${editions.map(edition => {
+      const code = edition.langCode;
+      return `<button type="button" class="book-edition-option" data-edition-book="${escapeHtml(edition.id)}" aria-pressed="${edition.id === book.id}" aria-label="${escapeHtml(names.of(code))}" title="${escapeHtml(names.of(code))}"><img src="https://flagcdn.com/48x36/${editionFlags[code]}.png" width="21" height="15" alt="" loading="lazy">${code.toUpperCase()}</button>`;
+    }).join('')}</div>
+  </div>`;
+}
+
+function refreshMarketplacePurchases(market) {
+  for (const component of document.querySelectorAll('[data-purchase-book]')) {
+    const book = BOOKS.find(entry => entry.id === component.dataset.purchaseBook);
+    if (!book) continue;
+    const select = component.querySelector('[data-purchase-market]');
+    if (select) select.value = market;
+    component.querySelector('[data-purchase-offer]').innerHTML = window.CCCPurchase.renderOffers(book, market, currentLanguage);
+  }
+}
 
 window.switchModalMode = function(mode) {
   if (!activePreviewBook) return;
@@ -2287,6 +2298,13 @@ window.closeSampleModal = function() {
     document.body.style.overflow = '';
   }
   activePreviewBook = null;
+  if (document.body.classList.contains('storefront-page')) {
+    const url = new URL(location.href);
+    if (url.searchParams.has('modal')) {
+      for (const key of ['modal','page','mode']) url.searchParams.delete(key);
+      history.replaceState(null, '', url);
+    }
+  }
   isMagnifierActive = false;
   updateMagnifierUI();
 };
@@ -3400,8 +3418,8 @@ function createBookCard(book, index) {
   const safeTitle = escapeHtml(book.title || 'Untitled Book');
   const safeSubtitle = book.subtitle ? escapeHtml(book.subtitle) : '';
   const safeAuthor = book.author ? escapeHtml(book.author) : '';
-  const safeLang = book.language ? escapeHtml(book.language) : '';
-  const safeCover = book.cover ? escapeHtml(book.cover.replace(/Front\.Cover\.png$/, 'Front.Cover.webp')) : '';
+  const safeLang = escapeHtml(window.CCCCatalog.editionLabel(book, currentLanguage));
+  const safeCover = escapeHtml(window.CCCCatalog.coverImage(book));
 
   const isComingSoon = !!book.isComingSoon;
   const isNew = !isComingSoon && !!book.isNew;
@@ -3413,8 +3431,9 @@ function createBookCard(book, index) {
   }
 
   const hasPreview = Array.isArray(book.preview) && book.preview.length > 0;
-  const hasColored = Array.isArray(book.colored) && book.colored.length > 0;
-  const hasSample = !!book.samplePdf;
+  const isColoringBook = isBookCategory(book, 'coloring');
+  const hasColored = isColoringBook && Array.isArray(book.colored) && book.colored.length > 0;
+  const hasSample = isColoringBook && !!book.samplePdf;
 
   const iconEye = `<svg class="chip-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>`;
   const iconPalette = `<svg class="chip-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>`;
@@ -3430,9 +3449,9 @@ function createBookCard(book, index) {
         <span>${t.previewBtn || 'Preview'}</span>
       </button>
     `;
-  } else if (isComingSoon) {
+  } else {
     previewChipHtml = `
-      <button type="button" class="chip-preview-btn is-disabled" disabled aria-disabled="true" title="${escapeHtml(t.badgeComingSoon || 'Coming Soon')}">
+      <button type="button" class="chip-preview-btn is-disabled" disabled>
         ${iconEye}
         <span>${t.previewBtn || 'Preview'}</span>
       </button>
@@ -3448,9 +3467,9 @@ function createBookCard(book, index) {
         <span>${t.coloredBtn || 'Colored'}</span>
       </button>
     `;
-  } else if (isComingSoon) {
+  } else {
     coloredChipHtml = `
-      <button type="button" class="chip-colored-btn is-disabled" disabled aria-disabled="true" title="${escapeHtml(t.badgeComingSoon || 'Coming Soon')}">
+      <button type="button" class="chip-colored-btn is-disabled" disabled>
         ${iconPalette}
         <span>${t.coloredBtn || 'Colored'}</span>
       </button>
@@ -3466,9 +3485,9 @@ function createBookCard(book, index) {
         <span>${t.freeSampleBtn || 'Free Sample'}</span>
       </button>
     `;
-  } else if (isComingSoon) {
+  } else {
     sampleChipHtml = `
-      <button type="button" class="chip-sample-btn is-disabled" disabled aria-disabled="true" title="${escapeHtml(t.badgeComingSoon || 'Coming Soon')}">
+      <button type="button" class="chip-sample-btn is-disabled" disabled>
         ${iconSample}
         <span>${t.freeSampleBtn || 'Free Sample'}</span>
       </button>
@@ -3486,7 +3505,7 @@ function createBookCard(book, index) {
       : `Fan Videos - ${safeTitle}`;
     const videosUrl = `fan-videos.html?book=${encodeURIComponent(book.id)}`;
     videosChipHtml = `
-      <a href="${videosUrl}" class="chip-videos-btn" aria-label="${escapeHtml(videosAria)}" title="${escapeHtml(videosAria)}">
+      <a href="${videosUrl}" class="chip-videos-btn" aria-label="${escapeHtml(videosAria)}">
         ${iconVideos}
         <span>${escapeHtml(videosLabel)}</span>
       </a>
@@ -3495,9 +3514,9 @@ function createBookCard(book, index) {
     // Disabled state: non-clickable button with disabled tooltip for books without community videos
     const disabledTitle = t.noVideosAvailable || 'Nessun fan video disponibile per questo libro';
     videosChipHtml = `
-      <button type="button" class="chip-videos-btn is-disabled" disabled aria-disabled="true" title="${escapeHtml(disabledTitle)}" aria-label="${escapeHtml(disabledTitle)} - ${safeTitle}">
+      <button type="button" class="chip-videos-btn is-disabled" disabled aria-label="${escapeHtml(disabledTitle)} - ${safeTitle}">
         ${iconVideos}
-        <span>${escapeHtml(videosLabel)}</span>
+        <span>${escapeHtml(disabledTitle)}</span>
       </button>
     `;
   }
@@ -3514,7 +3533,7 @@ function createBookCard(book, index) {
     ? `<p class="book-subtitle">${safeSubtitle}</p>` 
     : '';
 
-  const actionAreaHtml = `<div class="book-action-area">${window.CCCPurchase.render(book, window.CCCPreferences?.state.marketplace || getDefaultMarketForLanguage(book, currentLanguage), currentLanguage)}</div>`;
+  const actionAreaHtml = `<div class="book-action-area">${renderMarketplacePurchase(book)}</div>`;
 
   return `
     <article class="book-card ${isComingSoon ? 'book-card-coming-soon' : ''}" role="listitem" id="card-${escapeHtml(book.id || index)}">
@@ -3552,14 +3571,15 @@ function createBookCard(book, index) {
 
         <div class="book-meta-row">
           ${previewChipHtml}
-          ${coloredChipHtml}
-          ${sampleChipHtml}
+          ${isColoringBook ? coloredChipHtml : ''}
+          ${isColoringBook ? sampleChipHtml : ''}
           ${videosChipHtml}
         </div>
         
         <span class="edition-language">${safeLang}</span>
         ${authorHtml}
         ${subtitleHtml}
+        ${renderEditionButtons(book)}
 
         ${actionAreaHtml}
       </div>
@@ -3575,10 +3595,23 @@ function renderBooks() {
   const booksContainer = document.getElementById('books-grid');
   if (!booksContainer) return;
 
+  const collectionResults = document.getElementById('collection-results');
+  if (collectionResults) {
+    const activeCollection = window.activeGiftSelectionBookIds?.length ? '' :
+      (['bold-and-easy', 'humour'].includes(currentBookFilter) ? 'illustrated-coloring' : currentBookFilter);
+    for (const button of document.querySelectorAll('[data-home-filter]')) {
+      button.setAttribute('aria-pressed', String(button.dataset.homeFilter === activeCollection));
+    }
+    collectionResults.hidden = !currentBookFilter && !currentSearchQuery && !window.activeGiftSelectionBookIds?.length;
+    if (collectionResults.hidden) return;
+  }
+
   const t = TRANSLATIONS[currentLanguage] || TRANSLATIONS.en;
 
   // Filter books by language visibility and category/author or active gift selection
-  const visibleBooks = BOOKS.filter(book => isBookVisibleForLanguage(book, currentLanguage));
+  const visibleBooks = BOOKS.filter(book => window.CCCCatalog.editionGroup(book) ||
+    (currentBookFilter === 'reading' && book.category === 'reading') ||
+    isBookVisibleForLanguage(book, currentLanguage));
   let filteredBooks;
   if (window.activeGiftSelectionBookIds && Array.isArray(window.activeGiftSelectionBookIds) && window.activeGiftSelectionBookIds.length > 0) {
     filteredBooks = visibleBooks.filter(book => window.activeGiftSelectionBookIds.includes(book.id));
@@ -3597,6 +3630,18 @@ function renderBooks() {
       return title.includes(q) || subtitle.includes(q) || author.includes(q) || category.includes(q);
     });
   }
+
+  const displayedGroups = new Set();
+  filteredBooks = filteredBooks.flatMap(book => {
+    const group = window.CCCCatalog.editionGroup(book);
+    if (!group) return [book];
+    if (displayedGroups.has(group)) return [];
+    displayedGroups.add(group);
+    const editions = filteredBooks.filter(entry => window.CCCCatalog.editionGroup(entry) === group);
+    return [editions.find(entry => entry.id === editionChoices.get(group)) ||
+      editions.find(entry => entry.langCode === currentLanguage) ||
+      editions.find(entry => entry.langCode === 'en') || book];
+  });
 
   if (filteredBooks.length === 0) {
     const emptyMessage = currentSearchQuery
@@ -3823,8 +3868,14 @@ function attachEventListeners() {
   document.querySelectorAll('.lang-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       const selectedLang = btn.getAttribute('data-lang');
-      if (selectedLang && selectedLang !== currentLanguage) {
-        updateInterfaceLanguage(selectedLang);
+      if (selectedLang) {
+        const url = new URL(location.href);
+        if (url.searchParams.has('lang')) {
+          url.searchParams.delete('lang');
+          history.replaceState(null, '', url);
+        }
+        if (window.CCCPreferences) window.CCCPreferences.set('uiLocale', selectedLang);
+        else if (selectedLang !== currentLanguage) updateInterfaceLanguage(selectedLang);
       }
       // Close mobile dropdown if open
       const langMobileDropdown = document.getElementById('lang-mobile-dropdown');
@@ -4030,7 +4081,7 @@ function clearGiftSelection() {
   if (typeof updateGiftSelectionBanner === 'function') {
     updateGiftSelectionBanner();
   }
-  setBookFilter('all');
+  setBookFilter(document.getElementById('collection-results') ? 'illustrated-coloring' : 'all');
 }
 window.clearGiftSelection = clearGiftSelection;
 
@@ -4096,8 +4147,12 @@ function scrollToBookCard(bookId) {
   }
 
   const targetBook = BOOKS.find(b => b.id === resolvedId);
+  const group = targetBook && window.CCCCatalog.editionGroup(targetBook);
+  if (group) editionChoices.set(group, targetBook.id);
   if (targetBook && !isBookCategory(targetBook, currentBookFilter)) {
-    setBookFilter('all');
+    const category = ['bold-and-easy','humour','humor'].includes(targetBook.category)
+      ? 'illustrated-coloring' : targetBook.category;
+    setBookFilter(category);
   } else {
     renderBooks();
   }
@@ -4129,17 +4184,20 @@ function initApp() {
   initFreeSampleModalEvents();
   initMagnifierEvents();
 
-  // 3. Render page according to initial language & default filter 'all'
+  const urlParams = new URLSearchParams(location.search);
+  const filterParam = urlParams.get('category') || urlParams.get('filter') || urlParams.get('author');
+  const searchParam = urlParams.get('q') || urlParams.get('search');
+  if (document.getElementById('collection-results') && !filterParam && !searchParam && !/^#(?:card|book)-/.test(location.hash)) {
+    currentBookFilter = 'illustrated-coloring';
+  }
+  // 3. Render the initial language and any linked collection.
   updateInterfaceLanguage(currentLanguage);
 
   // 4. Check URL parameter or hash for initial category/author filter
   try {
-    const urlParams = new URLSearchParams(window.location.search);
-    const filterParam = urlParams.get('category') || urlParams.get('filter') || urlParams.get('author');
     if (filterParam) {
       setBookFilter(filterParam);
     }
-    const searchParam = urlParams.get('q') || urlParams.get('search');
     if (searchParam) {
       currentSearchQuery = searchParam.trim();
       const searchInput = document.getElementById('book-search-input');
@@ -4167,10 +4225,46 @@ function initApp() {
     }
   } catch (e) {}
 
-  window.CCCPreferences?.subscribe(() => {
-    if (currentLanguage !== window.CCCPreferences.state.uiLocale) updateInterfaceLanguage(window.CCCPreferences.state.uiLocale);
-    BOOKS.forEach(b => selectedMarketState[b.id] = window.CCCPreferences.state.marketplace);
-    updateFilterCounts(); renderBooks();
+  document.addEventListener('change', event => {
+    if (event.target.matches('[data-purchase-market]')) {
+      window.CCCPreferences.set('marketplace', event.target.value);
+    }
+  });
+  document.addEventListener('click', event => {
+    const button = event.target.closest('[data-edition-book]');
+    if (!button || button.getAttribute('aria-pressed') === 'true') return;
+    const selected = BOOKS.find(book => book.id === button.dataset.editionBook);
+    if (!selected) return;
+    const group = window.CCCCatalog.editionGroup(selected);
+    const card = button.closest('.book-card');
+    const index = [...card.parentElement.children].indexOf(card);
+    editionChoices.set(group, selected.id);
+    card.outerHTML = createBookCard(selected, index);
+    const nextCard = document.getElementById('card-' + selected.id);
+    nextCard.querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      nextCard.animate([{opacity:.55}, {opacity:1}], {duration:230, easing:'ease-out'});
+    }
+  });
+  let edition = window.CCCPreferences?.state.bookLanguage;
+  let market = window.CCCPreferences?.state.marketplace;
+  window.CCCPreferences?.subscribe(state => {
+    if (market !== state.marketplace) {
+      market = state.marketplace;
+      BOOKS.forEach(book => selectedMarketState[book.id] = market);
+      refreshMarketplacePurchases(market);
+    }
+    if (currentLanguage !== state.uiLocale) {
+      editionChoices.clear();
+      edition = state.bookLanguage;
+      updateInterfaceLanguage(state.uiLocale);
+      const previewPurchase = document.getElementById('preview-purchase');
+      if (activePreviewBook && previewPurchase) previewPurchase.innerHTML = renderMarketplacePurchase(activePreviewBook);
+    } else if (edition !== state.bookLanguage) {
+      edition = state.bookLanguage;
+      updateFilterCounts();
+      renderBooks();
+    }
   });
   updateFooterYear();
 

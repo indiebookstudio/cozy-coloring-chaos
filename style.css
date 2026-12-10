@@ -6428,3 +6428,16 @@ body.modal-open {
 
 
 
+
+/* Reserve the same three navigation slots before the translated labels paint. */
+.site-topbar-sticky :is(.topbar-nav-books, .topbar-nav-authors, .topbar-nav-videos) {
+  justify-content: center;
+  min-inline-size: 4.65em;
+}
+
+.site-topbar-sticky .topbar-nav-videos { min-inline-size: 7em; }
+.localize-topbar .site-topbar-sticky:not([data-nav-ready]) .topbar-label[data-i18n] { visibility: hidden; }
+
+@media (max-width: 370px) {
+  .site-topbar-sticky .topbar-nav-videos { min-inline-size: 0; }
+}

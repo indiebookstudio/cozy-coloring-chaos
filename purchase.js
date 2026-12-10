@@ -1,25 +1,34 @@
 /* One purchase presentation in cards, previews and sample confirmations. */
 (() => {
-  const notices = {
-    en:'No verified offer for the selected store. Available at:',
-    it:'Nessuna offerta verificata nello store selezionato. Disponibile su:',
-    fr:'Aucune offre vérifiée dans la boutique sélectionnée. Disponible sur :',
-    es:'Sin oferta verificada en la tienda seleccionada. Disponible en:',
-    de:'Kein geprüftes Angebot im gewählten Store. Verfügbar bei:',
-    nl:'Geen geverifieerd aanbod in de gekozen winkel. Verkrijgbaar bij:',
-    pl:'Brak zweryfikowanej oferty w wybranym sklepie. Dostępne w:',
-    sv:'Inget verifierat erbjudande i den valda butiken. Finns hos:',
-    pt:'Sem oferta verificada na loja selecionada. Disponível em:',
-    ja:'選択したストアで確認済みの販売先はありません。販売先：',
-    ko:'선택한 스토어의 확인된 판매처가 없습니다. 판매처:',
-    zh:'所选商店暂无已核实的购买链接。可在以下商店购买：'
+  const searchOn = {
+    it:'Cerca su', en:'Search on', fr:'Chercher sur', es:'Buscar en', de:'Suchen auf',
+    nl:'Zoeken op', pl:'Szukaj w', sv:'Sök på', ja:'検索'
   };
   const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   window.CCCPurchase = {
-    render(book, market, language) {
+    renderOffers(book, market, language) {
       const offer = window.CCCCatalog.offer(book, market);
-      const label = offer.url ? new URL(offer.url).hostname.replace('www.','') : '';
-      return `<div class="purchase-component">${!offer.exact ? `<p class="purchase-note">${notices[language] || notices.en}</p>` : ''}<div class="purchase-buttons">${offer.url ? `<a class="btn-buy btn-buy-amazon" href="${escape(offer.url)}" target="_blank" rel="noopener noreferrer" aria-label="${escape(book.title)} — ${escape(label)}">${escape(label)} ↗</a>` : ''}${offer.lulu ? `<a class="btn-buy btn-buy-lulu" href="${escape(offer.lulu)}" target="_blank" rel="noopener noreferrer" aria-label="${escape(book.title)} — Lulu">Lulu ↗</a>` : ''}</div></div>`;
+      const domain = AMAZON_MARKETS[market]?.domain || 'amazon.it';
+      const store = domain.replace(/^amazon/, 'Amazon');
+      const search = new URL('/s', 'https://www.' + domain);
+      search.searchParams.set('k', [book.title, book.author].filter(Boolean).join(' '));
+      const label = offer.exact ? store : `${searchOn[language] || searchOn.en} ${store}`;
+      const target = offer.exact ? offer.url : search.href;
+      const amazon = `<a class="btn-buy btn-buy-amazon" href="${escape(target)}" target="_blank" rel="noopener noreferrer" aria-label="${escape(book.title)} · ${escape(label)}">${AMAZON_ICON_SVG}<span>${escape(label)}</span></a>`;
+      const comingSoon = window.TRANSLATIONS?.[language]?.badgeComingSoon || 'Coming Soon';
+      const lulu = offer.lulu
+        ? `<a class="btn-buy btn-buy-lulu" href="${escape(offer.lulu)}" target="_blank" rel="noopener noreferrer" aria-label="${escape(book.title)} · Lulu">${LULU_FULL_LOGO_SVG}</a>`
+        : `<button type="button" class="btn-buy btn-buy-lulu" disabled aria-label="Lulu · ${escape(comingSoon)}">${LULU_FULL_LOGO_SVG}<span>${escape(comingSoon)}</span></button>`;
+      return `<div class="purchase-buttons">${amazon}${lulu}</div>`;
+    },
+    render(book, market, language, selector) {
+      const options = selector ? Object.entries(selector.markets).map(([key, info]) =>
+        `<option value="${escape(key)}"${market === key ? ' selected' : ''}>${escape(info.name)}</option>`
+      ).join('') : '';
+      return `<div class="purchase-component" data-purchase-book="${escape(book.id)}">
+        ${selector ? `<select class="purchase-market" data-purchase-market aria-label="${escape(selector.label)}">${options}</select>` : ''}
+        <div class="purchase-offer" data-purchase-offer${selector ? ' aria-live="polite"' : ''}>${this.renderOffers(book, market, language)}</div>
+      </div>`;
     }
   };
 })();

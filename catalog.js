@@ -580,7 +580,19 @@ for (const book of CATALOG_BOOKS) {
  VERIFIED_AMAZON_OFFERS[book.id]=Object.fromEntries(markets.map(m=>[m,`https://www.amazon.${domains[m]}/dp/${book.asin}`]));
 }
 window.CCCCatalog = { books: CATALOG_BOOKS, offers: VERIFIED_AMAZON_OFFERS,
+ editionGroup(book) { return book.category === 'notebooks' ? 'memory-planner' : null; },
+ editions(book) {
+   const group = this.editionGroup(book);
+   return group ? CATALOG_BOOKS.filter(entry => this.editionGroup(entry) === group) : [book];
+ },
  isInternational(book) { return ['Isaac McClour','Lucia C. Marcos'].includes(book.author); },
  isVisible(book, edition = 'all') { return this.isInternational(book) || edition === 'all' || book.langCode === edition; },
+ coverImage(book) { return book.cover?.replace(/Front\.Cover\.png$/, 'Front.Cover.webp') || ''; },
+ editionLabel(book, locale) {
+   const english = {it:'In inglese', en:'In English', fr:'En anglais', es:'En inglés', de:'Auf Englisch',
+     nl:'In het Engels', pl:'Po angielsku', sv:'På engelska', ja:'英語版'};
+   if (book.langCode === 'en') return english[locale] || english.en;
+   return new Intl.DisplayNames([locale || 'en'], {type:'language'}).of(book.langCode);
+ },
  offer(book, market) { const offers=VERIFIED_AMAZON_OFFERS[book.id]||{}; const url=offers[market]||Object.values(offers)[0]||null; return {url, exact:!!offers[market], lulu:book.luluUrl||null}; }
 };

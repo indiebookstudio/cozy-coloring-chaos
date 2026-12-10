@@ -10,29 +10,111 @@ for(const original of old) assert.deepEqual(current.find(b=>b.id===original.id),
 assert.equal(read('api/send-free-sample.js'),baseline('api/send-free-sample.js'));
 for(const p of ['admin.js','api/admin-import.js','api/admin-videos.js','api/admin-auth.js','api/fan-videos.js']) assert.equal(read(p),baseline(p),`Video workflow changed: ${p}`);
 execFileSync('git',['diff','--exit-code','bd3c2ed4cb4ca66b00bb064f62770d8ad3b5cbcc','--','alibi-per-due']);
-let resolveCountry;const pending=new Promise(resolve=>resolveCountry=resolve);
-const ctx={window:{},navigator:{language:'en-US'},location:{href:'https://example.test/'},URL,AbortController,document:{documentElement:{dataset:{}}},localStorage:{getItem:()=>null,setItem(){}},setTimeout,clearTimeout,fetch:()=>pending};
-vm.runInNewContext(read('preferences.js'),ctx);
-const pref=ctx.window.CCCPreferences;
-assert.equal(pref.state.marketplace,'us');
-pref.set('bookLanguage','it');pref.set('marketplace','es');pref.set('uiLocale','fr');
-assert.equal(pref.state.bookLanguage,'it');assert.equal(pref.state.marketplace,'es');
-resolveCountry({ok:true,json:async()=>({country:'GB'})});await new Promise(r=>setTimeout(r,0));
-assert.equal(pref.state.uiLocale,'fr');assert.equal(pref.state.bookLanguage,'it');assert.equal(pref.state.marketplace,'es');
-for(const [country,lang,market] of [['US','en','us'],['GB','en','uk'],['IT','it','it'],['CA','en','ca'],['AU','en','au'],['JP','ja','jp']]){assert.equal(pref.countryDefaults(country).uiLocale,lang);assert.equal(pref.countryDefaults(country).marketplace,market);}
+const preferencesSource = read('preferences.js');
+const stored = new Map();
+const session = new Map();
+const nav = new Map();
+function visitor({browserLanguage = 'en-US', country, url = 'https://example.test/'} = {}) {
+ const context = {
+  window:{}, navigator:{languages:[browserLanguage]}, location:{href:url}, URL, AbortSignal,
+  document:{
+   documentElement:{classList:{add(){}}},
+   querySelector:()=>null,
+   querySelectorAll:selector=>[{set textContent(text){nav.set(selector,text);},closest:()=>null}]
+  },
+  localStorage:{getItem:key=>stored.get(key),setItem:(key,value)=>stored.set(key,value)},
+  sessionStorage:{getItem:key=>session.get(key),setItem:(key,value)=>session.set(key,value)},
+  fetch: async request => {
+   assert.equal(request,'https://api.country.is/');
+   return {ok:Boolean(country),json:async()=>({country})};
+  }
+ };
+ vm.runInNewContext(preferencesSource,context);
+ return context.window.CCCPreferences;
+}
+
+const netherlands = visitor({country:'NL'});
+await new Promise(resolve=>setImmediate(resolve));
+assert.equal(netherlands.state.uiLocale,'nl');
+assert.equal(netherlands.state.marketplace,'nl');
+assert.equal(nav.get('[data-i18n="navBooks"]'),'Boeken');
+const authors = visitor({url:'https://example.test/authors.html'});
+authors.localizeNavigation();
+assert.equal(authors.state.uiLocale,'nl');
+assert.equal(authors.state.marketplace,'nl');
+assert.equal(nav.get('[data-i18n="navAuthors"]'),'Auteurs');
+
+session.clear();
+const italy = visitor({browserLanguage:'en-US',country:'IT'});
+await new Promise(resolve=>setImmediate(resolve));
+assert.equal(italy.state.uiLocale,'it');
+assert.equal(italy.state.marketplace,'it');
+italy.set('bookLanguage','en');
+italy.set('marketplace','ca');
+italy.set('uiLocale','fr');
+const reloaded = visitor({country:'NL'});
+assert.equal(reloaded.state.uiLocale,'fr');
+assert.equal(reloaded.state.bookLanguage,'en');
+assert.equal(reloaded.state.marketplace,'ca');
+assert.equal(visitor({url:'https://example.test/?lang=it'}).state.uiLocale,'it');
+
+stored.clear();
+session.clear();
+const abroad = visitor({browserLanguage:'sv-SE'});
+await new Promise(resolve=>setImmediate(resolve));
+assert.equal(abroad.state.uiLocale,'sv');
+assert.equal(abroad.state.bookLanguage,'en');
+assert.equal(abroad.state.marketplace,'se');
+
+const pendingLookup = visitor({country:'NL'});
+pendingLookup.set('uiLocale','it');
+pendingLookup.set('marketplace','es');
+await new Promise(resolve=>setImmediate(resolve));
+assert.equal(pendingLookup.state.uiLocale,'it');
+assert.equal(pendingLookup.state.marketplace,'es');
+console.log('PASS: country sets language and marketplace, page navigation uses cached labels, and manual choices win.');
+
 assert.equal(read('admin.html').replace('  <script src="catalog.js"></script>\n  <script src="purchase.js"></script>\n',''),baseline('admin.html'));
 const catalogContext={window:{}};vm.runInNewContext(read('catalog.js'),catalogContext);
 const catalog=catalogContext.window.CCCCatalog;
 const alibi=catalog.books.find(b=>b.id==='alibi-for-two');
 assert.deepEqual(JSON.parse(JSON.stringify(catalog.offers[alibi.id])),{it:'https://www.amazon.it/dp/B0HTYGJWXG'});
 assert.equal(catalog.offer(alibi,'es').exact,false);assert.equal(catalog.offer(alibi,'es').url,'https://www.amazon.it/dp/B0HTYGJWXG');
+assert(!catalog.isVisible(alibi,abroad.state.bookLanguage));
+assert(catalog.isVisible(alibi,'it'));
+const paws = catalog.books.find(book=>book.id==='innocent-paws');
+assert.equal(catalog.editionLabel(paws,'it'),'In inglese');
+assert.equal(catalog.offer(paws,'ca').exact,Boolean(catalog.offers[paws.id].ca));
+const marketSource = read('script.js').match(/const AMAZON_MARKETS = \{[\s\S]*?\n\};/)[0];
+const purchaseContext = {window:{CCCCatalog:catalog},URL,AMAZON_ICON_SVG:'',LULU_FULL_LOGO_SVG:''};
+vm.runInNewContext(marketSource + '\n' + read('purchase.js'), purchaseContext);
+const markets = vm.runInNewContext('AMAZON_MARKETS',purchaseContext);
+const purchase = purchaseContext.window.CCCPurchase;
+for (const book of catalog.books) {
+ for (const [market, info] of Object.entries(markets)) {
+  const markup = purchase.renderOffers(book,market,'it');
+  const target = new URL(markup.match(/class="btn-buy btn-buy-amazon" href="([^"]+)"/)[1]);
+  assert.equal(target.hostname,'www.' + info.domain);
+  const directUrl = catalog.offers[book.id][market];
+  if (directUrl) assert.equal(target.href,directUrl);
+  else {
+   assert.equal(target.pathname,'/s');
+   assert.equal(target.searchParams.get('k'),book.title + ' ' + book.author);
+   assert(markup.includes('Cerca su'));
+  }
+  const luluUrl = catalog.offer(book,market).lulu;
+  if (luluUrl) assert(markup.includes(`class="btn-buy btn-buy-lulu" href="${luluUrl.replaceAll('&','&amp;')}"`));
+  else assert(markup.includes('class="btn-buy btn-buy-lulu" disabled'));
+ }
+}
+console.log('PASS: every edition has an active link on every selected Amazon marketplace.');
 for(const book of catalog.books){assert(catalog.offer(book,'us').url,book.id);for(const field of ['cover','samplePdf'])if(book[field])assert(fs.existsSync(book[field]),book[field]);for(const file of [...(book.preview||[]),...(book.colored||[])])assert(fs.existsSync(file),file);}
 assert.equal(catalog.books.filter(b=>catalog.offer(b,'it').lulu).length,3);
 for(const page of ['index.html','authors.html','fan-videos.html','admin.html'])assert(read(page).indexOf('catalog.js')<read(page).indexOf('src="script.js'));
 console.log('PASS: verified offers, Alibi Italian-only destination, original Lulu offers and all catalog assets.');
 const route=JSON.parse(read('alibi-per-due/config/permanent-routes.json')).editions.it;
 for(const p of ['index.html','script.js','catalog.js','purchase.js','studio.js','preferences.js']) {assert(!read(p).includes(route.code));assert(!read(p).includes('/alibi-per-due/'));}
-console.log('PASS: existing books, email handler, TikTok upload/import/auth, all QR files, country defaults and independent preferences.');
+console.log('PASS: existing books, email handler, TikTok upload/import/auth, all QR files and independent preferences.');
 // Exercise actual email handler with a mocked provider: no real email can be sent.
 process.env.BREVO_API_KEY='regression-test-key';
 const realFetch=globalThis.fetch;let payload;
@@ -49,13 +131,13 @@ try {
 // Exercise the restored hero's real edition resolver independently from UI/store choices.
 const heroCtx={window:{BOOKS:catalog.books,CCCCatalog:catalog,CCCPreferences:{state:{uiLocale:'de',bookLanguage:'fr',marketplace:'es'}}},sessionStorage:{getItem:()=>null,setItem(){}},currentLanguage:'de'};
 const heroSource=read('campaign.js');vm.runInNewContext(heroSource.slice(0,heroSource.indexOf('// 7. CAROUSEL RUNTIME')),heroCtx);
-assert.equal(vm.runInNewContext('getResolvedPlannerId("de")',heroCtx),'jai-une-memoire-de-merde');
+assert.equal(vm.runInNewContext('getResolvedPlannerId("de")',heroCtx),'i-cant-remember-jack-shit');
 assert(vm.runInNewContext('getOrderForLocale("de").includes("02-lucas-agenda")',heroCtx));
-assert(vm.runInNewContext('resolveSlide("02-lucas-agenda","de").desktopAsset',heroCtx).includes('-fr-desktop'));
+assert(vm.runInNewContext('resolveSlide("02-lucas-agenda","de").desktopAsset',heroCtx).includes('-en-desktop'));
 heroCtx.window.CCCPreferences.state.bookLanguage='it';
-assert(vm.runInNewContext('resolveSlide("02-lucas-agenda","fr").desktopAsset',heroCtx).endsWith('02-lucas-agenda-desktop.webp'));
+assert(vm.runInNewContext('resolveSlide("02-lucas-agenda","fr").desktopAsset',heroCtx).endsWith('02-lucas-agenda-fr-desktop.webp'));
 assert(!read('index.html').includes('data-home-filter="isaac'));assert(!read('studio.js').includes('Pixel art · Lucia'));
-console.log('PASS: original hero resolves book editions independently of interface language and marketplace; category entrances use book types.');
+console.log('PASS: hero uses the site language for the planner, independently of marketplace; category entrances use book types.');
 
 for(const ui of ['it','en','de','fr','es','nl','pl','sv','ja'])for(const edition of ['all','en','it','fr','es']){
  heroCtx.window.CCCPreferences.state.bookLanguage=edition;

@@ -156,15 +156,30 @@
   ]
 };
   const keys=["eyebrow", "intro", "explore", "newBook", "alibiLine", "planners", "plannersNote", "reading", "readingNote", "catalogEyebrow", "catalog", "catalogNote", "editionLabel", "marketLabel", "independent"];
+  const storefrontCopy = {
+    it: ['Agende', 'Libri-gioco', 'Sfoglia il libro', 'Le collezioni', 'Gatti curiosi e scene cozy da colorare.', 'Mostra l’edizione italiana'],
+    en: ['Planners', 'Gamebooks', 'Look inside', 'Collections', 'Curious cats and cozy scenes to color.', 'Show the Italian edition'],
+    fr: ['Agendas', 'Livres-jeux', 'Feuilleter le livre', 'Les collections', 'Des chats curieux et des scènes douillettes à colorier.', 'Afficher l’édition italienne'],
+    es: ['Agendas', 'Libros-juego', 'Ver el interior', 'Colecciones', 'Gatos curiosos y escenas acogedoras para colorear.', 'Mostrar la edición italiana'],
+    de: ['Planer', 'Spielbücher', 'Ins Buch schauen', 'Kollektionen', 'Neugierige Katzen und gemütliche Szenen zum Ausmalen.', 'Italienische Ausgabe anzeigen'],
+    nl: ['Planners', 'Spelboeken', 'Bekijk het boek', 'Collecties', 'Nieuwsgierige katten en knusse scènes om in te kleuren.', 'Toon de Italiaanse editie'],
+    pl: ['Planery', 'Książki-gry', 'Zajrzyj do książki', 'Kolekcje', 'Ciekawskie koty i przytulne sceny do kolorowania.', 'Pokaż włoskie wydanie'],
+    sv: ['Kalendrar', 'Spelböcker', 'Bläddra i boken', 'Kollektioner', 'Nyfikna katter och mysiga scener att färglägga.', 'Visa den italienska utgåvan'],
+    ja: ['手帳', 'ゲームブック', '試し読み', 'コレクション', '好奇心いっぱいの猫と、心和む場面のぬり絵。', 'イタリア語版を表示']
+  };
+  const storefrontKeys = ['planners', 'games', 'preview', 'collections', 'coloringFeature', 'showItalian'];
+
   function refresh() {
     const pref = window.CCCPreferences.state;
     const words = copy[pref.uiLocale] || copy.en;
+    const storefrontWords = storefrontCopy[pref.uiLocale] || storefrontCopy.en;
+    document.querySelectorAll('[data-storefront]').forEach(el => {
+      el.textContent = storefrontWords[storefrontKeys.indexOf(el.dataset.storefront)];
+    });
     const types={it:['Libri da colorare','Linee semplici, pixel art e umorismo.'],en:['Coloring books','Bold lines, pixel art and humor.'],de:['Malbücher','Klare Linien, Pixelkunst und Humor.'],fr:['Livres de coloriage','Traits simples, pixel art et humour.'],es:['Libros para colorear','Líneas sencillas, pixel art y humor.'],nl:['Kleurboeken','Duidelijke lijnen, pixelkunst en humor.'],pl:['Kolorowanki','Proste linie, pixel art i humor.'],sv:['Målarböcker','Tydliga linjer, pixelkonst och humor.'],ja:['塗り絵の本','太い線、ピクセルアートとユーモア。']};
     document.querySelectorAll('[data-studio]').forEach(el => {if(el.dataset.studio==='illustratedCollection'){el.textContent=types[pref.uiLocale][0];return;} if(el.dataset.studio==='pixelCollection'){el.textContent=({it:'Pixel art e color by number',en:'Pixel art & color by number',fr:'Pixel art et coloriage numéroté',es:'Pixel art y colorear por números',de:'Pixelkunst & Malen nach Zahlen',nl:'Pixelkunst & kleuren op nummer',pl:'Pixel art i kolorowanie po numerach',sv:'Pixelkonst & måla efter nummer',ja:'ピクセルアートと数字塗り絵'})[pref.uiLocale];return;} el.textContent=el.dataset.studio==='coloring' ? types[pref.uiLocale][0] : el.dataset.studio==='coloringNote' ? types[pref.uiLocale][1] : words[keys.indexOf(el.dataset.studio)] || '';});
     const internationalNote={it:'I libri da colorare internazionali sono sempre visibili.',en:'International coloring books are always shown.',de:'Internationale Malbücher werden immer angezeigt.',fr:'Les livres de coloriage internationaux restent toujours visibles.',es:'Los libros para colorear internacionales se muestran siempre.',nl:'Internationale kleurboeken zijn altijd zichtbaar.',pl:'Międzynarodowe kolorowanki są zawsze widoczne.',sv:'Internationella målarböcker visas alltid.',ja:'国際版の塗り絵の本は常に表示されます。'};
     document.querySelectorAll('[data-studio="independent"]').forEach(el=>el.textContent+=' '+internationalNote[pref.uiLocale]);
-    const edition=document.getElementById('edition-choice'); if(edition) {edition.value=pref.bookLanguage;edition.options[0].textContent=({it:'Tutte le lingue',en:'All languages',de:'Alle Sprachen',fr:'Toutes les langues',es:'Todos los idiomas',nl:'Alle talen',pl:'Wszystkie języki',sv:'Alla språk',ja:'すべての言語'})[pref.uiLocale];}
-    const market=document.getElementById('market-choice'); if(market) market.value=pref.marketplace;
     document.querySelectorAll('.brand-subtitle').forEach(el => el.textContent=words[0]);
     const title=document.querySelector('title'); if(location.pathname.endsWith('/') || location.pathname.endsWith('index.html')) title.textContent='Cozy Coloring Chaos | '+words[keys.indexOf('catalogEyebrow')];
   }
@@ -177,19 +192,31 @@
       notice.textContent = 'TEST LOCALE — Invio email simulato. Nessuna email reale viene spedita.';
       document.body.prepend(notice);
     }
-    const market=document.getElementById('market-choice');
-    if(market) {
-      for(const [key,info] of Object.entries(AMAZON_MARKETS)) market.add(new Option(info.name,key));
-      market.addEventListener('change',()=>window.CCCPreferences.set('marketplace',market.value));
-      document.getElementById('edition-choice').addEventListener('change',e=>window.CCCPreferences.set('bookLanguage',e.target.value));
-    }
-    document.querySelectorAll('[data-home-filter]').forEach(a=>a.addEventListener('click',()=>{
-      // Keep explicitly selected edition language and store during collection navigation.
-      currentSearchQuery=''; const search=document.getElementById('book-search-input'); if(search) search.value='';
-      setBookFilter(a.dataset.homeFilter);
+    document.querySelectorAll('[data-home-filter]').forEach(button => button.addEventListener('click', () => {
+      if (button.getAttribute('aria-pressed') === 'true' && !currentSearchQuery) return;
+      currentSearchQuery = '';
+      setBookFilter(button.dataset.homeFilter);
+      const url = new URL(location.href);
+      for (const key of ['category','filter','author','q','search']) url.searchParams.delete(key);
+      url.searchParams.set('category', button.dataset.homeFilter);
+      if (url.hash.startsWith('#card-')) url.hash = 'catalog-heading';
+      history.replaceState(null, '', url);
+      const results = document.getElementById('collection-results');
+      const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (results.getBoundingClientRect().top > innerHeight - 145) {
+        document.getElementById('catalog-heading').scrollIntoView({behavior: reducedMotion ? 'instant' : 'smooth'});
+      }
+      if (reducedMotion) return;
+      const cards = [...results.querySelectorAll('.book-card, .empty-state')];
+      cards.forEach((card, index) => {
+        card.animate(
+          [{opacity: 0, transform: 'translateY(12px)'}, {opacity: 1, transform: 'translateY(0)'}],
+          {duration: 380, delay: Math.min(index, 5) * 38, fill: 'backwards', easing: 'cubic-bezier(.2,.7,.25,1)'}
+        );
+      });
     }));
-    window.CCCPreferences.subscribe(()=>{refresh();if(typeof updateCampaignTranslations==='function') updateCampaignTranslations(window.CCCPreferences.state.uiLocale);}); refresh();
-    document.querySelectorAll('[data-book-detail]').forEach(link=>link.addEventListener('click',event=>{event.preventDefault();openSampleModal(link.dataset.bookDetail,'preview');}));
+    window.CCCPreferences.subscribe(refresh);
+    refresh();
     const hash=location.hash; if(hash.startsWith('#card-')) requestAnimationFrame(()=>{const card=document.getElementById(hash.slice(1));if(card)card.scrollIntoView();else {const book=window.BOOKS.find(b=>b.id===hash.slice(6));if(book)openSampleModal(book.id,'preview');}});
     // Focus containment applies to existing dialogs, without changing submission handlers.
     let outsideOpener=null;

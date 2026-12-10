@@ -41,19 +41,19 @@
   <meta id="twitter-desc" property="twitter:description" content="Cozy coloring. Dark humor. Beautiful chaos. Explore our books on Amazon.">
   <meta property="twitter:image" content="assets/books/Innocent.Paws/Front.Cover.png">
 
-  <!-- Google Fonts: Bricolage Grotesque (Bold Modern Display) & Plus Jakarta Sans (Crisp Modern Sans) -->
+  <!-- Storefront typeface -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=5.7">
+  <script src="preferences.js?v=4"></script>
+  <link rel="stylesheet" href="style.css?v=5.8">
   <link rel="stylesheet" href="campaign.css?v=2.1">
-  <link rel="stylesheet" href="studio.css">
-  <link rel="stylesheet" href="design-system.css">
+  <link rel="stylesheet" href="studio.css?v=4">
+  <link rel="stylesheet" href="design-system.css?v=3">
+  <link rel="stylesheet" href="storefront.css?v=11">
 </head>
-<body>
-  <!-- Lively background ambient gradients -->
-  <div class="bg-ambience" aria-hidden="true"></div>
+<body class="storefront-page">
 
   <!-- ============================================
        STICKY TOP NAVIGATION BAR (TIKTOK, EMAIL, LANG)
@@ -212,79 +212,38 @@
       </div>
     </div>
   </nav>
+  <script>window.CCCPreferences?.localizeNavigation(document.querySelector(".site-topbar-sticky"));</script>
 
   <!-- ============================================
        HERO & SEASONAL CAMPAIGN SECTION
        ============================================ -->
-  <header class="editorial-home restored-hero">
-    <div class="editorial-intro"><h1>COZY COLORING CHAOS</h1><p data-studio="intro"></p><a class="text-link" href="#catalog-heading" data-studio="explore"></a></div>
-    <div id="seasonal-campaign-banner" class="seasonal-campaign-banner"></div>
+  <header class="storefront-masthead">
+    <h1>Cozy Coloring Chaos</h1>
+    <p data-studio="intro">Libri da colorare, agende e libri-gioco.</p>
   </header>
-  <section class="shelf-paths editorial-collections" aria-label="Collections">
-    <a href="#catalog-heading" data-home-filter="illustrated-coloring"><img src="assets/editorial/illustrated-coloring-900.webp" srcset="assets/editorial/illustrated-coloring-450.webp 450w, assets/editorial/illustrated-coloring-900.webp 900w" sizes="(max-width:700px) calc(100vw - 40px),25vw" width="900" height="600" alt="Scena cozy e dark con una poltrona, un gatto e un mistero" loading="lazy"><strong data-studio="illustratedCollection">Libri da colorare</strong></a>
-    <a href="#catalog-heading" data-home-filter="pixel-art"><img src="assets/editorial/pixel-coloring-900.webp" srcset="assets/editorial/pixel-coloring-450.webp 450w, assets/editorial/pixel-coloring-900.webp 900w" sizes="(max-width:700px) calc(100vw - 40px),25vw" width="900" height="600" alt="Libri pixel art tra atmosfere cyberpunk e horror" loading="lazy"><strong data-studio="pixelCollection">Pixel art e color by number</strong></a>
-    <a href="#catalog-heading" data-home-filter="notebooks"><img src="assets/editorial/planners-900.webp" srcset="assets/editorial/planners-450.webp 450w, assets/editorial/planners-900.webp 900w" sizes="(max-width:700px) calc(100vw - 40px),25vw" width="900" height="600" alt="Agenda, appunti e un gatto su una scrivania" loading="lazy"><strong data-studio="planners"></strong></a>
-    <a href="#catalog-heading" data-home-filter="reading"><img src="assets/editorial/gamebooks-900.webp" srcset="assets/editorial/gamebooks-450.webp 450w, assets/editorial/gamebooks-900.webp 900w" sizes="(max-width:700px) calc(100vw - 40px),25vw" width="900" height="600" alt="Due investigatori tra indizi e giochi di logica" loading="lazy"><strong data-studio="reading"></strong></a>
-  </section>
-  <section class="alibi-spotlight">
-    <a href="#card-alibi-for-two" data-book-detail="alibi-for-two"><img src="assets/books/Alibi.Per.Due/cover.webp" width="1100" height="800" alt="Alibi per due — copertina originale" loading="lazy"></a>
-    <div><h2>Alibi per due</h2><p data-studio="alibiLine"></p><p>Lucas C. Morica · Italiano</p><a class="text-link" href="https://www.amazon.it/dp/B0HTYGJWXG" target="_blank" rel="noopener noreferrer">Amazon.it ↗</a></div>
-  </section>
-
-  <div class="site-wrapper">
-    <!-- ============================================
-         MAIN CONTENT: BOOKS SHOWCASE
-         ============================================ -->
-    <main class="main-content">
-      <section class="catalog-section" id="catalog-heading" aria-label="Catalogo libri">
-        <div class="catalog-masthead"><div><span class="eyebrow" data-studio="catalogEyebrow"></span><h2 data-studio="catalog"></h2></div><p data-studio="catalogNote"></p></div>
-
-        <!-- Book Category Filter Pills -->
-        <div class="book-filters-container">
-          <div class="book-filters" role="tablist" aria-label="Filtra libri per tipologia">
-            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true"><span data-i18n="filterAll">Tutti</span><span class="filter-count" id="count-all"></span></button>
-            <button type="button" class="filter-btn" data-filter="illustrated-coloring" role="tab" aria-selected="false"><span data-studio="illustratedCollection"></span><span class="filter-count" id="count-illustrated-coloring"></span></button>
-            <button type="button" class="filter-btn" data-filter="pixel-art" role="tab" aria-selected="false"><span data-studio="pixelCollection"></span><span class="filter-count" id="count-pixel-art"></span></button>
-            <button type="button" class="filter-btn" data-filter="notebooks" id="filter-btn-notebooks" role="tab" aria-selected="false"><span data-studio="planners"></span><span class="filter-count" id="count-notebooks"></span></button>
-            <button type="button" class="filter-btn" data-filter="reading" role="tab" aria-selected="false"><span data-studio="reading"></span><span class="filter-count" id="count-reading"></span></button>
-          </div>
-        </div>
-
-        <div class="catalog-preferences"><label><span data-studio="editionLabel"></span><select id="edition-choice"><option value="all">Tutte / All</option><option value="en">English</option><option value="it">Italiano</option><option value="fr">Français</option><option value="es">Español</option></select></label><label><span data-studio="marketLabel"></span><select id="market-choice"></select></label><span class="preferences-note" data-studio="independent"></span></div>
-        <!-- Book Search Bar -->
-        <div class="book-search-container">
-          <div class="book-search-wrapper" role="search">
-            <svg class="book-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-            <input 
-              type="text" 
-              id="book-search-input" 
-              class="book-search-input" 
-              placeholder="Cerca un libro, autore o tema..." 
-              autocomplete="off" 
-              spellcheck="false"
-              data-i18n-placeholder="searchPlaceholder"
-              data-i18n-aria="searchAriaLabel"
-              aria-label="Cerca libri nel catalogo"
-            >
-            <button 
-              type="button" 
-              id="book-search-clear" 
-              class="book-search-clear" 
-              style="display: none;" 
-              aria-label="Cancella ricerca"
-              data-i18n-aria="searchClear"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="18" y1="6" x2="6" y2="18"></line>
-                <line x1="6" y1="6" x2="18" y2="18"></line>
-              </svg>
-            </button>
-          </div>
-        </div>
-
+  <div id="seasonal-campaign-banner" class="seasonal-campaign-banner storefront-seasonal"></div>
+  <main class="storefront-collections" id="catalog-heading" aria-labelledby="collections-heading">
+    <h2 id="collections-heading" data-storefront="collections">Le collezioni</h2>
+    <div class="collection-layout" role="group" aria-labelledby="collections-heading">
+      <button type="button" class="collection-choice" data-home-filter="illustrated-coloring" aria-pressed="false" aria-controls="collection-results">
+        <img src="assets/editorial/illustrated-coloring-450.webp" srcset="assets/editorial/illustrated-coloring-450.webp 450w, assets/editorial/illustrated-coloring-900.webp 900w" sizes="(max-width:680px) 45vw, 23vw" width="450" height="300" alt="" loading="lazy">
+        <span>Bold &amp; Easy</span>
+      </button>
+      <button type="button" class="collection-choice" data-home-filter="pixel-art" aria-pressed="false" aria-controls="collection-results">
+        <img src="assets/editorial/pixel-coloring-450.webp" srcset="assets/editorial/pixel-coloring-450.webp 450w, assets/editorial/pixel-coloring-900.webp 900w" sizes="(max-width:680px) 45vw, 23vw" width="450" height="300" alt="" loading="lazy">
+        <span>Pixel art</span>
+      </button>
+      <button type="button" class="collection-choice" data-home-filter="notebooks" aria-pressed="false" aria-controls="collection-results">
+        <img src="assets/editorial/planners-450.webp" srcset="assets/editorial/planners-450.webp 450w, assets/editorial/planners-900.webp 900w" sizes="(max-width:680px) 45vw, 23vw" width="450" height="300" alt="" loading="lazy">
+        <span data-storefront="planners">Agende</span>
+      </button>
+      <button type="button" class="collection-choice" data-home-filter="reading" aria-pressed="false" aria-controls="collection-results">
+        <img src="assets/editorial/gamebooks-450.webp" srcset="assets/editorial/gamebooks-450.webp 450w, assets/editorial/gamebooks-900.webp 900w" sizes="(max-width:680px) 45vw, 23vw" width="450" height="300" alt="" loading="lazy">
+        <span data-storefront="games">Libri-gioco</span>
+      </button>
+    </div>
+    <noscript><p>Please enable JavaScript to view the catalog.</p></noscript>
+    <div id="collection-results" hidden>
         <!-- Selected Gift Ideas Banner / Chip (Active when filtering from Christmas Hero) -->
         <div id="gift-selection-bar" class="gift-selection-bar" style="display: none;" role="region" aria-label="Idee regalo selezionate">
           <div class="gift-selection-chip-wrapper">
@@ -304,55 +263,20 @@
         </div>
 
         <!-- Book Cards Container (Populated dynamically by script.js) -->
-        <div id="books-grid" class="books-grid" role="list">
-          <noscript>
-            <div class="noscript-card">
-              <p>Please enable JavaScript to view our coloring books catalog.</p>
-            </div>
-          </noscript>
-        </div>
+        <div id="books-grid" class="books-grid" role="list"></div>
 
-      </section>
-    </main>
+    </div>
+  </main>
 
-    <!-- ============================================
-         FOOTER SECTION
-         ============================================ -->
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <!-- TikTok Social CTA Button -->
-        <div class="footer-social-wrapper">
-          <a href="https://www.tiktok.com/@cozycoloringchaos" target="_blank" rel="noopener noreferrer" class="tiktok-pill-btn" aria-label="Segui @cozycoloringchaos su TikTok">
-            <div class="tiktok-icon-wrapper" aria-hidden="true">
-              <svg class="tiktok-svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 3 15.68 6.34 6.34 0 0 0 9.35 22a6.33 6.33 0 0 0 6.33-6.33V8.87a8.16 8.16 0 0 0 4.91 1.62V7.05a4.85 4.85 0 0 1-1-.36z"/>
-              </svg>
-            </div>
-            <div class="tiktok-btn-content">
-              <span class="tiktok-label" data-i18n="followTikTok">Seguici su TikTok</span>
-              <span class="tiktok-handle">@cozycoloringchaos</span>
-            </div>
-            <svg class="tiktok-arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="7" y1="17" x2="17" y2="7"></line>
-              <polyline points="7 7 17 7 17 17"></polyline>
-            </svg>
-          </a>
-        </div>
-
-        <!-- Footer Navigation Links -->
-        <nav class="footer-nav-links" aria-label="Navigazione footer">
-          <a href="index.html" class="footer-nav-link active" data-i18n="navBooks">Books</a>
-          <span class="footer-nav-sep" aria-hidden="true">&bull;</span>
-          <a href="authors.html" class="footer-nav-link" data-i18n="navAuthors">Authors</a>
-          <span class="footer-nav-sep" aria-hidden="true">&bull;</span>
-          <a href="fan-videos.html" class="footer-nav-link" data-i18n="navFanVideos">Fan Videos</a>
-        </nav>
-
-        <p class="footer-tagline" data-i18n="footerTagline">Creato per chi ama i libri da colorare un po' fuori dagli schemi.</p>
-        <p class="footer-copy">&copy; <span id="current-year"></span> Cozy Coloring Chaos. <span data-i18n="footerCopyright">Tutti i diritti riservati.</span></p>
-      </div>
-    </footer>
-  </div>
+  <footer class="site-footer storefront-footer">
+    <nav class="footer-nav-links" aria-label="Navigazione footer">
+      <a href="index.html" class="footer-nav-link active" data-i18n="navBooks">Books</a>
+      <a href="authors.html" class="footer-nav-link" data-i18n="navAuthors">Authors</a>
+      <a href="fan-videos.html" class="footer-nav-link" data-i18n="navFanVideos">Fan Videos</a>
+      <a href="https://www.tiktok.com/@cozycoloringchaos" class="footer-nav-link" target="_blank" rel="noopener noreferrer">TikTok</a>
+    </nav>
+    <p class="footer-copy">&copy; <span id="current-year"></span> Cozy Coloring Chaos</p>
+  </footer>
 
   <!-- ======================================================================
        MODAL POPUP ANTEPRIMA LIBRO (PREVIEW MODAL)
@@ -666,14 +590,13 @@
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
   <!-- Dynamic Book Catalog Loader & Marketplace Handler -->
-  <script src="preferences.js"></script>
-  <script src="catalog.js"></script>
-  <script src="purchase.js"></script>
-  <script src="script.js?v=5.3"></script>
+  <script src="catalog.js?v=2"></script>
+  <script src="purchase.js?v=5"></script>
+  <script src="script.js?v=5.11"></script>
 
   <!-- Seasonal Promotional Campaign System (Christmas 2026 V2) -->
 
-  <script src="campaign.js?v=3"></script>
-  <script src="studio.js"></script>
+  <script src="campaign.js?v=5"></script>
+  <script src="studio.js?v=4"></script>
 </body>
 </html>
