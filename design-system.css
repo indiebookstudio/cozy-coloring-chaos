@@ -910,3 +910,29 @@ body {
 .topbar-btn {
   min-height:44px
 }
+
+:is(.storefront-page, .page-authors, .page-fan-videos) {
+  --navigation-bg: #172338;
+  --navigation-hover: #293d5c;
+  --navigation-text: #f3f6fc;
+  --navigation-muted: #bdc9dc;
+}
+
+:is(.storefront-page, .page-authors, .page-fan-videos) :is(.site-topbar-sticky, .site-footer) {
+  background: var(--navigation-bg);
+  border-color: var(--navigation-hover);
+  color: var(--navigation-text);
+}
+
+.site-topbar-sticky .topbar-btn { color: var(--navigation-text); }
+.site-topbar-sticky .topbar-btn:hover {
+  background: var(--navigation-hover);
+  color: var(--navigation-text);
+}
+.site-topbar-sticky .topbar-email { display: inline-flex; }
+.site-topbar-sticky .topbar-tiktok { background: transparent; }
+.site-topbar-sticky :is(.topbar-btn, .lang-btn, .lang-mobile-trigger):focus-visible,
+.site-footer .footer-nav-link:focus-visible { outline: 2px solid #b2d1ff; outline-offset: 2px; }
+.site-footer :is(.footer-copy, .footer-tagline, .footer-nav-sep) { color: var(--navigation-muted); }
+.site-footer .footer-nav-link { color: var(--navigation-text); }
+.site-footer .footer-nav-link:is(:hover, .active) { color: #b2d1ff; }

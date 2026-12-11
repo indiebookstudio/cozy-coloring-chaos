@@ -205,6 +205,7 @@ const FALLBACK_VIDEOS = [
 
 let allVideos = [];
 let activeVideo = null;
+let stopFanPlayer = () => {};
 
 // DOM Elements
 const gridEl = document.getElementById('fan-videos-grid');
@@ -729,49 +730,42 @@ window.openFanVideoModal = function(videoId) {
     }
   }
 
-  // Reset player containers
+  stopFanPlayer();
   if (modalPlayerFallback) modalPlayerFallback.style.display = 'none';
   if (modalPlayerContainer) {
-    modalPlayerContainer.innerHTML = '';
     modalPlayerContainer.style.display = 'block';
 
-    // Official TikTok Embed:
+    const playerOrigin = 'https://www.tiktok.com';
     const iframe = document.createElement('iframe');
-    iframe.src = `https://www.tiktok.com/player/v1/${video.tiktok_video_id}?embed_from=oembed&autoplay=1&muted=1&music_info=1&description=0`;
+    iframe.src = `${playerOrigin}/player/v1/${encodeURIComponent(video.tiktok_video_id)}?autoplay=1&muted=1&controls=1&music_info=1`;
     iframe.title = `TikTok video by @${username}`;
     iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen');
     iframe.setAttribute('allowfullscreen', 'true');
     iframe.setAttribute('scrolling', 'no');
     iframe.className = 'fan-tiktok-iframe';
     
-    // User interaction can unmute player
-    const sendUnmute = () => {
-      try {
-        if (iframe && iframe.contentWindow) {
-          iframe.contentWindow.postMessage({ 'x-tiktok-player': true, type: 'unMute' }, '*');
-          iframe.contentWindow.postMessage({ 'x-tiktok-player': true, type: 'changeVolume', value: 100 }, '*');
-        }
-      } catch (e) {}
-    };
-
-    // Timeout check: if blocked or failed after 8s, show graceful fallback
-    const fallbackTimer = setTimeout(() => {
-      try {
-        // If iframe hasn't loaded or is inaccessible
-      } catch (e) {}
-    }, 8000);
-
-    iframe.onload = () => {
-      clearTimeout(fallbackTimer);
-    };
-
-    iframe.onerror = () => {
-      clearTimeout(fallbackTimer);
-      if (modalPlayerContainer) modalPlayerContainer.style.display = 'none';
+    const listener = new AbortController();
+    const showFallback = () => {
+      stopFanPlayer();
+      modalPlayerContainer.style.display = 'none';
       if (modalPlayerFallback) modalPlayerFallback.style.display = 'flex';
     };
-
-    modalPlayerContainer.onclick = sendUnmute;
+    const startupTimer = setTimeout(showFallback, 15000);
+    stopFanPlayer = () => {
+      clearTimeout(startupTimer);
+      listener.abort();
+      iframe.remove();
+      stopFanPlayer = () => {};
+    };
+    window.addEventListener('message', event => {
+      if (event.origin !== playerOrigin || event.source !== iframe.contentWindow || !event.data?.['x-tiktok-player']) return;
+      if (event.data.type === 'onPlayerReady' || event.data.type === 'onStateChange') clearTimeout(startupTimer);
+      if (event.data.type !== 'onPlayerError') return;
+      // When autoplay is blocked, leave TikTok's Play button available.
+      clearTimeout(startupTimer);
+      if (event.data.value?.errorCode !== 3002) showFallback();
+    }, { signal: listener.signal });
+    iframe.addEventListener('error', showFallback, { signal: listener.signal });
     modalPlayerContainer.appendChild(iframe);
   }
 
@@ -797,10 +791,7 @@ window.closeFanVideoModal = function() {
   document.documentElement.classList.remove('modal-open');
   document.body.classList.remove('modal-open');
 
-  // Stop video by clearing container
-  if (modalPlayerContainer) {
-    modalPlayerContainer.innerHTML = '';
-  }
+  stopFanPlayer();
   activeVideo = null;
 };
 

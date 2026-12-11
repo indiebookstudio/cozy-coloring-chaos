@@ -78,13 +78,11 @@ assert.equal(read('admin.html').replace('  <script src="catalog.js"></script>\n 
 const catalogContext={window:{}};vm.runInNewContext(read('catalog.js'),catalogContext);
 const catalog=catalogContext.window.CCCCatalog;
 const alibi=catalog.books.find(b=>b.id==='alibi-for-two');
-assert.deepEqual(JSON.parse(JSON.stringify(catalog.offers[alibi.id])),{it:'https://www.amazon.it/dp/B0HTYGJWXG'});
-assert.equal(catalog.offer(alibi,'es').exact,false);assert.equal(catalog.offer(alibi,'es').url,'https://www.amazon.it/dp/B0HTYGJWXG');
+assert.equal(alibi.asin,'B0HTYGJWXG');
 assert(!catalog.isVisible(alibi,abroad.state.bookLanguage));
 assert(catalog.isVisible(alibi,'it'));
 const paws = catalog.books.find(book=>book.id==='innocent-paws');
 assert.equal(catalog.editionLabel(paws,'it'),'In inglese');
-assert.equal(catalog.offer(paws,'ca').exact,Boolean(catalog.offers[paws.id].ca));
 const marketSource = read('script.js').match(/const AMAZON_MARKETS = \{[\s\S]*?\n\};/)[0];
 const purchaseContext = {window:{CCCCatalog:catalog},URL,AMAZON_ICON_SVG:'',LULU_FULL_LOGO_SVG:''};
 vm.runInNewContext(marketSource + '\n' + read('purchase.js'), purchaseContext);
@@ -95,23 +93,19 @@ for (const book of catalog.books) {
   const markup = purchase.renderOffers(book,market,'it');
   const target = new URL(markup.match(/class="btn-buy btn-buy-amazon" href="([^"]+)"/)[1]);
   assert.equal(target.hostname,'www.' + info.domain);
-  const directUrl = catalog.offers[book.id][market];
-  if (directUrl) assert.equal(target.href,directUrl);
-  else {
-   assert.equal(target.pathname,'/s');
-   assert.equal(target.searchParams.get('k'),book.title + ' ' + book.author);
-   assert(markup.includes('Cerca su'));
-  }
-  const luluUrl = catalog.offer(book,market).lulu;
+  assert.equal(target.pathname,`/dp/${book.asin}`);
+  assert.equal(target.search,'');
+  assert(!markup.includes('Cerca su'));
+  const luluUrl = book.luluUrl;
   if (luluUrl) assert(markup.includes(`class="btn-buy btn-buy-lulu" href="${luluUrl.replaceAll('&','&amp;')}"`));
   else assert(markup.includes('class="btn-buy btn-buy-lulu" disabled'));
  }
 }
-console.log('PASS: every edition has an active link on every selected Amazon marketplace.');
-for(const book of catalog.books){assert(catalog.offer(book,'us').url,book.id);for(const field of ['cover','samplePdf'])if(book[field])assert(fs.existsSync(book[field]),book[field]);for(const file of [...(book.preview||[]),...(book.colored||[])])assert(fs.existsSync(file),file);}
-assert.equal(catalog.books.filter(b=>catalog.offer(b,'it').lulu).length,3);
+console.log('PASS: every edition uses its ASIN and the selected Amazon marketplace domain.');
+for(const book of catalog.books){assert.match(book.asin,/^[A-Z0-9]{10}$/);for(const field of ['cover','samplePdf'])if(book[field])assert(fs.existsSync(book[field]),book[field]);for(const file of [...(book.preview||[]),...(book.colored||[])])assert(fs.existsSync(file),file);}
+assert.equal(catalog.books.filter(b=>b.luluUrl).length,3);
 for(const page of ['index.html','authors.html','fan-videos.html','admin.html'])assert(read(page).indexOf('catalog.js')<read(page).indexOf('src="script.js'));
-console.log('PASS: verified offers, Alibi Italian-only destination, original Lulu offers and all catalog assets.');
+console.log('PASS: Alibi edition visibility, original Lulu offers and all catalog assets.');
 const route=JSON.parse(read('alibi-per-due/config/permanent-routes.json')).editions.it;
 for(const p of ['index.html','script.js','catalog.js','purchase.js','studio.js','preferences.js']) {assert(!read(p).includes(route.code));assert(!read(p).includes('/alibi-per-due/'));}
 console.log('PASS: existing books, email handler, TikTok upload/import/auth, all QR files and independent preferences.');

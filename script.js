@@ -202,7 +202,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     showingSingleVideo: "Visualizzazione di 1 video",
     showingMultipleVideos: (n) => `Visualizzazione di ${n} video`,
     featuredBookHint: "Libro mostrato in questo video:",
-    videoUnavailable: "Questo video non è più disponibile su TikTok.",
+    videoUnavailable: "Questo video non può essere riprodotto qui.",
     viewOnTikTok: "Vedi su TikTok",
     followCreator: (username) => `Segui @${username}`,
     fanVideosPageTitle: "Fan Videos | Cozy Coloring Chaos",
@@ -375,7 +375,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     showingSingleVideo: "Showing 1 video",
     showingMultipleVideos: (n) => `Showing ${n} videos`,
     featuredBookHint: "Book featured in this video:",
-    videoUnavailable: "This video is no longer available on TikTok.",
+    videoUnavailable: "This video can’t be played here.",
     viewOnTikTok: "View on TikTok",
     followCreator: (username) => `Follow @${username}`,
     fanVideosPageTitle: "Fan Videos | Cozy Coloring Chaos",
@@ -547,7 +547,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     showingSingleVideo: "1 Video wird angezeigt",
     showingMultipleVideos: (n) => `${n} Videos werden angezeigt`,
     featuredBookHint: "In diesem Video vorgestelltes Buch:",
-    videoUnavailable: "Dieses Video ist auf TikTok nicht mehr verfügbar.",
+    videoUnavailable: "Dieses Video kann hier nicht abgespielt werden.",
     viewOnTikTok: "Auf TikTok ansehen",
     followCreator: (username) => `Folge @${username}`,
     fanVideosPageTitle: "Fan-Videos | Cozy Coloring Chaos",
@@ -720,7 +720,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     showingSingleVideo: "Affichage de 1 vidéo",
     showingMultipleVideos: (n) => `Affichage de ${n} vidéos`,
     featuredBookHint: "Livre présenté dans cette vidéo :",
-    videoUnavailable: "Cette vidéo n'est plus disponible sur TikTok.",
+    videoUnavailable: "Cette vidéo ne peut pas être lue ici.",
     viewOnTikTok: "Voir sur TikTok",
     followCreator: (username) => `Suivre @${username}`,
     fanVideosPageTitle: "Vidéos de Fans | Cozy Coloring Chaos",
@@ -893,7 +893,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     showingSingleVideo: "Mostrando 1 video",
     showingMultipleVideos: (n) => `Mostrando ${n} videos`,
     featuredBookHint: "Libro destacado en este video:",
-    videoUnavailable: "Este video ya no está disponible en TikTok.",
+    videoUnavailable: "Este vídeo no se puede reproducir aquí.",
     viewOnTikTok: "Ver en TikTok",
     followCreator: (username) => `Seguir a @${username}`,
     fanVideosPageTitle: "Videos de Fans | Cozy Coloring Chaos",
@@ -1066,7 +1066,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     showingSingleVideo: "1 video weergegeven",
     showingMultipleVideos: (n) => `${n} video's weergegeven`,
     featuredBookHint: "Boek te zien in deze video:",
-    videoUnavailable: "Deze video is niet meer beschikbaar op TikTok.",
+    videoUnavailable: "Deze video kan hier niet worden afgespeeld.",
     viewOnTikTok: "Bekijk op TikTok",
     followCreator: (username) => `Volg @${username}`,
     fanVideosPageTitle: "Fan Videos | Cozy Coloring Chaos",
@@ -1238,7 +1238,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     showingSingleVideo: "Wyświetlanie 1 filmu",
     showingMultipleVideos: (n) => `Wyświetlanie ${n} filmów`,
     featuredBookHint: "Książka pokazana w tym filmie:",
-    videoUnavailable: "To wideo nie jest już dostępne na TikToku.",
+    videoUnavailable: "Tego filmu nie można tutaj odtworzyć.",
     viewOnTikTok: "Zobacz na TikToku",
     followCreator: (username) => `Obserwuj @${username}`,
     fanVideosPageTitle: "Filmy Fanów | Cozy Coloring Chaos",
@@ -1410,7 +1410,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     showingSingleVideo: "Visar 1 video",
     showingMultipleVideos: (n) => `Visar ${n} videor`,
     featuredBookHint: "Bok som visas i denna video:",
-    videoUnavailable: "Den här videon är inte längre tillgänglig på TikTok.",
+    videoUnavailable: "Den här videon kan inte spelas upp här.",
     viewOnTikTok: "Visa på TikTok",
     followCreator: (username) => `Följ @${username}`,
     fanVideosPageTitle: "Fanvideor | Cozy Coloring Chaos",
@@ -1581,7 +1581,7 @@ const TRANSLATIONS = window.TRANSLATIONS = {
     showingSingleVideo: "1件の動画を表示中",
     showingMultipleVideos: (n) => `${n}件の動画を表示中`,
     featuredBookHint: "この動画に登場する本:",
-    videoUnavailable: "この動画はTikTokで現在利用できません。",
+    videoUnavailable: "この動画はここでは再生できません。",
     viewOnTikTok: "TikTokで見る",
     followCreator: (username) => `@${username}をフォロー`,
     fanVideosPageTitle: "ファン動画 | Cozy Coloring Chaos",
@@ -1796,7 +1796,7 @@ function escapeHtml(str) {
  * Resolves the destination Amazon URL for a given book and marketplace key.
  */
 function getBookUrlForMarket(book, marketKey) {
-  return window.CCCCatalog.offer(book, marketKey === 'com' ? 'us' : marketKey).url || '#';
+  return window.CCCPurchase.productUrl(book, marketKey);
 }
 
 /**
@@ -3422,12 +3422,9 @@ function createBookCard(book, index) {
   const safeCover = escapeHtml(window.CCCCatalog.coverImage(book));
 
   const isComingSoon = !!book.isComingSoon;
-  const isNew = !isComingSoon && !!book.isNew;
   let statusBadgeHtml = '';
   if (isComingSoon) {
     statusBadgeHtml = `<span class="book-status-badge badge-coming-soon">${escapeHtml(t.badgeComingSoon || 'Coming Soon')}</span>`;
-  } else if (isNew) {
-    statusBadgeHtml = `<span class="book-status-badge badge-new">${escapeHtml(t.badgeNew || 'New')}</span>`;
   }
 
   const hasPreview = Array.isArray(book.preview) && book.preview.length > 0;
@@ -3597,7 +3594,7 @@ function renderBooks() {
 
   const collectionResults = document.getElementById('collection-results');
   if (collectionResults) {
-    const activeCollection = window.activeGiftSelectionBookIds?.length ? '' :
+    const activeCollection = currentSearchQuery || window.activeGiftSelectionBookIds?.length ? '' :
       (['bold-and-easy', 'humour'].includes(currentBookFilter) ? 'illustrated-coloring' : currentBookFilter);
     for (const button of document.querySelectorAll('[data-home-filter]')) {
       button.setAttribute('aria-pressed', String(button.dataset.homeFilter === activeCollection));
@@ -3616,18 +3613,16 @@ function renderBooks() {
   if (window.activeGiftSelectionBookIds && Array.isArray(window.activeGiftSelectionBookIds) && window.activeGiftSelectionBookIds.length > 0) {
     filteredBooks = visibleBooks.filter(book => window.activeGiftSelectionBookIds.includes(book.id));
   } else {
-    filteredBooks = visibleBooks.filter(book => isBookAuthor(book, currentBookFilter));
+    filteredBooks = currentSearchQuery ? visibleBooks : visibleBooks.filter(book => isBookAuthor(book, currentBookFilter));
   }
 
   // Filter books by search query if present
   if (currentSearchQuery) {
-    const q = currentSearchQuery.toLowerCase().trim();
+    const normalize = value => value.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    const terms = normalize(currentSearchQuery).split(/\s+/).filter(Boolean);
     filteredBooks = filteredBooks.filter(book => {
-      const title = (book.title || '').toLowerCase();
-      const subtitle = (book.subtitle || '').toLowerCase();
-      const author = (book.author || '').toLowerCase();
-      const category = (book.category || '').toLowerCase();
-      return title.includes(q) || subtitle.includes(q) || author.includes(q) || category.includes(q);
+      const text = normalize([book.title, book.author, book.subtitle, book.category, book.asin].join(' '));
+      return terms.every(term => text.includes(term));
     });
   }
 
@@ -3648,7 +3643,7 @@ function renderBooks() {
       ? (typeof t.noSearchResults === 'function' ? t.noSearchResults(currentSearchQuery) : `Nessun libro trovato per "${escapeHtml(currentSearchQuery)}".`)
       : (t.noBooksFound || 'Nessun libro trovato.');
     booksContainer.innerHTML = `
-      <div class="empty-state">
+      <div class="empty-state" role="status">
         <p>${emptyMessage}</p>
       </div>
     `;
@@ -3791,7 +3786,7 @@ function handleEmailButtonClick(e) {
       label.textContent = t.emailCopiedBtn || "Copiato! ✓";
       setTimeout(() => {
         btn.classList.remove('copied-feedback');
-        label.textContent = email;
+        label.textContent = 'Email';
       }, 2500);
     }
     showEmailToast();
@@ -3804,6 +3799,14 @@ function handleEmailButtonClick(e) {
 /**
  * Initializes live search bar functionality.
  */
+function clearBookSearch() {
+  currentSearchQuery = '';
+  const searchInput = document.getElementById('book-search-input');
+  const searchClear = document.getElementById('book-search-clear');
+  if (searchInput) searchInput.value = '';
+  if (searchClear) searchClear.style.display = 'none';
+}
+
 function initSearchBarEvents() {
   const searchInput = document.getElementById('book-search-input');
   const searchClear = document.getElementById('book-search-clear');
@@ -3825,9 +3828,7 @@ function initSearchBarEvents() {
 
   if (searchClear) {
     searchClear.addEventListener('click', () => {
-      searchInput.value = '';
-      currentSearchQuery = '';
-      searchClear.style.display = 'none';
+      clearBookSearch();
       searchInput.focus();
       renderBooks();
     });
@@ -3836,9 +3837,7 @@ function initSearchBarEvents() {
   searchInput.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       if (searchInput.value) {
-        searchInput.value = '';
-        currentSearchQuery = '';
-        if (searchClear) searchClear.style.display = 'none';
+        clearBookSearch();
         renderBooks();
       }
     }
@@ -4048,11 +4047,7 @@ function showGiftSelection(bookIds) {
   window.activeGiftSelectionBookIds = resolvedIds;
 
   // Clear live search query
-  currentSearchQuery = '';
-  const searchInput = document.getElementById('book-search-input');
-  if (searchInput) searchInput.value = '';
-  const searchClear = document.getElementById('book-search-clear');
-  if (searchClear) searchClear.style.display = 'none';
+  clearBookSearch();
 
   // Deselect standard category tabs to highlight special gift selection
   document.querySelectorAll('.filter-btn').forEach(btn => {
@@ -4139,11 +4134,7 @@ function scrollToBookCard(bookId) {
   }
 
   if (currentSearchQuery) {
-    currentSearchQuery = '';
-    const searchInput = document.getElementById('book-search-input');
-    if (searchInput) searchInput.value = '';
-    const searchClear = document.getElementById('book-search-clear');
-    if (searchClear) searchClear.style.display = 'none';
+    clearBookSearch();
   }
 
   const targetBook = BOOKS.find(b => b.id === resolvedId);

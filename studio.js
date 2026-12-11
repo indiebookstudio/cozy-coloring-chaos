@@ -194,7 +194,7 @@
     }
     document.querySelectorAll('[data-home-filter]').forEach(button => button.addEventListener('click', () => {
       if (button.getAttribute('aria-pressed') === 'true' && !currentSearchQuery) return;
-      currentSearchQuery = '';
+      clearBookSearch();
       setBookFilter(button.dataset.homeFilter);
       const url = new URL(location.href);
       for (const key of ['category','filter','author','q','search']) url.searchParams.delete(key);

@@ -8,7 +8,7 @@ Per l'anteprima locale, avviare `npm start` e aprire l'indirizzo indicato dal se
 
 - `preferences.js`: lingua del sito, lingua dei libri e marketplace salvati separatamente. I primi valori sono suggeriti dal paese IP tramite `https://api.country.is/`; se il servizio non risponde, si usa il paese della lingua del browser. Le scelte esplicite hanno sempre precedenza.
 - `studio.js`, `studio.css`, `design-system.css`, `storefront.css`: quattro ingressi per tipo di libro, traduzioni, componenti pubblici e interfaccia responsive. Il selettore lingua mobile resta collassato.
-- `catalog.js`: unica fonte pubblica delle edizioni e delle offerte Amazon verificate. Dove manca un'offerta verificata, il pulsante apre una ricerca nel marketplace scelto. `purchase.js` è condiviso da schede, anteprime e conferme campione.
+- `catalog.js`: unica fonte pubblica delle edizioni e dei relativi ASIN. `purchase.js` combina dominio del marketplace e ASIN per collegare direttamente la pagina prodotto da schede, anteprime e conferme campione.
 - `script.js`: catalogo interattivo e finestre esistenti, con i medesimi identificativi per tutti i sample e video.
 - `campaign.js`: banner originali, con l'edizione iniziale dell'agenda e i testi scelti in base alla lingua del sito.
 - `assets/editorial`: quattro allegati forniti da Marco, ottimizzati in due risoluzioni per categoria. Nessuna immagine generata sostituita è rimasta nel repository.

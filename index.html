@@ -50,8 +50,8 @@
   <link rel="stylesheet" href="style.css?v=5.8">
   <link rel="stylesheet" href="campaign.css?v=2.1">
   <link rel="stylesheet" href="studio.css?v=4">
-  <link rel="stylesheet" href="design-system.css?v=3">
-  <link rel="stylesheet" href="storefront.css?v=11">
+  <link rel="stylesheet" href="design-system.css?v=4">
+  <link rel="stylesheet" href="storefront.css?v=13">
 </head>
 <body class="storefront-page">
 
@@ -76,8 +76,7 @@
             <rect width="20" height="16" x="2" y="4" rx="2"></rect>
             <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
           </svg>
-          <span class="topbar-label topbar-label-desktop" id="topbar-email-label">cozycoloringchaos@gmail.com</span>
-          <span class="topbar-label topbar-label-mobile">Email</span>
+          <span class="topbar-label" id="topbar-email-label">Email</span>
         </a>
 
 
@@ -227,20 +226,32 @@
     <div class="collection-layout" role="group" aria-labelledby="collections-heading">
       <button type="button" class="collection-choice" data-home-filter="illustrated-coloring" aria-pressed="false" aria-controls="collection-results">
         <img src="assets/editorial/illustrated-coloring-450.webp" srcset="assets/editorial/illustrated-coloring-450.webp 450w, assets/editorial/illustrated-coloring-900.webp 900w" sizes="(max-width:680px) 45vw, 23vw" width="450" height="300" alt="" loading="lazy">
-        <span>Bold &amp; Easy</span>
+        <span class="collection-choice-label">Bold &amp; Easy</span>
       </button>
       <button type="button" class="collection-choice" data-home-filter="pixel-art" aria-pressed="false" aria-controls="collection-results">
-        <img src="assets/editorial/pixel-coloring-450.webp" srcset="assets/editorial/pixel-coloring-450.webp 450w, assets/editorial/pixel-coloring-900.webp 900w" sizes="(max-width:680px) 45vw, 23vw" width="450" height="300" alt="" loading="lazy">
-        <span>Pixel art</span>
+        <span class="collection-pixel-art" aria-hidden="true">
+          <img src="assets/editorial/pixel-cyberpunk.webp" alt="" loading="lazy">
+          <img src="assets/editorial/pixel-horror.webp" alt="" loading="lazy">
+        </span>
+        <span class="collection-choice-label">Pixel art</span>
       </button>
       <button type="button" class="collection-choice" data-home-filter="notebooks" aria-pressed="false" aria-controls="collection-results">
-        <img src="assets/editorial/planners-450.webp" srcset="assets/editorial/planners-450.webp 450w, assets/editorial/planners-900.webp 900w" sizes="(max-width:680px) 45vw, 23vw" width="450" height="300" alt="" loading="lazy">
-        <span data-storefront="planners">Agende</span>
+        <img src="assets/editorial/planners-chaos-450.webp" srcset="assets/editorial/planners-chaos-450.webp 450w, assets/editorial/planners-chaos-900.webp 900w" sizes="(max-width:680px) 45vw, 23vw" width="450" height="300" alt="" loading="lazy">
+        <span class="collection-choice-label" data-storefront="planners">Agende</span>
       </button>
       <button type="button" class="collection-choice" data-home-filter="reading" aria-pressed="false" aria-controls="collection-results">
         <img src="assets/editorial/gamebooks-450.webp" srcset="assets/editorial/gamebooks-450.webp 450w, assets/editorial/gamebooks-900.webp 900w" sizes="(max-width:680px) 45vw, 23vw" width="450" height="300" alt="" loading="lazy">
-        <span data-storefront="games">Libri-gioco</span>
+        <span class="collection-choice-label" data-storefront="games">Libri-gioco</span>
       </button>
+    </div>
+    <div class="book-search-container" role="search" aria-label="Cerca libri nel catalogo" data-i18n-aria="searchAriaLabel">
+      <div class="book-search-wrapper">
+        <svg class="book-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg>
+        <input id="book-search-input" class="book-search-input" type="search" placeholder="Cerca un libro, autore o tema…" aria-label="Cerca libri nel catalogo" data-i18n-placeholder="searchPlaceholder" data-i18n-aria="searchAriaLabel" aria-controls="books-grid" autocomplete="off">
+        <button id="book-search-clear" class="book-search-clear" type="button" style="display: none" aria-label="Cancella ricerca" data-i18n-aria="searchClear">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
     </div>
     <noscript><p>Please enable JavaScript to view the catalog.</p></noscript>
     <div id="collection-results" hidden>
@@ -590,13 +601,13 @@
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
   <!-- Dynamic Book Catalog Loader & Marketplace Handler -->
-  <script src="catalog.js?v=2"></script>
-  <script src="purchase.js?v=5"></script>
-  <script src="script.js?v=5.11"></script>
+  <script src="catalog.js?v=3"></script>
+  <script src="purchase.js?v=6"></script>
+  <script src="script.js?v=5.12"></script>
 
   <!-- Seasonal Promotional Campaign System (Christmas 2026 V2) -->
 
   <script src="campaign.js?v=5"></script>
-  <script src="studio.js?v=4"></script>
+  <script src="studio.js?v=5"></script>
 </body>
 </html>

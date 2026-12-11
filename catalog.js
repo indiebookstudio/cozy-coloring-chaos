@@ -572,14 +572,7 @@ const CATALOG_BOOKS = window.BOOKS = [
 ];
 
 
-const VERIFIED_AMAZON_OFFERS = {};
-const EN_COLORING_IDS = ['the-horror-pixel-show','cozy-terror','the-cyberpunk-pixel-show','the-black-sword','homer-in-circles','cozy-and-doomed','innocent-paws','killer-paws','impossible-worlds','crazy-cozy','italian-girls'];
-for (const book of CATALOG_BOOKS) {
- const markets = EN_COLORING_IDS.includes(book.id) ? ['us','it'] : ({'alibi-for-two':['it'],'non-rompetemi-i-coglioni':['it'],'non-mi-ricordo-mai-un-cazzo':['it','es'],'i-cant-remember-jack-shit':['us','es'],'jai-une-memoire-de-merde':['fr'],'tengo-una-memoria-de-mierda':['es']}[book.id] || []);
- const domains={us:'com',it:'it',es:'es',fr:'fr'};
- VERIFIED_AMAZON_OFFERS[book.id]=Object.fromEntries(markets.map(m=>[m,`https://www.amazon.${domains[m]}/dp/${book.asin}`]));
-}
-window.CCCCatalog = { books: CATALOG_BOOKS, offers: VERIFIED_AMAZON_OFFERS,
+window.CCCCatalog = { books: CATALOG_BOOKS,
  editionGroup(book) { return book.category === 'notebooks' ? 'memory-planner' : null; },
  editions(book) {
    const group = this.editionGroup(book);
@@ -593,6 +586,5 @@ window.CCCCatalog = { books: CATALOG_BOOKS, offers: VERIFIED_AMAZON_OFFERS,
      nl:'In het Engels', pl:'Po angielsku', sv:'På engelska', ja:'英語版'};
    if (book.langCode === 'en') return english[locale] || english.en;
    return new Intl.DisplayNames([locale || 'en'], {type:'language'}).of(book.langCode);
- },
- offer(book, market) { const offers=VERIFIED_AMAZON_OFFERS[book.id]||{}; const url=offers[market]||Object.values(offers)[0]||null; return {url, exact:!!offers[market], lulu:book.luluUrl||null}; }
+ }
 };
