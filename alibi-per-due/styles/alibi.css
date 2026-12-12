@@ -630,6 +630,17 @@ a:focus-visible {
   margin-top: 12px;
 }
 
+.spoiler-gate.solution-confirmation {
+  box-sizing: border-box;
+  width: min(520px, calc(100% - 32px));
+  margin: auto;
+  color: inherit;
+}
+
+.solution-confirmation::backdrop {
+  background: rgb(0 0 0 / 70%);
+}
+
 .spoiler-badge {
   display: inline-block;
   padding: 4px 10px;

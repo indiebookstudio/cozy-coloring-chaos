@@ -60,6 +60,33 @@ export function renderSolutionDisclosure({ t, load }) {
   trigger.setAttribute('aria-controls', panel.id);
   trigger.setAttribute('aria-expanded', 'false');
 
+  const cancel = el('button', {
+    type: 'button',
+    className: 'btn-secondary',
+    autofocus: true,
+    onClick: () => dialog.close()
+  }, t('spoiler.backBtn'));
+  const dialog = el('dialog', {
+    className: 'spoiler-gate solution-confirmation',
+    'aria-labelledby': 'solution-confirmation-title',
+    'aria-describedby': 'solution-confirmation-description'
+  }, [
+    el('span', { className: 'spoiler-badge', text: t('spoiler.badge') }),
+    el('h2', { id: 'solution-confirmation-title', className: 'spoiler-title', text: t('spoiler.title') }),
+    el('p', { id: 'solution-confirmation-description', className: 'spoiler-body', text: t('spoiler.body') }),
+    el('div', { className: 'spoiler-actions' }, [
+      cancel,
+      el('button', {
+        type: 'button',
+        className: 'btn-primary-crimson',
+        onClick: () => {
+          dialog.close();
+          reveal();
+        }
+      }, t('spoiler.revealBtn'))
+    ])
+  ]);
+
   function close() {
     panel.hidden = true;
     panel.replaceChildren();
@@ -69,12 +96,17 @@ export function renderSolutionDisclosure({ t, load }) {
     trigger.scrollIntoView({ block: 'start' });
   }
 
-  async function toggle() {
+  function toggle() {
     if (!panel.hidden) {
       close();
       return;
     }
     if (trigger.getAttribute('aria-busy') === 'true') return;
+    trigger.focus({ preventScroll: true });
+    dialog.showModal();
+  }
+
+  async function reveal() {
     trigger.setAttribute('aria-busy', 'true');
     status.hidden = false;
     status.textContent = t('ui.loadingSolution');
@@ -110,5 +142,5 @@ export function renderSolutionDisclosure({ t, load }) {
     }
   }
 
-  return el('div', {}, [trigger, status, panel]);
+  return el('div', {}, [trigger, status, panel, dialog]);
 }

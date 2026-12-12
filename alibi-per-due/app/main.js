@@ -2,7 +2,7 @@ import { createTranslator, el } from './i18n.js';
 import { VIEWS, readCurrentView, navigateToView } from './router.js';
 import { renderMasthead, renderFooter } from './components/CaseNavigation.js';
 import { renderCaseMenu } from './components/CaseMenu.js?v=6';
-import { renderSolutionDisclosure } from './components/ItalianSolution.js?v=7';
+import { renderSolutionDisclosure } from './components/ItalianSolution.js?v=8';
 import { renderHintSection } from './components/HintSection.js?v=3';
 import { renderSpoilerWarning } from './components/SpoilerWarning.js';
 import { renderSolutionView } from './components/SolutionStep.js?v=5';
