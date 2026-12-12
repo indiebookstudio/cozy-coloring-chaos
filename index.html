@@ -48,10 +48,9 @@
 
   <script src="preferences.js?v=4"></script>
   <link rel="stylesheet" href="style.css?v=5.8">
-  <link rel="stylesheet" href="campaign.css?v=2.1">
   <link rel="stylesheet" href="studio.css?v=4">
   <link rel="stylesheet" href="design-system.css?v=4">
-  <link rel="stylesheet" href="storefront.css?v=13">
+  <link rel="stylesheet" href="storefront.css?v=14">
 </head>
 <body class="storefront-page">
 
@@ -213,14 +212,66 @@
   </nav>
   <script>window.CCCPreferences?.localizeNavigation(document.querySelector(".site-topbar-sticky"));</script>
 
-  <!-- ============================================
-       HERO & SEASONAL CAMPAIGN SECTION
-       ============================================ -->
-  <header class="storefront-masthead">
-    <h1>Cozy Coloring Chaos</h1>
-    <p data-studio="intro">Libri da colorare, agende e libri-gioco.</p>
-  </header>
-  <div id="seasonal-campaign-banner" class="seasonal-campaign-banner storefront-seasonal"></div>
+  <div id="storefront-orbit">
+    <template shadowrootmode="open">
+      <link rel="stylesheet" href="book-orbit.css?v=3">
+      <div class="orbit-experience" data-layout="orbit">
+        <div class="masthead">
+          <div class="layout" role="group" aria-label="Disposizione dei libri">
+            <button data-layout="orbit" aria-pressed="true">Orbita</button>
+            <button data-layout="grid" aria-pressed="false">Griglia</button>
+          </div>
+        </div>
+
+        <section class="room" aria-labelledby="headline">
+          <div class="orbit-guide" aria-hidden="true"></div>
+          <div id="stage" class="stage" aria-label="Copertine del catalogo"></div>
+          <section class="hero">
+            <h1 id="headline">Il lato <em>cozy</em><br> del <em>caos.</em></h1>
+            <p>Colora, pianifica o risolvi un mistero.</p>
+            <button id="layout-cta" class="primary">Esplora i libri <span aria-hidden="true">↗</span></button>
+            <div id="filters" class="filters" role="group" aria-label="Categorie"></div>
+            <p id="empty" class="empty" role="status" hidden>Nessun libro corrisponde alla ricerca.</p>
+          </section>
+        </section>
+
+
+        <dialog id="detail" aria-labelledby="detail-title">
+          <div class="detail-background" aria-hidden="true"><img id="detail-cover" alt=""></div>
+          <div class="detail">
+            <button id="close" class="round close" aria-label="Chiudi" autofocus>×</button>
+            <div id="reading-book" class="reading-book" aria-hidden="true"></div>
+            <div class="detail-copy">
+              <p id="detail-category" class="detail-category"></p>
+              <h2 id="detail-title"></h2>
+              <p id="detail-author" class="detail-author"></p>
+              <div class="detail-actions">
+                <button id="turn-cover" class="pill"></button>
+                <button id="sample" class="pill">Sfoglia</button>
+                <button id="book-card" class="primary">Vedi il libro <span aria-hidden="true">↗</span></button>
+              </div>
+            </div>
+            <nav class="browse" aria-label="Sfoglia i libri">
+              <button id="previous" class="round" aria-label="Libro precedente">←</button>
+              <button id="next" class="round" aria-label="Libro successivo">→</button>
+            </nav>
+          </div>
+        </dialog>
+
+        <template id="book-template">
+          <div class="volume">
+            <div class="book-back"></div>
+            <div class="book-spine"></div>
+            <div class="book-edge"></div>
+            <div class="book-top"></div>
+            <div class="book-bottom"></div>
+            <div class="book-page"><span></span><strong></strong><small></small></div>
+            <div class="book-cover"><img alt="" draggable="false"><div class="endpaper"></div></div>
+          </div>
+        </template>
+      </div>
+    </template>
+  </div>
   <main class="storefront-collections" id="catalog-heading" aria-labelledby="collections-heading">
     <h2 id="collections-heading" data-storefront="collections">Le collezioni</h2>
     <div class="collection-layout" role="group" aria-labelledby="collections-heading">
@@ -603,11 +654,9 @@
   <!-- Dynamic Book Catalog Loader & Marketplace Handler -->
   <script src="catalog.js?v=3"></script>
   <script src="purchase.js?v=6"></script>
-  <script src="script.js?v=5.12"></script>
+  <script src="script.js?v=5.13"></script>
 
-  <!-- Seasonal Promotional Campaign System (Christmas 2026 V2) -->
-
-  <script src="campaign.js?v=5"></script>
+  <script defer src="book-orbit.js?v=3"></script>
   <script src="studio.js?v=5"></script>
 </body>
 </html>

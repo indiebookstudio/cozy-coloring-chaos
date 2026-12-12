@@ -3588,6 +3588,27 @@ window.createBookCard = createBookCard;
 /**
  * Initializes and renders the catalog into the DOM based on current filter.
  */
+function catalogBooksForLanguage(locale, includeReading = false) {
+  return BOOKS.filter(book => window.CCCCatalog.editionGroup(book) ||
+    (includeReading && book.category === 'reading') || isBookVisibleForLanguage(book, locale));
+}
+
+function resolveCatalogEditions(books, locale) {
+  const displayedGroups = new Set();
+  return books.flatMap(book => {
+    const group = window.CCCCatalog.editionGroup(book);
+    if (!group) return [book];
+    if (displayedGroups.has(group)) return [];
+    displayedGroups.add(group);
+    const editions = books.filter(entry => window.CCCCatalog.editionGroup(entry) === group);
+    return [editions.find(entry => entry.id === editionChoices.get(group)) ||
+      editions.find(entry => entry.langCode === locale) ||
+      editions.find(entry => entry.langCode === 'en') || book];
+  });
+}
+
+window.getCatalogHomeBooks = locale => resolveCatalogEditions(catalogBooksForLanguage(locale), locale);
+
 function renderBooks() {
   const booksContainer = document.getElementById('books-grid');
   if (!booksContainer) return;
@@ -3606,9 +3627,7 @@ function renderBooks() {
   const t = TRANSLATIONS[currentLanguage] || TRANSLATIONS.en;
 
   // Filter books by language visibility and category/author or active gift selection
-  const visibleBooks = BOOKS.filter(book => window.CCCCatalog.editionGroup(book) ||
-    (currentBookFilter === 'reading' && book.category === 'reading') ||
-    isBookVisibleForLanguage(book, currentLanguage));
+  const visibleBooks = catalogBooksForLanguage(currentLanguage, currentBookFilter === 'reading');
   let filteredBooks;
   if (window.activeGiftSelectionBookIds && Array.isArray(window.activeGiftSelectionBookIds) && window.activeGiftSelectionBookIds.length > 0) {
     filteredBooks = visibleBooks.filter(book => window.activeGiftSelectionBookIds.includes(book.id));
@@ -3626,17 +3645,7 @@ function renderBooks() {
     });
   }
 
-  const displayedGroups = new Set();
-  filteredBooks = filteredBooks.flatMap(book => {
-    const group = window.CCCCatalog.editionGroup(book);
-    if (!group) return [book];
-    if (displayedGroups.has(group)) return [];
-    displayedGroups.add(group);
-    const editions = filteredBooks.filter(entry => window.CCCCatalog.editionGroup(entry) === group);
-    return [editions.find(entry => entry.id === editionChoices.get(group)) ||
-      editions.find(entry => entry.langCode === currentLanguage) ||
-      editions.find(entry => entry.langCode === 'en') || book];
-  });
+  filteredBooks = resolveCatalogEditions(filteredBooks, currentLanguage);
 
   if (filteredBooks.length === 0) {
     const emptyMessage = currentSearchQuery
@@ -4139,7 +4148,10 @@ function scrollToBookCard(bookId) {
 
   const targetBook = BOOKS.find(b => b.id === resolvedId);
   const group = targetBook && window.CCCCatalog.editionGroup(targetBook);
-  if (group) editionChoices.set(group, targetBook.id);
+  if (group && editionChoices.get(group) !== targetBook.id) {
+    editionChoices.set(group, targetBook.id);
+    document.dispatchEvent(new Event('ccc:catalog-edition'));
+  }
   if (targetBook && !isBookCategory(targetBook, currentBookFilter)) {
     const category = ['bold-and-easy','humour','humor'].includes(targetBook.category)
       ? 'illustrated-coloring' : targetBook.category;
@@ -4230,6 +4242,7 @@ function initApp() {
     const card = button.closest('.book-card');
     const index = [...card.parentElement.children].indexOf(card);
     editionChoices.set(group, selected.id);
+    document.dispatchEvent(new Event('ccc:catalog-edition'));
     card.outerHTML = createBookCard(selected, index);
     const nextCard = document.getElementById('card-' + selected.id);
     nextCard.querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
