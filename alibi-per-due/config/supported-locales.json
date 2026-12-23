@@ -12,8 +12,8 @@
       "code": "en",
       "name": "English",
       "nativeName": "English",
-      "ready": false,
-      "editionValidated": false
+      "ready": true,
+      "editionValidated": true
     },
     "fr": {
       "code": "fr",

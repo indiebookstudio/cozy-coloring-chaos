@@ -121,5 +121,10 @@
     "start": "Partenza",
     "end": "Arrivo",
     "step": "Passo"
+  },
+  "review": {
+    "heading": "Com’è andata l’indagine?",
+    "body": "Se vi va, raccontate su Amazon la vostra esperienza con una recensione onesta. Lasciate agli altri lettori il piacere di scoprire il colpevole.",
+    "button": "Scrivi una recensione su Amazon.it"
   }
 }

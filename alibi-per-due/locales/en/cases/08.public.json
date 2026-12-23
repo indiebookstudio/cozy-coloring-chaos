@@ -1,0 +1,117 @@
+{
+  "caseId": "08",
+  "sceneAssetId": "case_08_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Behind the Crates",
+          "printedPage": 96,
+          "clues": "M1, M2, M3",
+          "levels": [
+            "Mark each empty spot zero.",
+            "A row with one stack fixes its height.",
+            "For C the rear stack is 2. Which front stack must reach 3?"
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "Cargo That Never Went Missing",
+          "printedPage": 98,
+          "clues": "M4, M5, M6",
+          "levels": [
+            "Keep delivery separate from settlement.",
+            "H1 has money but lacks a matching pair of delivery records.",
+            "The carrier and hospital agree for H2. A debt offset counts."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "The First Junctions",
+          "printedPage": 100,
+          "clues": "M7, M8, M9",
+          "levels": [
+            "Start each chute at its own number.",
+            "Use C from left to right. Change tracks only if the current number is in the crossed pair.",
+            "Chutes 1–4 end on 2, 3, 4 and 1 respectively."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "From the Side",
+          "printedPage": 97,
+          "clues": "E1, E2, E3",
+          "levels": [
+            "Don’t add the two views.",
+            "Each maximum has to occur somewhere.",
+            "B has three stacks no higher than two and needs at least six. D has one crate in R2."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "An Unlikely Loss",
+          "printedPage": 99,
+          "clues": "E4, E5, E6",
+          "levels": [
+            "Check whether any one claim proves both requirements.",
+            "A refund cancels a payment.",
+            "H2 proves both. Apply the first instruction in E5."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "Working Backward",
+          "printedPage": 101,
+          "clues": "E7, E8, E9, E10",
+          "levels": [
+            "Read G from right to left.",
+            "Tray 1 stays on 1, then crosses to 3.",
+            "Cross 3 to 4. Which of Mara’s chutes reaches track 4?"
+          ]
+        }
+      ]
+    }
+  },
+  "title": "The Seventh Crate",
+  "setting": "Customs Warehouse 4  /  A fogbound night",
+  "introParagraphs": [
+    "The cranes disappeared first. Then the ships. In the fog, the only way to tell what was leaving the harbor was to read the manifests.",
+    "Customs inspector Arturo Bardi had a letter from a nurse at San Luca Hospital. Some of the vials sold to them as penicillin contained none of the drug. He traced a shipment to the docks and ordered four lots of cargo held for inspection. Each had six crates on the books. Then someone counted twenty-five."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Even pages",
+      "roleTitle": "Hints for Mara",
+      "subtitle": "Open a hint for your side of the table."
+    },
+    "elias": {
+      "badge": "Odd pages",
+      "roleTitle": "Hints for Elias",
+      "subtitle": "Open a hint for your side of the table."
+    }
+  },
+  "levelLabels": [
+    "Level 1 · Where to start",
+    "Level 2 · What to try",
+    "Level 3 · The key step"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "caseId": "09",
+  "sceneAssetId": "case_09_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Counting Revolutions",
+          "printedPage": 108,
+          "clues": "M1, M2, M3",
+          "levels": [
+            "Use the number of teeth in the driving gear first.",
+            "Multiply four by both ratios before rounding anything.",
+            "A and C both give eight turns. Ask about direction."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "Franz’s Tune",
+          "printedPage": 110,
+          "clues": "M4, M5, M6",
+          "levels": [
+            "Subtract each pitch from the next.",
+            "Look for +2, −1, +2, −3.",
+            "I and III preserve the tune. Check the timing with Elias."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "The Upper Guide",
+          "printedPage": 112,
+          "clues": "M7, M8, M9",
+          "levels": [
+            "Use the movement from round one.",
+            "C places the upper holes at 3 and 6.",
+            "The shifts in order are 2, 1, 2, 1. Send the lower pairs to Elias."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Which Way Did It Turn?",
+          "printedPage": 109,
+          "clues": "E1, E2, E3",
+          "levels": [
+            "Only contacts reverse the direction.",
+            "The shared shaft doesn’t count as a contact.",
+            "B and C have two contacts. Which gives eight turns?"
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Rhythm in Metal",
+          "printedPage": 111,
+          "clues": "E4, E5, E6",
+          "levels": [
+            "Compare gaps between marks.",
+            "The pattern is 1, 2, 1, 2 or a constant multiple.",
+            "II is exact and III doubles all four gaps."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "The Lower Guide",
+          "printedPage": 113,
+          "clues": "E7, E8, E9, E10",
+          "levels": [
+            "Use cylinder III for the lower guide.",
+            "Lower holes are at 6 and 8.",
+            "Lower shifts are 3, 0, 2, 3. Compare each with Mara’s upper shift."
+          ]
+        }
+      ]
+    }
+  },
+  "title": "A Name in Brass",
+  "setting": "Krenn Watchmakers  /  The night before the sale",
+  "introParagraphs": [
+    "The clock tower square was deserted. Behind the shop window, forty years of Anselm Krenn’s work ticked on.",
+    "Krenn had made his name with the K-9, the thinnest watch movement of its day. The catalogs carried one name. Nobody remembered Franz Zeller, who’d worked on the first prototype."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Even pages",
+      "roleTitle": "Hints for Mara",
+      "subtitle": "Open a hint for your side of the table."
+    },
+    "elias": {
+      "badge": "Odd pages",
+      "roleTitle": "Hints for Elias",
+      "subtitle": "Open a hint for your side of the table."
+    }
+  },
+  "levelLabels": [
+    "Level 1 · Where to start",
+    "Level 2 · What to try",
+    "Level 3 · The key step"
+  ]
+}

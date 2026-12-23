@@ -21,8 +21,8 @@ export function renderSolutionSteps(steps, heading = 'h2', subheading = 'h3') {
     el(heading, { className: 'solution-heading', text: title }),
     clues && el('p', { className: 'solution-clues', text: clues }),
     ...sections.map((section) => el('section', { className: 'solution-subsection' }, [
-      el(subheading, { text: section.title }),
-      ...section.blocks.map((block) => renderSolutionBlock(block, section.title))
+      section.title ? el(subheading, { text: section.title }) : null,
+      ...section.blocks.map((block) => renderSolutionBlock(block, section.title || title))
     ]))
   ]));
 }

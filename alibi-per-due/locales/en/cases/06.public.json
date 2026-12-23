@@ -1,0 +1,117 @@
+{
+  "caseId": "06",
+  "sceneAssetId": "case_06_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "A Moving Sky",
+          "printedPage": 72,
+          "clues": "M1, M2",
+          "levels": [
+            "Measure the two fixed stars first.",
+            "Which trace stays on the glass? Which follows the stars?",
+            "Subtract (+2,−1). Q is fixed in the sky and R on the glass. Keep P and S."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "The Color of Light",
+          "printedPage": 74,
+          "clues": "M4, M5, M6",
+          "levels": [
+            "Rank the stars separately in each filter.",
+            "Locate the two neighbors around P.",
+            "Blue is B A D C. Red is C B A D. P lies between A and D in both."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "Mark 8 on the Screen",
+          "printedPage": 76,
+          "clues": "M7, M8, M9",
+          "levels": [
+            "Use the mount to find the source.",
+            "Draw straight to the top right corner.",
+            "The line from L crosses Dario and Miriam. Ask for the height test."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "The Third Plate",
+          "printedPage": 73,
+          "clues": "E1, E2",
+          "levels": [
+            "Always compare to Plate 1.",
+            "The shift on Plate 3 is (−1,+2).",
+            "P moves by (+1,+1) twice. Go back one step from (3,3)."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Before the Announcement",
+          "printedPage": 75,
+          "clues": "E4, E5",
+          "levels": [
+            "X is not always blue.",
+            "Identify the colors before bracketing the target.",
+            "B fails red, C fails blue and D misses the position. Read A’s mount and height."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "How Tall Is a Shadow?",
+          "printedPage": 77,
+          "clues": "E7, E8, E9, E10",
+          "levels": [
+            "Use the holder, not the person.",
+            "Solve 4 = 2 × 8 divided by distance.",
+            "Distance 4 leaves Miriam and Camilla. Compare with Mara."
+          ]
+        }
+      ]
+    }
+  },
+  "title": "Stolen Light",
+  "setting": "Monte Alto Observatory  /  An autumn night",
+  "introParagraphs": [
+    "By sunset the mountain had vanished. From the road, all you could see of the observatory was the curve of its dome against the clouds.",
+    "Vera Solis had run Monte Alto for twenty-two years. The ministry planned to close it unless a commission confirmed an important original discovery. On October 14 the observatory announced a small moving object, provisionally named Solis-4. The papers were already calling it a comet."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Even pages",
+      "roleTitle": "Hints for Mara",
+      "subtitle": "Open a hint for your side of the table."
+    },
+    "elias": {
+      "badge": "Odd pages",
+      "roleTitle": "Hints for Elias",
+      "subtitle": "Open a hint for your side of the table."
+    }
+  },
+  "levelLabels": [
+    "Level 1 · Where to start",
+    "Level 2 · What to try",
+    "Level 3 · The key step"
+  ]
+}

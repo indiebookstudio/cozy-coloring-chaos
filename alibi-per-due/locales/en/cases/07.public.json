@@ -1,0 +1,117 @@
+{
+  "caseId": "07",
+  "sceneAssetId": "case_07_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Wine That Wasn’t His",
+          "printedPage": 84,
+          "clues": "M1, M2",
+          "levels": [
+            "Subtract what remained after A and B.",
+            "The two pipes give different pairs from the barrel log.",
+            "A+B is 100, C+D is 90, A+C is 90 and B+D is 100. Try B and D in both orders."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "Sealed Bids",
+          "printedPage": 86,
+          "clues": "M3, M4, M5",
+          "levels": [
+            "Check eligibility before comparing prices.",
+            "Keep each package intact.",
+            "Four singles total 1,170. Your best pair plus two singles totals 1,320."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "What the Sink Kept",
+          "printedPage": 88,
+          "clues": "M6, M7",
+          "levels": [
+            "How much came from the carafe?",
+            "There were 600 mg of sugar in the basin.",
+            "Remove 360 mg. Double the 240 mg in 50 mL to compare concentrations."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Measuring a Promise",
+          "printedPage": 85,
+          "clues": "E1, E2, E3",
+          "levels": [
+            "The totals include the reserve.",
+            "Two numbers sum to 100 and differ by 20.",
+            "A needs at least 50 L of reserve. Reject B at 60."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "The Phantom Offer",
+          "printedPage": 87,
+          "clues": "E4",
+          "levels": [
+            "Check the receipt on bid 12.",
+            "Compare 05 plus 07 with the filed award.",
+            "C and D were diverted. Which is also a majority lot?"
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "A Second Substance",
+          "printedPage": 89,
+          "clues": "E5, E6, E7, E8",
+          "levels": [
+            "Ask Mara how much liquid was recovered.",
+            "Find the chloride in the entire basin first.",
+            "12 mg minus 8 mg leaves 4 mg in 50 mL. Compare Cesare and Nadia with Mara’s list."
+          ]
+        }
+      ]
+    }
+  },
+  "title": "The Missing Share",
+  "setting": "Valbruna Estate  /  Harvest season",
+  "introParagraphs": [
+    "You could still smell the harvest in the cellar under the hill. Lorenzo Valbruna had the vintages carved into his barrels. Never the names of the people who picked the grapes. But some of that wine belonged to them.",
+    "Fifteen years earlier a hard freeze had left several families of vineyard workers without pay. Lorenzo’s brother started a reserve. Every year part of the wine would be set aside and sold on their behalf. When he died, Lorenzo took over. The families never saw another statement."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Even pages",
+      "roleTitle": "Hints for Mara",
+      "subtitle": "Open a hint for your side of the table."
+    },
+    "elias": {
+      "badge": "Odd pages",
+      "roleTitle": "Hints for Elias",
+      "subtitle": "Open a hint for your side of the table."
+    }
+  },
+  "levelLabels": [
+    "Level 1 · Where to start",
+    "Level 2 · What to try",
+    "Level 3 · The key step"
+  ]
+}

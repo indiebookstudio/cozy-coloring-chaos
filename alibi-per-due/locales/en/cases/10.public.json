@@ -1,0 +1,117 @@
+{
+  "caseId": "10",
+  "sceneAssetId": "case_10_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Papers That Cite Each Other",
+          "printedPage": 120,
+          "clues": "M1, M2, M3",
+          "levels": [
+            "Combine both lists before tracing links.",
+            "Follow both branches from L.",
+            "From P you reach A through M and C through N. Compare with Elias."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "The Erased Rule",
+          "printedPage": 122,
+          "clues": "M4, M5, M6, M7",
+          "levels": [
+            "Separate a completed transfer from an authorized one.",
+            "File 01 has exactly the disputed conditions.",
+            "Only rule III matches every outcome. The disputed transfer fails it."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "The Attachment Fold",
+          "printedPage": 124,
+          "clues": "M8, M9, M10",
+          "levels": [
+            "Code C gives left over right, then right over left.",
+            "After fold one, the stacks are (3, 2) and (4, 1).",
+            "Move the right stack in reverse onto the left. Read column 4."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "The Second Source",
+          "printedPage": 121,
+          "clues": "E1, E2, E3",
+          "levels": [
+            "Start at V and use both lists.",
+            "R leads in two directions.",
+            "V reaches B via Q and C via T. Compare the paths to C."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Five Signed Decisions",
+          "printedPage": 123,
+          "clues": "E4, E5",
+          "levels": [
+            "One mismatch eliminates a rule.",
+            "02 tests whether U works alone.",
+            "01 rules out I, 02 rules out II and 03 rules out IV."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "The Transfer Fold",
+          "printedPage": 125,
+          "clues": "E6, E7, E8, E9",
+          "levels": [
+            "Rule III means right over left twice.",
+            "The first fold gives (1, 4) and (2, 3).",
+            "The top panel is 2. Compare Livia and Alberto with Mara’s pair."
+          ]
+        }
+      ]
+    }
+  },
+  "title": "File 108",
+  "setting": "The courthouse  /  Seven years later",
+  "introParagraphs": [
+    "Seven years ago Mara Vale and Elias Ward met outside these doors. Hundreds of depositors had lost everything when Cassa Marittima collapsed. File 108 closed without a single conviction. The crucial attachment had disappeared the night before the hearing.",
+    "Mara remembered a woman holding a savings passbook in both hands. Elias remembered his own signature on a report that went nowhere."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Even pages",
+      "roleTitle": "Hints for Mara",
+      "subtitle": "Open a hint for your side of the table."
+    },
+    "elias": {
+      "badge": "Odd pages",
+      "roleTitle": "Hints for Elias",
+      "subtitle": "Open a hint for your side of the table."
+    }
+  },
+  "levelLabels": [
+    "Level 1 · Where to start",
+    "Level 2 · What to try",
+    "Level 3 · The key step"
+  ]
+}

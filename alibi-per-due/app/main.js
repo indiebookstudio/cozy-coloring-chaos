@@ -2,14 +2,14 @@ import { createTranslator, el } from './i18n.js';
 import { VIEWS, readCurrentView, navigateToView } from './router.js';
 import { renderMasthead, renderFooter } from './components/CaseNavigation.js';
 import { renderCaseMenu } from './components/CaseMenu.js?v=6';
-import { renderSolutionDisclosure } from './components/ItalianSolution.js?v=8';
+import { renderSolutionDisclosure } from './components/ItalianSolution.js?v=10';
 import { renderHintSection } from './components/HintSection.js?v=3';
 import { renderSpoilerWarning } from './components/SpoilerWarning.js';
 import { renderSolutionView } from './components/SolutionStep.js?v=5';
 import { renderEpilogueView } from './components/Epilogue.js?v=5';
 
 const BASE_PATH = '/alibi-per-due';
-const IT_VERSION = '7';
+const EDITION_VERSION = '10';
 
 async function fetchJson(url, signal) {
   const res = await fetch(url, { credentials: 'same-origin', signal });
@@ -24,7 +24,8 @@ async function boot() {
   const locale = document.body.dataset.locale;
   const caseId = document.body.dataset.case;
   const isItalian = locale === 'it';
-  const version = isItalian ? IT_VERSION : '1.0';
+  const inlineSolution = isItalian || locale === 'en';
+  const version = inlineSolution ? EDITION_VERSION : '1.0';
 
   if (!root || !locale || !caseId) {
     return;
@@ -59,7 +60,7 @@ async function boot() {
           assets: state.assets,
           onSelectMara: () => navigateToView(VIEWS.MARA, setView),
           onSelectElias: () => navigateToView(VIEWS.ELIAS, setView),
-          solutionDisclosure: isItalian ? renderSolutionDisclosure({ t, load: loadItalianSolution }) : null,
+          solutionDisclosure: inlineSolution ? renderSolutionDisclosure({ t, load: loadCaseSolution }) : null,
           onSelectSolution: () => {
             const target = state.solutionUnlocked ? VIEWS.SOLUTION : VIEWS.SPOILER_CHECK;
             navigateToView(target, setView);
@@ -134,13 +135,13 @@ async function boot() {
 
   function getCurrentView() {
     const view = readCurrentView(state.solutionUnlocked);
-    return isItalian && view === VIEWS.SPOILER_CHECK ? VIEWS.MENU : view;
+    return inlineSolution && view === VIEWS.SPOILER_CHECK ? VIEWS.MENU : view;
   }
 
-  async function loadItalianSolution() {
+  async function loadCaseSolution() {
     const caseSecret = await fetchJson(`${BASE_PATH}/locales/${locale}/cases/${caseId}.secret.json?v=${version}`);
     const model = { caseSecret, assets: state.assets, caseId };
-    if (caseId === '01') {
+    if (isItalian && caseId === '01') {
       const [solutionData, { renderPaperweight, renderTheatreProof }] = await Promise.all([
         fetchJson(`${BASE_PATH}/data/cases/${caseId}.solution.json?v=${version}`),
         import('./case01/proof.js?v=6')
@@ -183,13 +184,13 @@ async function boot() {
     root.innerHTML = '';
     root.appendChild(
       el('div', { className: 'alibi-error' }, [
-        el('h1', { className: 'spoiler-title', text: t ? t('ui.errorTitle') : 'Fascicolo non disponibile' }),
-        el('p', { className: 'spoiler-body', text: t ? t('ui.errorLoad') : 'Verifica la connessione e riprova.' }),
+        el('h1', { className: 'spoiler-title', text: t ? t('ui.errorTitle') : isItalian ? 'Fascicolo non disponibile' : 'Case file unavailable' }),
+        el('p', { className: 'spoiler-body', text: t ? t('ui.errorLoad') : isItalian ? 'Verifica la connessione e riprova.' : 'Check your connection and try again.' }),
         el('button', {
           type: 'button',
           className: 'btn-primary-crimson',
           onClick: () => window.location.reload()
-        }, t ? t('ui.retryBtn') : 'Riprova')
+        }, t ? t('ui.retryBtn') : isItalian ? 'Riprova' : 'Try again')
       ])
     );
   }

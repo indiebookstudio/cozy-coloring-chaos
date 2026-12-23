@@ -85,6 +85,41 @@ function validateAgainstReference(refObj, targetObj, contextName, errors) {
   }
 }
 
+// The US edition is a separate adaptation. It uses four deductions in all
+// ten cases, including case 01, whose Italian proof uses a custom component.
+function validateAdaptedSolution(s, original, id, errors) {
+  function check(valid, field) {
+    if (!valid) errors.push('[en/cases/' + id + '.secret.json] Invalid or missing ' + field);
+  }
+  const text = value => typeof value === 'string' && value.trim() && !PLACEHOLDER_RE.test(value);
+  check(s.caseId === id, 'caseId');
+  check(s.culprit?.name === original.culprit.name, 'culprit name');
+  check(s.culprit?.assetId === 'case_' + id + '_culprit', 'culprit portrait');
+  for (const key of ['role', 'decisiveClue', 'motive']) check(text(s.culprit?.[key]), key);
+  check(s.epilogue?.assetId === original.epilogue.assetId, 'epilogue illustration');
+  check(text(s.epilogue?.imageAlt) && text(s.epilogue?.title), 'epilogue heading and alt text');
+  check(Array.isArray(s.epilogue?.paragraphs) && s.epilogue.paragraphs.length >= 3 &&
+    s.epilogue.paragraphs.every(text), 'complete epilogue');
+  check(Array.isArray(s.steps) && s.steps.length === 4, 'four deductions');
+  let tables = 0;
+  for (const step of s.steps || []) {
+    check(text(step.title) && text(step.clues), 'deduction and printed references');
+    check(Array.isArray(step.sections) && step.sections.length, 'reasoning sections');
+    for (const section of step.sections || []) {
+      check(text(section.title) && text(section.blocks?.[0]), 'reasoning');
+      for (const b of section.blocks || []) {
+        if (typeof b === 'string') check(text(b), 'explanation');
+        else {
+          check(b.type === 'table' && Array.isArray(b.rows) && b.rows.length > 1 &&
+            b.rows.every(r => Array.isArray(r) && r.length === b.rows[0].length && r.every(text)), 'evidence table');
+          tables++;
+        }
+      }
+    }
+  }
+  check(tables === [1, 1, 1, 2, 1, 1, 1, 2, 2, 1][Number(id) - 1], 'number of evidence tables');
+}
+
 export function validateAllLocales() {
   const supported = readJson(path.join(BASE_DIR, 'config', 'supported-locales.json'));
   const routes = readJson(path.join(BASE_DIR, 'config', 'permanent-routes.json'));
@@ -154,7 +189,8 @@ export function validateAllLocales() {
         errors.push(`[${locale}] Missing cases/${id}.secret.json`);
       } else {
         const sec = readJson(secPath);
-        validateAgainstReference(refSec, sec, `${locale}/cases/${id}.secret.json`, errors);
+        if (locale === 'en') validateAdaptedSolution(sec, refSec, id, errors);
+        else validateAgainstReference(refSec, sec, `${locale}/cases/${id}.secret.json`, errors);
         if (!sec.steps && !fs.existsSync(solDataPath)) {
           errors.push(`Missing shared puzzle data: data/cases/${id}.solution.json`);
         }

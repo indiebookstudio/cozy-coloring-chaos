@@ -1,0 +1,117 @@
+{
+  "caseId": "04",
+  "sceneAssetId": "case_04_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Before the Saw Cuts",
+          "printedPage": 48,
+          "clues": "M1, M2, M3, M4",
+          "levels": [
+            "How much width was lost?",
+            "Keep both the butterfly and double hole.",
+            "Save columns 2–6 and rows 2–5. Renumber from the new edge."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "Rules of Release",
+          "printedPage": 50,
+          "clues": "M5, M6, M7, M8",
+          "levels": [
+            "Keep both trips for each panel separate.",
+            "A hold can void an earlier approval.",
+            "R3 and R4 are irregular for different reasons. Only one includes Ada’s panel."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "Inside the Folders",
+          "printedPage": 52,
+          "clues": "M9, M10, M11, M12",
+          "levels": [
+            "Cover a zone if either layer blocks it.",
+            "Give Elias only the zones left clear.",
+            "Clara blocks 1,4,8. Sonia blocks 1,4,6,8. Look for an exact match."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Four Views of the River",
+          "printedPage": 49,
+          "clues": "E1, E2, E3",
+          "levels": [
+            "Count marks before comparing positions.",
+            "A half turn reverses both coordinates.",
+            "A half turn sends column c to 6 minus c and row r to 5 minus r. Check panel B."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Overlapping Stamps",
+          "printedPage": 51,
+          "clues": "E4, E5, E6",
+          "levels": [
+            "Identify the interrupted stroke first.",
+            "Each crossing gives an earlier and a later stamp.",
+            "For R4 you have I before A, A before S and I before U. Ask Mara about S and U."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "The Missing Ink",
+          "printedPage": 53,
+          "clues": "E7, E8, E9",
+          "levels": [
+            "Test one stamp at a time through the openings.",
+            "Start with the owner who has only one match.",
+            "Bruno needs R1. That forces Clara to R2. Which option does Sonia have left?"
+          ]
+        }
+      ]
+    }
+  },
+  "title": "Beneath the River",
+  "setting": "Lindner’s studio  /  The eve of the handover",
+  "introParagraphs": [
+    "After the war, hundreds of paintings with uncertain ownership ended up in the municipal warehouse. One was a portrait of Ada, a young spinner standing by a factory window. Her coworkers had bought it for their cooperative. A photograph of Ada survived. The portrait was declared lost.",
+    "Fifteen years later, four small river scenes from that warehouse came to Alfred Lindner’s studio. A museum planned to buy them from a private collector. The restorer discovered that each scene had been painted over an older work on a cut-down wooden panel. Ada might still be there, under the river."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Even pages",
+      "roleTitle": "Hints for Mara",
+      "subtitle": "Open a hint for your side of the table."
+    },
+    "elias": {
+      "badge": "Odd pages",
+      "roleTitle": "Hints for Elias",
+      "subtitle": "Open a hint for your side of the table."
+    }
+  },
+  "levelLabels": [
+    "Level 1 · Where to start",
+    "Level 2 · What to try",
+    "Level 3 · The key step"
+  ]
+}

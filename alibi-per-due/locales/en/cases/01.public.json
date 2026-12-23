@@ -1,0 +1,117 @@
+{
+  "caseId": "01",
+  "sceneAssetId": "case_01_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Who Went In First?",
+          "printedPage": 12,
+          "clues": "M1, M2, M3, M4",
+          "levels": [
+            "Treat Gideon and Silas as one block.",
+            "Place that block before, between or after June and Iris.",
+            "The clock is fast. Gideon signed at 21:04, so he could not be first."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "The Suppliers’ Files",
+          "printedPage": 14,
+          "clues": "M5, M6, M7",
+          "levels": [
+            "Start from paid items, not quotes.",
+            "Exclude the deposit and the unrelated penalty separately.",
+            "Eligible amounts for June, Iris, Silas and Gideon are 1,800, 2,000, 2,100 and 2,600 L. Apply M7 to the net payments."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "The Folder Exchanges",
+          "printedPage": 16,
+          "clues": "M8, M9, M10, M11, M12",
+          "levels": [
+            "Use a row for each volunteer.",
+            "The trades bracket the blow. Track the holder between trades.",
+            "Gideon must trade second. The holder of 14 must be a possible third visitor."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Four Rings on Tape",
+          "printedPage": 13,
+          "clues": "E1, E2, E3",
+          "levels": [
+            "Look for a ten-minute gap.",
+            "Two pairs fit. Only one starts during Visit 1.",
+            "05:40 is 21:03. Add elapsed time to 20:57:20. The lobby clock runs four minutes fast."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "The Unfinished Ledger",
+          "printedPage": 15,
+          "clues": "E4, E5",
+          "levels": [
+            "Work backward from 13,100.",
+            "Both refunds occur after the 14,800 checkpoint.",
+            "P20’s final check is 2,400 L. Use the check total for P17, then the earlier balance for P19."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "The Broken Clasp",
+          "printedPage": 17,
+          "clues": "E6, E7, E8, E9, E10",
+          "levels": [
+            "A police label gives the last owner.",
+            "Only one final installment was 2,400 L.",
+            "Of the histories with Gideon in the second trade, reject the one that leaves 14 with Iris at the blow."
+          ]
+        }
+      ]
+    }
+  },
+  "title": "An Unsettled Account",
+  "setting": "Teatro del Porto  /  November 12",
+  "introParagraphs": [
+    "When the warehouse burned down on October 8, thirteen families lost their paychecks. The night watchman was facing charges for failing to sound the alarm in time. He kept telling the investigators the same thing. The alarm didn’t work.",
+    "On October 22, radio host Leonard Voss staged a benefit at the Teatro del Porto. Four volunteers paid for publicity, refreshments, sound and transportation out of their own pockets. The committee reimbursed them out of the 24,000 lire in ticket sales. Once Voss signed off on the accounts, the families would get the rest."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Even pages",
+      "roleTitle": "Hints for Mara",
+      "subtitle": "Open a hint for your side of the table."
+    },
+    "elias": {
+      "badge": "Odd pages",
+      "roleTitle": "Hints for Elias",
+      "subtitle": "Open a hint for your side of the table."
+    }
+  },
+  "levelLabels": [
+    "Level 1 · Where to start",
+    "Level 2 · What to try",
+    "Level 3 · The key step"
+  ]
+}

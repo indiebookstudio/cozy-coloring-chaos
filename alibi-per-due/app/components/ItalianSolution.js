@@ -1,6 +1,18 @@
 import { el } from '../i18n.js';
 import { renderActionButton } from './InvestigatorCard.js';
-import { renderSolutionSteps } from './SolutionStep.js?v=6';
+import { renderSolutionSteps } from './SolutionStep.js?v=10';
+
+function reviewLinks(t) {
+  const asin = { it: 'B0HTYGJWXG', en: '' }[t('locale')];
+  if (!/^[A-Z0-9]{10}$/.test(asin)) return [];
+  const store = t('locale') === 'it' ? 'www.amazon.it' : 'www.amazon.com';
+  return [el('aside', { className: 'ivory-sheet reader-review' }, [
+    el('h3', { className: 'solution-heading', text: t('review.heading') }),
+    el('p', { className: 'solution-prose', text: t('review.body') }),
+    el('a', { className: 'btn-primary-crimson', href: 'https://' + store + '/review/create-review?asin=' + asin,
+      target: '_blank', rel: 'noopener noreferrer', text: t('review.button') })
+  ])];
+}
 
 function renderVerdict(t, culprit, portrait) {
   return el('section', { className: 'ivory-sheet verdict-card', 'aria-labelledby': 'verdict-name' }, [
@@ -124,6 +136,7 @@ export function renderSolutionDisclosure({ t, load }) {
           ...(renderProof ? renderProof() : renderSolutionSteps(steps, 'h3', 'h4'))
         ]),
         renderEpilogue(t, epilogue, assets[epilogue.assetId]),
+        ...reviewLinks(t),
         el('button', { type: 'button', className: 'btn-primary-crimson', onClick: close }, t('solution.closeLabel'))
       );
       status.hidden = true;

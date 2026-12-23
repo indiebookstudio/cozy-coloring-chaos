@@ -1,0 +1,117 @@
+{
+  "caseId": "02",
+  "sceneAssetId": "case_02_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "A Voice Cut Short",
+          "printedPage": 24,
+          "clues": "M1, M2, M3, M4",
+          "levels": [
+            "Which noise did somebody see happen?",
+            "The indicator and the drain describe the same moment.",
+            "First circuit N. The blow falls in SB, immediately after a test using A."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "The Punched Slips",
+          "printedPage": 26,
+          "clues": "M5, M6, M7",
+          "levels": [
+            "Separate a signature from a void stamp.",
+            "Check intact paper as carefully as holes.",
+            "T is 241 or 647. U in L is 241 or 641."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "Eight Sightings",
+          "printedPage": 28,
+          "clues": "M8, M9, M10, M11, M12",
+          "levels": [
+            "Start with the bandage and bag.",
+            "Complete pairs from the scarf and case. Gate Y works only from B.",
+            "Through P, getting from V to B or D takes five minutes. A or C takes three."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "The Control Panel",
+          "printedPage": 25,
+          "clues": "E1, E2, E3, E4",
+          "levels": [
+            "Start with the last drain.",
+            "Tests two and three use the opposite circuit from the first.",
+            "The two sequences starting on N begin NB. The preceding drain tells you whether SB comes second or third."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Four Paper Bands",
+          "printedPage": 27,
+          "clues": "E5, E6, E7, E8",
+          "levels": [
+            "Each band supplies exactly one numbered piece.",
+            "Start with both possible values for P.",
+            "If P is 647, L must be 247. Check that against U."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "The Bathhouse Map",
+          "printedPage": 29,
+          "clues": "E9, E10",
+          "levels": [
+            "Ask about both shortcuts before timing routes.",
+            "Try B to Q to V and D to Q to V.",
+            "Compare the earliest arrivals, 21:39, 21:41, 21:39 and 21:42 in worksheet order, with Mara’s latest exits."
+          ]
+        }
+      ]
+    }
+  },
+  "title": "Under Pressure",
+  "setting": "Bagni di Pietra  /  November 27",
+  "introParagraphs": [
+    "The baths took up an entire city block. Under the marble pools ran a maze of pipes, stairs and service tunnels dating back to the days when they heated the water with coal.",
+    "On Tuesdays, after the last bathers left, the private lounge belonged to Victor Radek. He lent money to people the banks turned away. He took rings, watches and occasionally a piece of paper worth more than either. His clients booked a bath like anyone else and stayed past closing to talk business."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Even pages",
+      "roleTitle": "Hints for Mara",
+      "subtitle": "Open a hint for your side of the table."
+    },
+    "elias": {
+      "badge": "Odd pages",
+      "roleTitle": "Hints for Elias",
+      "subtitle": "Open a hint for your side of the table."
+    }
+  },
+  "levelLabels": [
+    "Level 1 · Where to start",
+    "Level 2 · What to try",
+    "Level 3 · The key step"
+  ]
+}

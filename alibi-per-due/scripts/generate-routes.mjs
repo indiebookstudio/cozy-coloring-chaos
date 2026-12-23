@@ -23,19 +23,19 @@ const LOCALES_FILE = path.join(BASE_DIR, 'config', 'supported-locales.json');
 const DOMAIN = 'https://cozycoloringchaos.com';
 const CASE_IDS = ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10'];
 const PRINTED_QR_PAGES = {
-  '01': 15,
-  '02': 25,
-  '03': 35,
-  '04': 45,
-  '05': 55,
-  '06': 65,
-  '07': 75,
-  '08': 85,
-  '09': 95,
-  '10': 105
+  '01': 19,
+  '02': 31,
+  '03': 43,
+  '04': 55,
+  '05': 67,
+  '06': 79,
+  '07': 91,
+  '08': 103,
+  '09': 115,
+  '10': 127
 };
 
-const ASSET_VERSION = '1.0';
+const ASSET_VERSION = '10';
 const READABLE_ALPHABET = '23456789abcdefghjkmnpqrstuvwxyz';
 const CODE_LENGTH = 8;
 const ROTATE_PREPRINT = process.argv.includes('--rotate-preprint');
@@ -94,7 +94,8 @@ function loadOrCreateRoutes() {
 }
 
 function renderEntryHtml({ locale, caseId, loadingLabel, noscriptLabel }) {
-  const assetVersion = locale === 'it' ? '7' : ASSET_VERSION;
+  const assetVersion = ASSET_VERSION;
+  const title = locale === 'en' ? 'ALIBI FOR TWO' : 'ALIBI PER DUE';
   const proofStyles = locale === 'it' && caseId === '01'
     ? '\n  <link rel="stylesheet" href="/alibi-per-due/styles/case01.css?v=6">'
     : '';
@@ -108,8 +109,8 @@ function renderEntryHtml({ locale, caseId, loadingLabel, noscriptLabel }) {
   <meta name="googlebot" content="noindex, nofollow">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#171614">
-  <title>ALIBI PER DUE · ${caseId}</title>
-  <meta name="description" content="ALIBI PER DUE">
+  <title>${title} · ${caseId}</title>
+  <meta name="description" content="${title}">
   <link rel="icon" type="image/png" href="/assets/icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -119,7 +120,7 @@ function renderEntryHtml({ locale, caseId, loadingLabel, noscriptLabel }) {
 <body class="alibi-body" data-locale="${locale}" data-case="${caseId}">
   <div id="alibi-app" class="alibi-app" aria-live="polite">
     <div class="alibi-boot">
-      <div class="alibi-boot-mark">ALIBI PER <span>DUE</span></div>
+      <div class="alibi-boot-mark">${locale === 'en' ? 'ALIBI FOR <span>TWO</span>' : 'ALIBI PER <span>DUE</span>'}</div>
       <p class="alibi-boot-text">${loadingLabel}</p>
     </div>
   </div>

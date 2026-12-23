@@ -1,0 +1,130 @@
+{
+  "locale": "en",
+  "bookTitle": "ALIBI FOR TWO",
+  "bookTitleLeft": "ALIBI FOR",
+  "bookTitleRight": "TWO",
+  "bookSubtitle": "A Murder Mystery Puzzle Book for Couples",
+  "authorBy": "By",
+  "authorName": "Lucas C. Morica",
+  "caseLabel": "Case",
+  "ui": {
+    "loading": "Opening your case file…",
+    "loadingSolution": "Opening the solution…",
+    "noscript": "Enable JavaScript to see the hints, solution and illustrated ending.",
+    "errorTitle": "Case file unavailable",
+    "errorLoad": "We couldn’t open this file. Check your connection and try again.",
+    "retryBtn": "Try again",
+    "footerNote": "ALIBI FOR TWO · Reader’s case file",
+    "backToCaseMenu": "Back to the case",
+    "backToTop": "Back to the top"
+  },
+  "menu": {
+    "dossierTag": "Case file",
+    "introHeading": "The case",
+    "actionsHeading": "Where do you need help?",
+    "mara": {
+      "badge": "Even pages",
+      "title": "Hints for Mara",
+      "subtitle": "Open a hint for your side of the table."
+    },
+    "elias": {
+      "badge": "Odd pages",
+      "title": "Hints for Elias",
+      "subtitle": "Open a hint for your side of the table."
+    },
+    "solution": {
+      "badge": "Spoilers ahead",
+      "title": "Solution and epilogue",
+      "subtitle": "See the verdict, the evidence and the ending. Finish your accusation first."
+    }
+  },
+  "hints": {
+    "maraSectionTitle": "Hints for Mara",
+    "maraSectionSubtitle": "Even pages",
+    "maraInstructions": "Open one hint at a time. Talk it over with your partner before moving on.",
+    "eliasSectionTitle": "Hints for Elias",
+    "eliasSectionSubtitle": "Odd pages",
+    "eliasInstructions": "Open one hint at a time. Talk it over with your partner before moving on.",
+    "phase1Title": "Round 1",
+    "phase2Title": "Round 2",
+    "phase3Title": "Round 3",
+    "showHint": "Show hint",
+    "hideHint": "Hide hint",
+    "cluesLabel": "Clues",
+    "pageLabel": "Page",
+    "levelNames": {
+      "1": "Level 1 · Where to start",
+      "2": "Level 2 · What to try",
+      "3": "Level 3 · The key step"
+    }
+  },
+  "spoiler": {
+    "badge": "Spoiler warning",
+    "title": "Ready for the solution?",
+    "body": "Have you agreed on your accusation? The next section reveals the killer and walks you through the evidence.",
+    "backBtn": "Back to the case",
+    "revealBtn": "Reveal the solution"
+  },
+  "solution": {
+    "sectionALabel": "Part A · The killer",
+    "sectionBLabel": "Part B · First findings",
+    "sectionCLabel": "Part C · Next steps",
+    "sectionDLabel": "Part D · The decisive link",
+    "sectionELabel": "Part E · Motive and reconstruction",
+    "sectionFLabel": "Part F · Epilogue",
+    "culpritTag": "The killer",
+    "summaryLabel": "Reconstructing the crime",
+    "motiveLabel": "Motive",
+    "cluesUsedLabel": "Related clues",
+    "keyResultLabel": "Finding",
+    "epiloguePrompt": "Ready to read the ending?",
+    "readEpilogueBtn": "Read the epilogue",
+    "convergence": {
+      "title": "Putting the evidence together",
+      "maraHeader": "Mara’s findings",
+      "eliasHeader": "Elias’s findings",
+      "intersectionHeader": "The decisive link",
+      "excludedHeader": "Suspects ruled out"
+    },
+    "decisiveClueLabel": "Decisive evidence",
+    "deductionLabel": "How the evidence fits",
+    "closeLabel": "Close the solution",
+    "loadError": "We couldn’t load the solution. Check your connection and try again."
+  },
+  "epilogue": {
+    "badge": "Epilogue",
+    "backToSolutionBtn": "Back to the solution",
+    "backToMenuBtn": "Back to the case"
+  },
+  "alt": {
+    "sceneTemplate": "{caseLabel} {caseNumber} at {setting}",
+    "maraPortrait": "Portrait of Mara Vale",
+    "eliasPortrait": "Portrait of Elias Ward",
+    "culpritPortraitTemplate": "Portrait of {name}",
+    "epilogueImageTemplate": "Illustration for {title}"
+  },
+  "diagrams": {
+    "yes": "Yes",
+    "no": "No",
+    "compatible": "Possible",
+    "excluded": "Ruled out",
+    "authentic": "Authentic",
+    "forged": "Forged",
+    "active": "Active",
+    "closed": "Closed",
+    "empty": "Empty",
+    "occupied": "Occupied",
+    "alibi": "Alibi",
+    "noAlibi": "No alibi",
+    "tampered": "Altered",
+    "confirmed": "Confirmed",
+    "start": "Start",
+    "end": "Finish",
+    "step": "Step"
+  },
+  "review": {
+    "heading": "How did your investigation go?",
+    "body": "If you’d like, share an honest review of your experience on Amazon. Please leave the ending a mystery for other readers.",
+    "button": "Write a review on Amazon.com"
+  }
+}
