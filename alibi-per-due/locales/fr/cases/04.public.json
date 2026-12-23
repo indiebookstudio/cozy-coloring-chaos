@@ -1,0 +1,117 @@
+{
+  "caseId": "04",
+  "sceneAssetId": "case_04_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Avant le passage de la scie",
+          "printedPage": 48,
+          "clues": "M1, M2, M3, M4",
+          "levels": [
+            "Combien de colonnes ont disparu ?",
+            "Conserve le papillon et le trou double.",
+            "Garde les colonnes 2 à 6 et les lignes 2 à 5. Repars de 1."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "Le règlement du dépôt",
+          "printedPage": 50,
+          "clues": "M5, M6, M7, M8",
+          "levels": [
+            "Sépare les deux voyages de chaque panneau.",
+            "Une suspension peut annuler une autorisation antérieure.",
+            "R3 et R4 sont irréguliers pour des raisons différentes. Un seul concerne Ada."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "Sous les rabats",
+          "printedPage": 52,
+          "clues": "M9, M10, M11, M12",
+          "levels": [
+            "Un seul obstacle suffit.",
+            "Ne donne à Elias que les cases libres.",
+            "Clara couvre 1, 4 et 8. Sonia couvre 1, 4, 6 et 8. Compare les empreintes exactes."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Quatre vues de la rivière",
+          "printedPage": 49,
+          "clues": "E1, E2, E3",
+          "levels": [
+            "Compte les marques avant de les situer.",
+            "Un demi-tour inverse les deux coordonnées.",
+            "La colonne c devient 6 moins c et la ligne l devient 5 moins l. Examine B."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Les cachets superposés",
+          "printedPage": 51,
+          "clues": "E4, E5, E6",
+          "levels": [
+            "Trouve le trait interrompu.",
+            "Lis chaque croisement du plus ancien au plus récent.",
+            "Sur R4, I précède A, A précède S et I précède U. Demande à Mara l’ordre de S et U."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "L’encre manquante",
+          "printedPage": 53,
+          "clues": "E7, E8, E9",
+          "levels": [
+            "Teste chaque cachet à travers les zones libres.",
+            "Commence par le buvard qui n’a qu’une possibilité.",
+            "Bruno impose R1, donc Clara a R2. Que reste-t-il à Sonia ?"
+          ]
+        }
+      ]
+    }
+  },
+  "title": "Le portrait sous la rivière",
+  "setting": "Atelier Lindner  /  La veille de la vente",
+  "introParagraphs": [
+    "Après la guerre, des centaines de tableaux dont on ignorait le propriétaire avaient échoué au dépôt municipal. Parmi eux, le portrait d’Ada, une jeune fileuse debout devant la fenêtre de l’usine. Ses camarades l’avaient acheté pour leur coopérative. Il restait une photo d’Ada. Le tableau, lui, était porté disparu.",
+    "Quinze ans plus tard, quatre paysages de rivière issus du dépôt arrivèrent chez Alfred Lindner. Un musée voulait les acheter à un collectionneur. Le restaurateur découvrit que chaque paysage recouvrait une œuvre plus ancienne, sur un panneau de bois recoupé. Ada était peut-être encore là, sous la rivière."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Pages paires",
+      "roleTitle": "Aides de Mara",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    },
+    "elias": {
+      "badge": "Pages impaires",
+      "roleTitle": "Aides d’Elias",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    }
+  },
+  "levelLabels": [
+    "Niveau 1 · Par où commencer",
+    "Niveau 2 · Une piste à suivre",
+    "Niveau 3 · Le déclic"
+  ]
+}

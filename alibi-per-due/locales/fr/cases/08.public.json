@@ -1,0 +1,117 @@
+{
+  "caseId": "08",
+  "sceneAssetId": "case_08_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Derrière les caisses",
+          "printedPage": 96,
+          "clues": "M1, M2, M3",
+          "levels": [
+            "Inscris un zéro à chaque emplacement vide.",
+            "Une rangée avec une seule pile donne sa hauteur exacte.",
+            "Dans C, la pile en retrait vaut 2. Quelle pile de face doit atteindre 3 ?"
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "La cargaison jamais perdue",
+          "printedPage": 98,
+          "clues": "M4, M5, M6",
+          "levels": [
+            "Distingue bien livraison et indemnisation.",
+            "Pour H1, l’argent est là mais il manque une paire de preuves concordantes de la livraison.",
+            "Les deux copies concordent pour H2. Une compensation compte comme un paiement."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "Les premiers aiguillages",
+          "printedPage": 100,
+          "clues": "M7, M8, M9",
+          "levels": [
+            "Fais partir chaque tube de son propre numéro.",
+            "Lis C de gauche à droite. Change de voie seulement si ton numéro figure dans la paire croisée.",
+            "Les tubes 1 à 4 aboutissent respectivement aux voies 2, 3, 4 et 1."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Vue de côté",
+          "printedPage": 97,
+          "clues": "E1, E2, E3",
+          "levels": [
+            "N’additionne pas les deux vues.",
+            "Chaque maximum doit être atteint quelque part.",
+            "B compte trois piles de deux caisses au plus et il en faut au moins six. Dans D, il y a une caisse en R2."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Une perte bien étrange",
+          "printedPage": 99,
+          "clues": "E4, E5, E6",
+          "levels": [
+            "Cherche un seul dossier qui démontre les deux faits.",
+            "Un remboursement neutralise un paiement.",
+            "H2 prouve les deux. Applique la première consigne de E5."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "À rebours",
+          "printedPage": 101,
+          "clues": "E7, E8, E9, E10",
+          "levels": [
+            "Lis G de droite à gauche.",
+            "Du bac 1, reste sur 1, puis passe sur 3.",
+            "Passe de 3 à 4. Quel tube de Mara atteint la voie 4 ?"
+          ]
+        }
+      ]
+    }
+  },
+  "title": "La septième caisse",
+  "setting": "Entrepôt des douanes nº 4  /  Nuit de brouillard",
+  "introParagraphs": [
+    "Les grues disparurent les premières. Puis les navires. Pour savoir ce qui quittait le port, il ne restait qu’à lire les manifestes.",
+    "L’inspecteur des douanes Arturo Bardi avait reçu une lettre d’une infirmière de l’hôpital San Luca. Certains flacons de pénicilline livrés à l’hôpital n’en contenaient pas une goutte. Remontant la piste jusqu’aux quais, Bardi avait fait bloquer quatre lots pour inspection. Six caisses par lot, d’après les registres. Au comptage, on en avait trouvé vingt-cinq."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Pages paires",
+      "roleTitle": "Aides de Mara",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    },
+    "elias": {
+      "badge": "Pages impaires",
+      "roleTitle": "Aides d’Elias",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    }
+  },
+  "levelLabels": [
+    "Niveau 1 · Par où commencer",
+    "Niveau 2 · Une piste à suivre",
+    "Niveau 3 · Le déclic"
+  ]
+}

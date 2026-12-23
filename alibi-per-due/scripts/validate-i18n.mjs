@@ -87,9 +87,9 @@ function validateAgainstReference(refObj, targetObj, contextName, errors) {
 
 // The US edition is a separate adaptation. It uses four deductions in all
 // ten cases, including case 01, whose Italian proof uses a custom component.
-function validateAdaptedSolution(s, original, id, errors) {
+function validateAdaptedSolution(s, original, id, errors, locale) {
   function check(valid, field) {
-    if (!valid) errors.push('[en/cases/' + id + '.secret.json] Invalid or missing ' + field);
+    if (!valid) errors.push('[' + locale + '/cases/' + id + '.secret.json] Invalid or missing ' + field);
   }
   const text = value => typeof value === 'string' && value.trim() && !PLACEHOLDER_RE.test(value);
   check(s.caseId === id, 'caseId');
@@ -189,7 +189,7 @@ export function validateAllLocales() {
         errors.push(`[${locale}] Missing cases/${id}.secret.json`);
       } else {
         const sec = readJson(secPath);
-        if (locale === 'en') validateAdaptedSolution(sec, refSec, id, errors);
+        if (['en', 'fr'].includes(locale)) validateAdaptedSolution(sec, refSec, id, errors, locale);
         else validateAgainstReference(refSec, sec, `${locale}/cases/${id}.secret.json`, errors);
         if (!sec.steps && !fs.existsSync(solDataPath)) {
           errors.push(`Missing shared puzzle data: data/cases/${id}.solution.json`);

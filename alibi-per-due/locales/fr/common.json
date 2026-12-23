@@ -1,0 +1,130 @@
+{
+  "locale": "fr",
+  "bookTitle": "ALIBI POUR DEUX",
+  "bookTitleLeft": "ALIBI POUR",
+  "bookTitleRight": "DEUX",
+  "bookSubtitle": "Le livre d’enquêtes à résoudre en couple",
+  "authorBy": "Par",
+  "authorName": "Lucas C. Morica",
+  "caseLabel": "Affaire",
+  "ui": {
+    "loading": "Ouverture du dossier…",
+    "loadingSolution": "Ouverture de la solution…",
+    "noscript": "Activez JavaScript pour consulter les aides, la solution et l’épilogue illustré.",
+    "errorTitle": "Dossier indisponible",
+    "errorLoad": "Impossible d’ouvrir ce dossier. Vérifiez votre connexion et réessayez.",
+    "retryBtn": "Réessayer",
+    "footerNote": "ALIBI POUR DEUX · Dossier d’enquête",
+    "backToCaseMenu": "Retour au dossier",
+    "backToTop": "Haut de page"
+  },
+  "menu": {
+    "dossierTag": "Dossier d’enquête",
+    "introHeading": "Les faits",
+    "actionsHeading": "Besoin d’un coup de pouce ?",
+    "mara": {
+      "badge": "Pages paires",
+      "title": "Aides de Mara",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    },
+    "elias": {
+      "badge": "Pages impaires",
+      "title": "Aides d’Elias",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    },
+    "solution": {
+      "badge": "Attention, révélations",
+      "title": "Solution et épilogue",
+      "subtitle": "Découvrez le verdict, les preuves et le dénouement après avoir rédigé votre accusation."
+    }
+  },
+  "hints": {
+    "maraSectionTitle": "Aides de Mara",
+    "maraSectionSubtitle": "Pages paires",
+    "maraInstructions": "Ouvre une seule aide à la fois. Discutez-en ensemble avant de passer à la suivante.",
+    "eliasSectionTitle": "Aides d’Elias",
+    "eliasSectionSubtitle": "Pages impaires",
+    "eliasInstructions": "Ouvre une seule aide à la fois. Discutez-en ensemble avant de passer à la suivante.",
+    "phase1Title": "Étape 1",
+    "phase2Title": "Étape 2",
+    "phase3Title": "Étape 3",
+    "showHint": "Afficher l’aide",
+    "hideHint": "Masquer l’aide",
+    "cluesLabel": "Indices",
+    "pageLabel": "Page",
+    "levelNames": {
+      "1": "Niveau 1 · Par où commencer",
+      "2": "Niveau 2 · Une piste à suivre",
+      "3": "Niveau 3 · Le déclic"
+    }
+  },
+  "spoiler": {
+    "badge": "Attention, révélations",
+    "title": "Prêts à découvrir la solution ?",
+    "body": "Vous êtes d’accord sur votre accusation ? La suite révèle qui a commis le meurtre et reprend les preuves une à une.",
+    "backBtn": "Retour au dossier",
+    "revealBtn": "Révéler la solution"
+  },
+  "solution": {
+    "sectionALabel": "Partie A · Le verdict",
+    "sectionBLabel": "Partie B · Premières conclusions",
+    "sectionCLabel": "Partie C · La suite de l’enquête",
+    "sectionDLabel": "Partie D · La preuve décisive",
+    "sectionELabel": "Partie E · Mobile et reconstitution",
+    "sectionFLabel": "Partie F · Épilogue",
+    "culpritTag": "Coupable",
+    "summaryLabel": "Reconstitution du crime",
+    "motiveLabel": "Mobile",
+    "cluesUsedLabel": "Indices utilisés",
+    "keyResultLabel": "Conclusion",
+    "epiloguePrompt": "Envie de connaître la fin ?",
+    "readEpilogueBtn": "Lire l’épilogue",
+    "convergence": {
+      "title": "Les preuves se recoupent",
+      "maraHeader": "Conclusions de Mara",
+      "eliasHeader": "Conclusions d’Elias",
+      "intersectionHeader": "Le lien décisif",
+      "excludedHeader": "Suspects écartés"
+    },
+    "decisiveClueLabel": "Preuve décisive",
+    "deductionLabel": "Le raisonnement",
+    "closeLabel": "Fermer la solution",
+    "loadError": "Impossible de charger la solution. Vérifiez votre connexion et réessayez."
+  },
+  "epilogue": {
+    "badge": "Épilogue",
+    "backToSolutionBtn": "Retour à la solution",
+    "backToMenuBtn": "Retour au dossier"
+  },
+  "alt": {
+    "sceneTemplate": "{caseLabel} {caseNumber} · {setting}",
+    "maraPortrait": "Portrait de Mara Vale",
+    "eliasPortrait": "Portrait d’Elias Ward",
+    "culpritPortraitTemplate": "Portrait de {name}",
+    "epilogueImageTemplate": "Illustration de l’épilogue « {title} »"
+  },
+  "diagrams": {
+    "yes": "Oui",
+    "no": "Non",
+    "compatible": "Possible",
+    "excluded": "Écarté",
+    "authentic": "Authentique",
+    "forged": "Faux",
+    "active": "Actif",
+    "closed": "Fermé",
+    "empty": "Vide",
+    "occupied": "Occupé",
+    "alibi": "Alibi",
+    "noAlibi": "Sans alibi",
+    "tampered": "Modifié",
+    "confirmed": "Confirmé",
+    "start": "Départ",
+    "end": "Arrivée",
+    "step": "Étape"
+  },
+  "review": {
+    "heading": "Comment s’est passée votre enquête ?",
+    "body": "Si vous le souhaitez, partagez votre expérience en laissant un avis sincère sur Amazon.fr. Gardez le dénouement secret pour les prochains enquêteurs !",
+    "button": "Laisser un avis sur Amazon.fr"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "caseId": "02",
+  "sceneAssetId": "case_02_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Une voix s’interrompt",
+          "printedPage": 24,
+          "clues": "M1, M2, M3, M4",
+          "levels": [
+            "Quel bruit a eu un témoin oculaire ?",
+            "Le voyant et l’évacuation décrivent le même instant.",
+            "Le premier circuit est N. Le coup tombe pendant SB, juste après un essai utilisant A."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "Les tickets perforés",
+          "printedPage": 26,
+          "clues": "M5, M6, M7",
+          "levels": [
+            "Distingue signature et tampon d’annulation.",
+            "Le papier intact compte autant que les trous.",
+            "T vaut 241 ou 647. U, dans L, vaut 241 ou 641."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "Huit passages",
+          "printedPage": 28,
+          "clues": "M8, M9, M10, M11, M12",
+          "levels": [
+            "Pars du pansement et du sac.",
+            "Complète avec le foulard et l’étui. Y ne s’ouvre que depuis B.",
+            "Par P, il faut cinq minutes de V à B ou D et trois de V à A ou C."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Le tableau de commande",
+          "printedPage": 25,
+          "clues": "E1, E2, E3, E4",
+          "levels": [
+            "Commence par la dernière évacuation.",
+            "Les essais 2 et 3 utilisent le circuit opposé au premier.",
+            "Les deux suites commençant par N débutent par NB. L’évacuation précédente fixe la place de SB."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Quatre bandes de papier",
+          "printedPage": 27,
+          "clues": "E5, E6, E7, E8",
+          "levels": [
+            "Chaque bande donne un seul fragment numéroté.",
+            "Essaie les deux valeurs possibles de P.",
+            "Avec 647 en P, il faut 247 en L. Compare avec U."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "Le plan des thermes",
+          "printedPage": 29,
+          "clues": "E9, E10",
+          "levels": [
+            "Vérifie les deux raccourcis avant de calculer.",
+            "Essaie B–Q–V et D–Q–V.",
+            "Dans l’ordre du tableau, les arrivées les plus précoces sont 21 h 39, 21 h 41, 21 h 39 et 21 h 42. Compare avec les départs limites."
+          ]
+        }
+      ]
+    }
+  },
+  "title": "Sous la vapeur",
+  "setting": "Bagni di Pietra  /  27 novembre",
+  "introParagraphs": [
+    "Les thermes occupaient tout un pâté de maisons. Sous les bassins de marbre couraient encore les galeries du temps où l’on chauffait l’eau au charbon.",
+    "Le mardi soir, une fois les baigneurs partis, le salon privé revenait à Victor Radek. Il prêtait à ceux dont les banques ne voulaient plus. En gage, il prenait des montres, des bagues et parfois une feuille qui valait bien davantage. Ses clients réservaient un bain et restaient après la fermeture pour parler affaires."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Pages paires",
+      "roleTitle": "Aides de Mara",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    },
+    "elias": {
+      "badge": "Pages impaires",
+      "roleTitle": "Aides d’Elias",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    }
+  },
+  "levelLabels": [
+    "Niveau 1 · Par où commencer",
+    "Niveau 2 · Une piste à suivre",
+    "Niveau 3 · Le déclic"
+  ]
+}

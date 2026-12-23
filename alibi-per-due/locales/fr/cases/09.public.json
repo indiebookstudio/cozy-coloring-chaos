@@ -1,0 +1,117 @@
+{
+  "caseId": "09",
+  "sceneAssetId": "case_09_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Le compte des tours",
+          "printedPage": 108,
+          "clues": "M1, M2, M3",
+          "levels": [
+            "Place d’abord le nombre de dents de la roue qui entraîne l’autre.",
+            "Multiplie quatre par les deux rapports sans arrondir.",
+            "A et C donnent huit tours. Demande dans quel sens."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "L’air de Franz",
+          "printedPage": 110,
+          "clues": "M4, M5, M6",
+          "levels": [
+            "Retranche chaque hauteur de la suivante.",
+            "Cherche +2, −1, +2, −3.",
+            "I et III conservent la mélodie. Vérifie le rythme avec Elias."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "La glissière du haut",
+          "printedPage": 112,
+          "clues": "M7, M8, M9",
+          "levels": [
+            "Reprends le mouvement de l’étape 1.",
+            "C place les trous du haut en 3 et 6.",
+            "Les décalages sont, dans l’ordre, 2, 1, 2, 1. Transmets les paires du bas à Elias."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Dans quel sens ?",
+          "printedPage": 109,
+          "clues": "E1, E2, E3",
+          "levels": [
+            "Seuls les contacts inversent le sens.",
+            "L’axe commun ne compte pas comme un contact.",
+            "B et C ont deux contacts. Lequel donne huit tours ?"
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Le rythme dans le métal",
+          "printedPage": 111,
+          "clues": "E4, E5, E6",
+          "levels": [
+            "Compare les durées entre repères.",
+            "Cherche 1, 2, 1, 2 ou ces quatre valeurs multipliées par un même nombre.",
+            "II est exact et III double les quatre durées."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "La glissière du bas",
+          "printedPage": 113,
+          "clues": "E7, E8, E9, E10",
+          "levels": [
+            "Prends le cylindre III pour la glissière du bas.",
+            "Les trous du bas sont en 6 et 8.",
+            "En bas, les décalages sont 3, 0, 2, 3. Compare chacun au décalage du haut trouvé par Mara."
+          ]
+        }
+      ]
+    }
+  },
+  "title": "Un nom dans le laiton",
+  "setting": "Horlogerie Krenn  /  La veille de la vente",
+  "introParagraphs": [
+    "La place de la Tour de l’Horloge était déserte. Derrière la vitrine, quarante ans de travail d’Anselm Krenn continuaient de faire tic-tac.",
+    "Le K-9, le mouvement de montre le plus plat de son temps, avait fait la renommée de Krenn. Sur les catalogues, un seul nom. Qui se souvenait encore de Franz Zeller, qui avait travaillé au premier prototype ?"
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Pages paires",
+      "roleTitle": "Aides de Mara",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    },
+    "elias": {
+      "badge": "Pages impaires",
+      "roleTitle": "Aides d’Elias",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    }
+  },
+  "levelLabels": [
+    "Niveau 1 · Par où commencer",
+    "Niveau 2 · Une piste à suivre",
+    "Niveau 3 · Le déclic"
+  ]
+}

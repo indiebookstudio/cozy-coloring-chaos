@@ -94,8 +94,8 @@ function loadOrCreateRoutes() {
 }
 
 function renderEntryHtml({ locale, caseId, loadingLabel, noscriptLabel }) {
-  const assetVersion = ASSET_VERSION;
-  const title = locale === 'en' ? 'ALIBI FOR TWO' : 'ALIBI PER DUE';
+  const assetVersion = locale === 'fr' ? '11' : ASSET_VERSION;
+  const title = locale === 'en' ? 'ALIBI FOR TWO' : locale === 'fr' ? 'ALIBI POUR DEUX' : 'ALIBI PER DUE';
   const proofStyles = locale === 'it' && caseId === '01'
     ? '\n  <link rel="stylesheet" href="/alibi-per-due/styles/case01.css?v=6">'
     : '';
@@ -120,7 +120,7 @@ function renderEntryHtml({ locale, caseId, loadingLabel, noscriptLabel }) {
 <body class="alibi-body" data-locale="${locale}" data-case="${caseId}">
   <div id="alibi-app" class="alibi-app" aria-live="polite">
     <div class="alibi-boot">
-      <div class="alibi-boot-mark">${locale === 'en' ? 'ALIBI FOR <span>TWO</span>' : 'ALIBI PER <span>DUE</span>'}</div>
+      <div class="alibi-boot-mark">${locale === 'en' ? 'ALIBI FOR <span>TWO</span>' : locale === 'fr' ? 'ALIBI POUR <span>DEUX</span>' : 'ALIBI PER <span>DUE</span>'}</div>
       <p class="alibi-boot-text">${loadingLabel}</p>
     </div>
   </div>

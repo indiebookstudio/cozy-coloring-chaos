@@ -1,0 +1,117 @@
+{
+  "caseId": "10",
+  "sceneAssetId": "case_10_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Des pièces qui se citent",
+          "printedPage": 120,
+          "clues": "M1, M2, M3",
+          "levels": [
+            "Réunis les deux listes avant de suivre les liens.",
+            "Explore les deux branches qui partent de L.",
+            "De P, tu atteins A par M et C par N. Compare avec Elias."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "La règle effacée",
+          "printedPage": 122,
+          "clues": "M4, M5, M6, M7",
+          "levels": [
+            "Distingue un transfert effectué d’un transfert autorisé.",
+            "Le dossier 01 présente exactement les conditions du transfert contesté.",
+            "Seule la règle III explique toutes les décisions. Le transfert contesté ne la respecte pas."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "Le pli de l’annexe",
+          "printedPage": 124,
+          "clues": "M8, M9, M10",
+          "levels": [
+            "Le code C donne gauche sur droite, puis droite sur gauche.",
+            "Au premier pli, les piles sont (3, 2) et (4, 1).",
+            "Retourne la pile de droite sur celle de gauche. Lis la colonne 4."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "La seconde source",
+          "printedPage": 121,
+          "clues": "E1, E2, E3",
+          "levels": [
+            "Pars de V en utilisant les deux listes.",
+            "De R, tu peux suivre deux directions.",
+            "V mène à B par Q et à C par T. Comparez vos chemins vers C."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Cinq décisions signées",
+          "printedPage": 123,
+          "clues": "E4, E5",
+          "levels": [
+            "Un seul écart élimine une règle.",
+            "Le dossier 02 permet de savoir si U suffit à lui seul.",
+            "01 exclut I, 02 exclut II et 03 exclut IV."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "Le pli du transfert",
+          "printedPage": 125,
+          "clues": "E6, E7, E8, E9",
+          "levels": [
+            "La règle III donne deux plis droite sur gauche.",
+            "Au premier pli, on obtient (1, 4) et (2, 3).",
+            "Le volet 2 est au-dessus. Compare Livia et Alberto aux deux noms de Mara."
+          ]
+        }
+      ]
+    }
+  },
+  "title": "Le dossier 108",
+  "setting": "Palais de justice  /  Sept ans plus tard",
+  "introParagraphs": [
+    "Sept ans plus tôt, Mara Vale et Elias Ward s’étaient rencontrés devant ces portes. Des centaines d’épargnants avaient tout perdu dans la faillite de la Cassa Marittima. Le dossier 108 avait été classé sans la moindre condamnation. L’annexe décisive avait disparu la veille de l’audience.",
+    "Mara se souvenait d’une femme qui serrait son livret d’épargne à deux mains. Elias revoyait sa propre signature au bas d’un rapport resté sans suite."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Pages paires",
+      "roleTitle": "Aides de Mara",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    },
+    "elias": {
+      "badge": "Pages impaires",
+      "roleTitle": "Aides d’Elias",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    }
+  },
+  "levelLabels": [
+    "Niveau 1 · Par où commencer",
+    "Niveau 2 · Une piste à suivre",
+    "Niveau 3 · Le déclic"
+  ]
+}

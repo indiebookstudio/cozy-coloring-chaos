@@ -1,0 +1,117 @@
+{
+  "caseId": "06",
+  "sceneAssetId": "case_06_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Un ciel en mouvement",
+          "printedPage": 72,
+          "clues": "M1, M2",
+          "levels": [
+            "Mesure d’abord les deux étoiles fixes.",
+            "Quelle trace reste sur le verre ? Laquelle suit les étoiles ?",
+            "Soustrais (+2,−1). Q est fixe dans le ciel et R sur le verre. Garde P et S."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "La couleur de la lumière",
+          "printedPage": 74,
+          "clues": "M4, M5, M6",
+          "levels": [
+            "Classe séparément les étoiles pour chaque filtre.",
+            "Repère les deux voisines de P.",
+            "Dans le bleu, B A D C. Dans le rouge, C B A D. P se situe chaque fois entre A et D."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "Le repère 8 sur l’écran",
+          "printedPage": 76,
+          "clues": "M7, M8, M9",
+          "levels": [
+            "La monture donne la source.",
+            "Trace une droite du projecteur actif au repère 8, au centre de l’écran.",
+            "La droite issue de L passe par Dario et Miriam. Demande le résultat du test de hauteur."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "La troisième plaque",
+          "printedPage": 73,
+          "clues": "E1, E2",
+          "levels": [
+            "Compare toujours à la plaque 1.",
+            "Le décalage de la plaque 3 vaut (−1,+2).",
+            "P avance deux fois de (+1,+1). Recule d’un pas depuis (3,3)."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Avant l’annonce",
+          "printedPage": 75,
+          "clues": "E4, E5",
+          "levels": [
+            "X ne désigne pas toujours le bleu.",
+            "Trouve les couleurs avant d’encadrer l’objet.",
+            "B échoue dans le rouge, C dans le bleu et D sur la position. Lis la monture et la hauteur de A."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "La taille d’une ombre",
+          "printedPage": 77,
+          "clues": "E7, E8, E9, E10",
+          "levels": [
+            "Utilise la hauteur du support, pas celle de la personne.",
+            "Résous 4 = 2 × 8 divisé par la distance.",
+            "À distance 4 restent Miriam et Camilla. Compare avec Mara."
+          ]
+        }
+      ]
+    }
+  },
+  "title": "La lumière volée",
+  "setting": "Observatoire de Monte Alto  /  Une nuit d’automne",
+  "introParagraphs": [
+    "Au crépuscule, la montagne avait disparu. De la route, on ne devinait plus que la courbe de la coupole contre les nuages.",
+    "Vera Solis dirigeait Monte Alto depuis vingt-deux ans. Le ministère prévoyait de fermer l’observatoire, à moins qu’une commission ne confirme une découverte majeure et inédite. Le 14 octobre, l’équipe avait annoncé le passage d’un petit objet baptisé provisoirement Solis-4. Les journaux parlaient déjà d’une comète."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Pages paires",
+      "roleTitle": "Aides de Mara",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    },
+    "elias": {
+      "badge": "Pages impaires",
+      "roleTitle": "Aides d’Elias",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    }
+  },
+  "levelLabels": [
+    "Niveau 1 · Par où commencer",
+    "Niveau 2 · Une piste à suivre",
+    "Niveau 3 · Le déclic"
+  ]
+}

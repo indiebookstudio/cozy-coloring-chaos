@@ -1,0 +1,117 @@
+{
+  "caseId": "05",
+  "sceneAssetId": "case_05_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "La dédicace en morceaux",
+          "printedPage": 60,
+          "clues": "M1, M2, M3, M4",
+          "levels": [
+            "Cherche un nom commun à deux bandes.",
+            "Garde la clé juste après le carnet. Relie B à E.",
+            "Le bloc carnet–clé et les deux objets restants forment trois blocs, donc six ordres."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "À qui reviennent les droits ?",
+          "printedPage": 62,
+          "clues": "M5, M6, M7, M8",
+          "levels": [
+            "Les deux signatures figurent-elles sur le même original ?",
+            "Distingue date de rédaction et date de dépôt.",
+            "41 et 42 ne se combinent pas. Compare 23 à la signature de 31 et au dépôt de 29."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "Au bord du papier",
+          "printedPage": 64,
+          "clues": "M9, M10, M11, M12",
+          "levels": [
+            "La formule compte dès la première ligne.",
+            "Compte l’espace avant chaque nouveau mot. Ne coupe jamais un mot.",
+            "Elena donne TE et TE. Greta donne MA et PHOTOS. Compare ces résultats à ceux d’Elias."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Les souvenirs d’Irena",
+          "printedPage": 61,
+          "clues": "E1, E2, E3, E4",
+          "levels": [
+            "Tire une contrainte de chaque témoignage.",
+            "La clé précède les photos. Les photos ne peuvent pas être en quatrième place.",
+            "Après le bloc carnet–clé viennent les photos. Il faut encore laisser la place au médaillon."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Le registre des dépôts",
+          "printedPage": 63,
+          "clues": "E5, E6, E7, E8",
+          "levels": [
+            "Commence par la date du décès.",
+            "Même authentique, un mandat peut expirer.",
+            "Seul 23 tient. Recopie exactement DROITS À SA FILLE."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "L’autre indice",
+          "printedPage": 65,
+          "clues": "E9, E10, E11, E12",
+          "levels": [
+            "Laisse la fin de ligne libre si le prochain mot ne tient pas.",
+            "Avec 22 cases, la première ligne finit par JE et la quatrième par TE.",
+            "Martin donne LA et MON. Felix donne MA et TE. Recoupe avec les deux relevés."
+          ]
+        }
+      ]
+    }
+  },
+  "title": "Les mots qui restent",
+  "setting": "Grand Hôtel Aurora  /  Une nuit de janvier",
+  "introParagraphs": [
+    "L’hiver, l’Aurora fermait ses volets sur le lac. Ce soir, quatre chambres et une suite étaient éclairées. Beatrice Morel avait loué tout l’hôtel pour tenir la presse à l’écart d’un rendez-vous.",
+    "Dix ans plus tôt, sa maison avait publié Lettres d’hiver, signé A. Verner. Une mère y franchissait une frontière en pleine guerre avec une valise trop petite pour la vie qu’elle laissait derrière elle. Le plus grand succès de Morel. Presque personne ne savait qui avait écrit le livre."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Pages paires",
+      "roleTitle": "Aides de Mara",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    },
+    "elias": {
+      "badge": "Pages impaires",
+      "roleTitle": "Aides d’Elias",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    }
+  },
+  "levelLabels": [
+    "Niveau 1 · Par où commencer",
+    "Niveau 2 · Une piste à suivre",
+    "Niveau 3 · Le déclic"
+  ]
+}

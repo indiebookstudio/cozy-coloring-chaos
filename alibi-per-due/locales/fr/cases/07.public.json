@@ -1,0 +1,117 @@
+{
+  "caseId": "07",
+  "sceneAssetId": "case_07_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Le vin des autres",
+          "printedPage": 84,
+          "clues": "M1, M2",
+          "levels": [
+            "Soustrais ce qui restait après A et B du volume initial.",
+            "Les conduites donnent deux autres paires que le relevé du fût.",
+            "A + B vaut 100, C + D vaut 90, A + C vaut 90 et B + D vaut 100. Essaie les deux ordres pour B et D."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "Sous pli cacheté",
+          "printedPage": 86,
+          "clues": "M3, M4, M5",
+          "levels": [
+            "Vérifie la validité des offres avant de comparer les prix.",
+            "Garde chaque groupe intact.",
+            "Quatre offres simples rapportent 1 170. Ta meilleure paire avec deux offres simples rapporte 1 320."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "Ce que l’évier a gardé",
+          "printedPage": 88,
+          "clues": "M6, M7",
+          "levels": [
+            "Quel volume venait de la carafe ?",
+            "Le bac contenait 600 mg de sucre.",
+            "Retranche 360 mg. Double les 240 mg contenus dans 50 mL pour comparer les concentrations."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "La mesure d’une promesse",
+          "printedPage": 85,
+          "clues": "E1, E2, E3",
+          "levels": [
+            "Les totaux incluent la réserve.",
+            "Deux nombres ont pour somme 100 et pour différence 20.",
+            "Il faut au moins 50 L de réserve dans A. Écarte l’hypothèse où B en reçoit 60."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "L’offre fantôme",
+          "printedPage": 87,
+          "clues": "E4",
+          "levels": [
+            "Vérifie le reçu de l’offre 12.",
+            "Compare 05 et 07 ensemble à l’adjudication déclarée.",
+            "C et D ont changé de mains. Lequel appartient aussi en majorité aux familles ?"
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "Une seconde substance",
+          "printedPage": 89,
+          "clues": "E5, E6, E7, E8",
+          "levels": [
+            "Demande à Mara le volume recueilli.",
+            "Commence par les chlorures dans tout le bac.",
+            "12 mg moins 8 mg donnent 4 mg dans 50 mL. Compare Cesare et Nadia à la liste de Mara."
+          ]
+        }
+      ]
+    }
+  },
+  "title": "La part des absents",
+  "setting": "Domaine Valbruna  /  Les vendanges",
+  "introParagraphs": [
+    "Dans la cave creusée à flanc de coteau, ça sentait encore les vendanges. Lorenzo Valbruna faisait graver les millésimes sur ses fûts. Jamais le nom des vendangeurs. Et pourtant, une partie de ce vin leur appartenait.",
+    "Quinze ans plus tôt, une gelée avait privé plusieurs familles de leur salaire. Le frère de Lorenzo avait créé une réserve. Chaque année, une part du vin serait mise de côté et vendue pour leur compte. À sa mort, Lorenzo avait pris la relève. Les familles n’avaient plus reçu un seul relevé."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Pages paires",
+      "roleTitle": "Aides de Mara",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    },
+    "elias": {
+      "badge": "Pages impaires",
+      "roleTitle": "Aides d’Elias",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    }
+  },
+  "levelLabels": [
+    "Niveau 1 · Par où commencer",
+    "Niveau 2 · Une piste à suivre",
+    "Niveau 3 · Le déclic"
+  ]
+}

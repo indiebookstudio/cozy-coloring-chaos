@@ -2,7 +2,7 @@ import { createTranslator, el } from './i18n.js';
 import { VIEWS, readCurrentView, navigateToView } from './router.js';
 import { renderMasthead, renderFooter } from './components/CaseNavigation.js';
 import { renderCaseMenu } from './components/CaseMenu.js?v=6';
-import { renderSolutionDisclosure } from './components/ItalianSolution.js?v=10';
+import { renderSolutionDisclosure } from './components/ItalianSolution.js?v=11';
 import { renderHintSection } from './components/HintSection.js?v=3';
 import { renderSpoilerWarning } from './components/SpoilerWarning.js';
 import { renderSolutionView } from './components/SolutionStep.js?v=5';
@@ -24,7 +24,7 @@ async function boot() {
   const locale = document.body.dataset.locale;
   const caseId = document.body.dataset.case;
   const isItalian = locale === 'it';
-  const inlineSolution = isItalian || locale === 'en';
+  const inlineSolution = isItalian || locale === 'en' || locale === 'fr';
   const version = inlineSolution ? EDITION_VERSION : '1.0';
 
   if (!root || !locale || !caseId) {
@@ -184,13 +184,13 @@ async function boot() {
     root.innerHTML = '';
     root.appendChild(
       el('div', { className: 'alibi-error' }, [
-        el('h1', { className: 'spoiler-title', text: t ? t('ui.errorTitle') : isItalian ? 'Fascicolo non disponibile' : 'Case file unavailable' }),
-        el('p', { className: 'spoiler-body', text: t ? t('ui.errorLoad') : isItalian ? 'Verifica la connessione e riprova.' : 'Check your connection and try again.' }),
+        el('h1', { className: 'spoiler-title', text: t ? t('ui.errorTitle') : isItalian ? 'Fascicolo non disponibile' : locale === 'fr' ? 'Dossier indisponible' : 'Case file unavailable' }),
+        el('p', { className: 'spoiler-body', text: t ? t('ui.errorLoad') : isItalian ? 'Verifica la connessione e riprova.' : locale === 'fr' ? 'Vérifiez votre connexion et réessayez.' : 'Check your connection and try again.' }),
         el('button', {
           type: 'button',
           className: 'btn-primary-crimson',
           onClick: () => window.location.reload()
-        }, t ? t('ui.retryBtn') : isItalian ? 'Riprova' : 'Try again')
+        }, t ? t('ui.retryBtn') : isItalian ? 'Riprova' : locale === 'fr' ? 'Réessayer' : 'Try again')
       ])
     );
   }

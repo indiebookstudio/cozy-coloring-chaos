@@ -1,0 +1,117 @@
+{
+  "caseId": "01",
+  "sceneAssetId": "case_01_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Qui est entré en premier ?",
+          "printedPage": 12,
+          "clues": "M1, M2, M3, M4",
+          "levels": [
+            "Traite Gideon et Silas comme un bloc.",
+            "Place ce bloc avant June, entre les deux femmes ou après Iris.",
+            "La pendule avance. Gideon a signé à 21 h 04. Il ne pouvait pas être le premier."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "Les factures des fournisseurs",
+          "printedPage": 14,
+          "clues": "M5, M6, M7",
+          "levels": [
+            "Pars des sommes réellement versées.",
+            "Retranche la caution et la pénalité séparément.",
+            "Les frais admis de June, Iris, Silas et Gideon sont de 1 800, 2 000, 2 100 et 2 600 L. Applique M7 aux montants nets."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "Les échanges de chemises",
+          "printedPage": 16,
+          "clues": "M8, M9, M10, M11, M12",
+          "levels": [
+            "Suis chaque bénévole sur une ligne.",
+            "Le coup se situe entre les échanges. Qui a alors le numéro 14 ?",
+            "Gideon participe au second échange. Le détenteur du 14 doit pouvoir être le troisième visiteur."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Quatre sonneries sur la bande",
+          "printedPage": 13,
+          "clues": "E1, E2, E3",
+          "levels": [
+            "Cherche deux sonneries à dix minutes d’intervalle.",
+            "Deux paires conviennent. Une seule débute pendant la première visite.",
+            "05:40 correspond à 21 h 03. Ajoute les temps à 20 h 57 min 20 s. La pendule avance de quatre minutes."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Le registre incomplet",
+          "printedPage": 15,
+          "clues": "E4, E5",
+          "levels": [
+            "Remonte depuis les 13 100 L.",
+            "Les deux restitutions suivent le solde de 14 800 L.",
+            "Le chèque P20 vaut 2 400 L. Le total des chèques donne P17, puis le solde précédent donne P19."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "Le fermoir brisé",
+          "printedPage": 17,
+          "clues": "E6, E7, E8, E9, E10",
+          "levels": [
+            "L’étiquette de police donne le dernier détenteur.",
+            "Un seul versement de solde atteint 2 400 L.",
+            "Parmi les scénarios où Gideon participe au second échange, écarte celui où Iris a le 14 au moment du coup."
+          ]
+        }
+      ]
+    }
+  },
+  "title": "Le compte n’y est pas",
+  "setting": "Teatro del Porto  /  12 novembre",
+  "introParagraphs": [
+    "Le 8 octobre, un entrepôt du port a brûlé. Treize familles se sont retrouvées sans salaire. On reproche au veilleur de nuit d’avoir donné l’alerte trop tard. Lui répète depuis un mois que l’alarme ne marchait pas.",
+    "Le 22 octobre, Leonard Voss, animateur de radio, a organisé un gala au Teatro del Porto. Quatre bénévoles ont avancé les frais. Le comité les a remboursés sur les 24 000 lires de la recette. Dès que Voss aura arrêté les comptes, le solde ira aux familles."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Pages paires",
+      "roleTitle": "Aides de Mara",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    },
+    "elias": {
+      "badge": "Pages impaires",
+      "roleTitle": "Aides d’Elias",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    }
+  },
+  "levelLabels": [
+    "Niveau 1 · Par où commencer",
+    "Niveau 2 · Une piste à suivre",
+    "Niveau 3 · Le déclic"
+  ]
+}

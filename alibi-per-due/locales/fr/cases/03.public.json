@@ -1,0 +1,117 @@
+{
+  "caseId": "03",
+  "sceneAssetId": "case_03_scene",
+  "hints": {
+    "mara": {
+      "phase1": [
+        {
+          "id": "m_i1",
+          "investigation": 1,
+          "topic": "Deux regards dans la pénombre",
+          "printedPage": 36,
+          "clues": "M1, M2, M3, M4",
+          "levels": [
+            "Sépare l’incident du thé de celui du cri.",
+            "La lettre inversée indique comment Anita a vu le manteau.",
+            "La personne regardait la fenêtre. Demande à quel bout se trouvait la locomotive."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "m_i2",
+          "investigation": 2,
+          "topic": "Deux versions du registre",
+          "printedPage": 38,
+          "clues": "M5, M6, M7",
+          "levels": [
+            "Traite PS comme un bloc.",
+            "V suit ce bloc. C précède A.",
+            "V après S exclut S en 65. Demande à Elias l’autre possibilité."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "m_i3",
+          "investigation": 3,
+          "topic": "Quelle empreinte retenir ?",
+          "printedPage": 40,
+          "clues": "M8, M9",
+          "levels": [
+            "Choisis le fragment grâce au code avant de retenir une chaussure.",
+            "Essaie tous les coins de départ, même après une correspondance.",
+            "R1 convient au pied droit de Julian dès la ligne 2, colonne 3. Vérifie aussi la piste d’Elias."
+          ]
+        }
+      ]
+    },
+    "elias": {
+      "phase1": [
+        {
+          "id": "e_i1",
+          "investigation": 1,
+          "topic": "Le miroir du 412",
+          "printedPage": 37,
+          "clues": "E1, E2, E3",
+          "levels": [
+            "Les bouts I et II restent fixes.",
+            "Depuis le couloir, le R ne se voit que dans le miroir.",
+            "Face au haut du plan, le pied droit se trouve côté II, comme la locomotive."
+          ]
+        }
+      ],
+      "phase2": [
+        {
+          "id": "e_i2",
+          "investigation": 2,
+          "topic": "Les reçus du greffe",
+          "printedPage": 39,
+          "clues": "E4, E5, E6, E7",
+          "levels": [
+            "Croise les deux reçus abîmés.",
+            "A et S ne peuvent pas occuper tous deux la ligne 65.",
+            "Avec S en 63 et P juste avant, A ne peut être en 62. C et P précèdent V."
+          ]
+        }
+      ],
+      "phase3": [
+        {
+          "id": "e_i3",
+          "investigation": 3,
+          "topic": "Les traces du voyage",
+          "printedPage": 41,
+          "clues": "E8, E9",
+          "levels": [
+            "Seul le point d’interrogation est libre.",
+            "Essaie les neuf positions sur chaque semelle.",
+            "R1 correspond au pied gauche de Tessa. R2 au droit de Nora. Que faut-il pour la scène du crime ?"
+          ]
+        }
+      ]
+    }
+  },
+  "title": "Le dernier témoin",
+  "setting": "Train de nuit 412  /  La veille de l’audience",
+  "introParagraphs": [
+    "Cinq ans plus tôt, une travée du viaduc San Marco s’était effondrée en plein chantier. Onze morts. La justice avait conclu à un accident. Un rapport qui mettait en cause l’entreprise n’était jamais parvenu au juge.",
+    "Emil Brandt, l’ingénieur qui avait certifié l’ouvrage, cherchait depuis des semaines à rouvrir les archives. Il avait écrit à Mara deux jours plus tôt."
+  ],
+  "investigatorMenu": {
+    "mara": {
+      "badge": "Pages paires",
+      "roleTitle": "Aides de Mara",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    },
+    "elias": {
+      "badge": "Pages impaires",
+      "roleTitle": "Aides d’Elias",
+      "subtitle": "Consulte les aides de ton côté de la table."
+    }
+  },
+  "levelLabels": [
+    "Niveau 1 · Par où commencer",
+    "Niveau 2 · Une piste à suivre",
+    "Niveau 3 · Le déclic"
+  ]
+}

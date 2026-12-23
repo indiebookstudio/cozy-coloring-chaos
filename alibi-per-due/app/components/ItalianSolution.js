@@ -3,9 +3,9 @@ import { renderActionButton } from './InvestigatorCard.js';
 import { renderSolutionSteps } from './SolutionStep.js?v=10';
 
 function reviewLinks(t) {
-  const asin = { it: 'B0HTYGJWXG', en: '' }[t('locale')];
+  const asin = { it: 'B0HTYGJWXG', en: '', fr: '' }[t('locale')];
   if (!/^[A-Z0-9]{10}$/.test(asin)) return [];
-  const store = t('locale') === 'it' ? 'www.amazon.it' : 'www.amazon.com';
+  const store = t('locale') === 'it' ? 'www.amazon.it' : t('locale') === 'fr' ? 'www.amazon.fr' : 'www.amazon.com';
   return [el('aside', { className: 'ivory-sheet reader-review' }, [
     el('h3', { className: 'solution-heading', text: t('review.heading') }),
     el('p', { className: 'solution-prose', text: t('review.body') }),
