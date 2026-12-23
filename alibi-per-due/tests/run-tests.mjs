@@ -178,7 +178,7 @@ test('Published solution tables agree with the decisive results of the final edi
   assert.deepStrictEqual(findRows('05', 'Scheda').filter((row) => row[2] === 'TI' && row[3] === 'IL').map((row) => row[0]), ['Felix']);
   assert.deepStrictEqual(findRows('06', 'Varco').filter((row) => row[1] === 'Sì' && row[3] === '4 dm').map((row) => row[0]), ['Miriam']);
   assert.equal(findRows('07', 'Lotto').reduce((total, row) => total + Number(row[1]), 0), 190);
-  assert.deepStrictEqual(findRows('07', 'Carafino').filter((row) => row[1] === '480 mg' && row[2] === '8 mg').map((row) => row[0]), ['Nadia']);
+  assert.deepStrictEqual(findRows('07', 'Caraffino').filter((row) => row[1] === '480 mg' && row[2] === '8 mg').map((row) => row[0]), ['Nadia']);
   assert.deepStrictEqual(findRows('08', 'Partita').filter((row) => row.slice(1, 5).reduce((total, n) => total + Number(n), 0) === 7).map((row) => row[0]), ['C']);
   assert.equal(findRows('08', 'Sportello').find((row) => row[1] === '4')[0], '3 · Agnese');
   assert.deepStrictEqual(findRows('09', 'Utensile').filter((row) => row[3] === row[4]).map((row) => row[0]), ['Irene']);
