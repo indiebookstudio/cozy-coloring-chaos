@@ -2,7 +2,7 @@ import { createTranslator, el } from './i18n.js';
 import { VIEWS, readCurrentView, navigateToView } from './router.js';
 import { renderMasthead, renderFooter } from './components/CaseNavigation.js';
 import { renderCaseMenu } from './components/CaseMenu.js?v=6';
-import { renderSolutionDisclosure } from './components/ItalianSolution.js?v=11';
+import { renderSolutionDisclosure } from './components/ItalianSolution.js?v=12';
 import { renderHintSection } from './components/HintSection.js?v=3';
 import { renderSpoilerWarning } from './components/SpoilerWarning.js';
 import { renderSolutionView } from './components/SolutionStep.js?v=5';
@@ -197,7 +197,7 @@ async function boot() {
 
   try {
     const [common, casePublic, manifest] = await Promise.all([
-      fetchJson(`${BASE_PATH}/locales/${locale}/common.json?v=${version}`),
+      fetchJson(`${BASE_PATH}/locales/${locale}/common.json?v=12`),
       fetchJson(`${BASE_PATH}/locales/${locale}/cases/${caseId}.public.json?v=${version}`),
       fetchJson(`${BASE_PATH}/config/asset-manifest.json?v=7`)
     ]);

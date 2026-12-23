@@ -124,7 +124,8 @@
   },
   "review": {
     "heading": "Comment s’est passée votre enquête ?",
-    "body": "Si vous le souhaitez, partagez votre expérience en laissant un avis sincère sur Amazon.fr. Gardez le dénouement secret pour les prochains enquêteurs !",
+    "body": "Aviez-vous les mêmes soupçons ? Racontez votre partie aux prochains enquêteurs, sans leur dévoiler la fin.",
+    "chooseBook": "Sur Amazon.fr, sélectionnez Alibi pour deux parmi vos achats.",
     "button": "Laisser un avis sur Amazon.fr"
   }
 }

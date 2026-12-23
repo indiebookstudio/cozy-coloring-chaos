@@ -35,7 +35,7 @@ const PRINTED_QR_PAGES = {
   '10': 127
 };
 
-const ASSET_VERSION = '10';
+const ASSET_VERSION = '12';
 const READABLE_ALPHABET = '23456789abcdefghjkmnpqrstuvwxyz';
 const CODE_LENGTH = 8;
 const ROTATE_PREPRINT = process.argv.includes('--rotate-preprint');
@@ -94,7 +94,7 @@ function loadOrCreateRoutes() {
 }
 
 function renderEntryHtml({ locale, caseId, loadingLabel, noscriptLabel }) {
-  const assetVersion = locale === 'fr' ? '11' : ASSET_VERSION;
+  const assetVersion = ASSET_VERSION;
   const title = locale === 'en' ? 'ALIBI FOR TWO' : locale === 'fr' ? 'ALIBI POUR DEUX' : 'ALIBI PER DUE';
   const proofStyles = locale === 'it' && caseId === '01'
     ? '\n  <link rel="stylesheet" href="/alibi-per-due/styles/case01.css?v=6">'

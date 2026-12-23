@@ -1,17 +1,11 @@
 import { el } from '../i18n.js';
 import { renderActionButton } from './InvestigatorCard.js';
 import { renderSolutionSteps } from './SolutionStep.js?v=10';
+import { renderReview } from './Review.js?v=1';
 
 function reviewLinks(t) {
   const asin = { it: 'B0HTYGJWXG', en: '', fr: '' }[t('locale')];
-  if (!/^[A-Z0-9]{10}$/.test(asin)) return [];
-  const store = t('locale') === 'it' ? 'www.amazon.it' : t('locale') === 'fr' ? 'www.amazon.fr' : 'www.amazon.com';
-  return [el('aside', { className: 'ivory-sheet reader-review' }, [
-    el('h3', { className: 'solution-heading', text: t('review.heading') }),
-    el('p', { className: 'solution-prose', text: t('review.body') }),
-    el('a', { className: 'btn-primary-crimson', href: 'https://' + store + '/review/create-review?asin=' + asin,
-      target: '_blank', rel: 'noopener noreferrer', text: t('review.button') })
-  ])];
+  return [renderReview(t, asin)];
 }
 
 function renderVerdict(t, culprit, portrait) {

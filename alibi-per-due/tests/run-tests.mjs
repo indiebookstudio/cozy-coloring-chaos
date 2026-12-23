@@ -10,6 +10,8 @@ import path from 'path';
 import { execSync } from 'child_process';
 import { fileURLToPath } from 'url';
 import { validateAllLocales } from '../scripts/validate-i18n.mjs';
+import { marketFor, reviewTarget } from '../app/components/Review.js';
+import countryHandler from '../../api/alibi-country.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -42,6 +44,40 @@ async function testAsync(name, fn) {
 }
 
 console.log('🔎 Running ALIBI PER DUE Test Suite...\n');
+
+test('Review links use the selected paperback store, keeping the correct edition', () => {
+  const countries = {
+    US: 'com', GB: 'co.uk', CA: 'ca', AU: 'com.au', NZ: 'com.au', IE: 'ie', BE: 'com.be',
+    FR: 'fr', DE: 'de', AT: 'de', CH: 'de', IT: 'it', JP: 'co.jp', NL: 'nl', PL: 'pl',
+    ES: 'es', PT: 'es', SE: 'se', ZZ: 'com'
+  };
+  for (const [country, suffix] of Object.entries(countries)) {
+    const base = 'https://www.amazon.' + suffix + '/review/';
+    const market = marketFor(country);
+    for (const invalid of ['', null, undefined, 'ABC/DEF123']) {
+      assert.strictEqual(reviewTarget(market, invalid).href, base + 'review-your-purchases');
+    }
+    const direct = reviewTarget(market, 'B0TEST1234');
+    assert.strictEqual(direct.href, base + 'create-review?asin=B0TEST1234');
+    assert.strictEqual(direct.store, 'Amazon.' + suffix);
+  }
+  assert.strictEqual(marketFor('__proto__'), 'US');
+});
+
+await testAsync('Country lookup returns only the IP country and is never shared by caches', async () => {
+  const origin = 'https://cozycoloringchaos.com';
+  for (const code of ['CA', 'GB', 'US', '', 'invalid']) {
+    const req = new Request(origin, { headers: { origin, 'x-vercel-ip-country': code, 'accept-language': 'it-IT' } });
+    const res = await countryHandler(req);
+    assert.match(res.headers.get('cache-control'), /no-store/);
+    assert.strictEqual(res.headers.get('access-control-allow-origin'), origin);
+    assert.deepStrictEqual(await res.json(), { country: code.length === 2 ? code : null });
+  }
+  const other = await countryHandler(new Request(origin, { headers: { origin: 'https://example.org' } }));
+  assert.strictEqual(other.headers.get('access-control-allow-origin'), null);
+  assert.deepStrictEqual(await other.json(), { country: null });
+  assert.strictEqual((await countryHandler(new Request(origin, { method: 'POST' }))).status, 405);
+});
 
 // 1. JS Syntax check
 test('All JavaScript modules pass Node syntax check', () => {

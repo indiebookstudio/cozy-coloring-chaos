@@ -124,7 +124,10 @@
   },
   "review": {
     "heading": "How did your investigation go?",
-    "body": "If you’d like, share an honest review of your experience on Amazon. Please leave the ending a mystery for other readers.",
-    "button": "Write a review on Amazon.com"
+    "body": "Did you both suspect the same person? Tell other readers what it was like to play together, without giving away the ending.",
+    "chooseBook": "On Amazon, select Alibi for Two from your purchases.",
+    "store": "Where did you buy the book?",
+    "detecting": "Finding your Amazon store…",
+    "button": "Write a review on {store}"
   }
 }
